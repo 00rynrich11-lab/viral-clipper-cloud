@@ -1,0 +1,90 @@
+{
+  "notes": "Tier-1 GTA 6 streamer roster. match = lowercase substring used to identify the streamer from channel/title. layout=split needs facecam coords; everything else uses the fit template (full 16:9 + blurred fill).",
+  "streamers": [
+    {
+      "match": "foltyn",
+      "name": "Foltyn",
+      "country": "US",
+      "channel_url": "https://www.youtube.com/@FoltynGaming3/videos",
+      "layout": "split",
+      "facecam": {
+        "x": 50,
+        "y": 46,
+        "w": 520,
+        "h": 462,
+        "gameplay_x": 598,
+        "gameplay_y": 18,
+        "gameplay_w": 1580,
+        "gameplay_h": 1404
+      },
+      "credits": "@Foltyn\nInstagram: @realf0ltyn\nYouTube: @FoltynFamily\nTikTok: @klfoltyn",
+      "hashtags": "#Shorts #GTA6 #Foltyn #GTAVI #GTA6Gameplay #FunnyMoments #GamingShorts #GrandTheftAuto6 #Viral",
+      "tags": ["Foltyn", "Foltyn GTA 6", "GTA 6", "GTA VI", "GTA 6 funny moments", "GTA 6 clips", "gaming shorts", "viral gaming clips"]
+    },
+    {
+      "match": "caseoh",
+      "name": "CaseOh",
+      "country": "US",
+      "channel_url": "https://www.youtube.com/channel/UC63anZxfVGHUEmfBAf5w7pw/videos",
+      "layout": "fit",
+      "credits": "@CaseOh",
+      "tags": ["CaseOh", "CaseOh GTA 6", "GTA 6", "GTA VI", "GTA 6 funny moments", "GTA 6 clips", "gaming shorts", "viral gaming clips"]
+    },
+    {
+      "match": "lazarbeam",
+      "name": "LazarBeam",
+      "country": "AU",
+      "channel_url": "https://www.youtube.com/@LazarBeam/videos",
+      "layout": "fit",
+      "credits": "@LazarBeam",
+      "tags": ["LazarBeam", "LazarBeam GTA 6", "GTA 6", "GTA VI", "GTA 6 funny moments", "gaming shorts", "viral gaming clips"]
+    },
+    {
+      "match": "tmartn",
+      "name": "TmarTn2",
+      "country": "US",
+      "channel_url": "https://www.youtube.com/@TmarTn2/videos",
+      "layout": "fit",
+      "credits": "@TmarTn2",
+      "tags": ["TmarTn2", "TmarTn GTA 6", "GTA 6", "GTA VI", "GTA 6 gameplay", "gaming shorts", "viral gaming clips"]
+    },
+    {
+      "match": "adin ross",
+      "name": "Adin Ross",
+      "country": "US",
+      "channel_url": "https://www.youtube.com/@AdinRoss/videos",
+      "layout": "fit",
+      "credits": "@AdinRoss",
+      "tags": ["Adin Ross", "Adin Ross GTA 6", "GTA 6", "GTA VI", "GTA 6 funny moments", "gaming shorts", "viral gaming clips"]
+    },
+    {
+      "match": "ishowspeed",
+      "name": "iShowSpeed",
+      "country": "US",
+      "channel_url": "https://www.youtube.com/@IShowSpeed/videos",
+      "layout": "fit",
+      "credits": "@IShowSpeed",
+      "tags": ["iShowSpeed", "Speed GTA 6", "GTA 6", "GTA VI", "GTA 6 reaction", "gaming shorts", "viral gaming clips"]
+    },
+    {
+      "match": "boeshi",
+      "name": "Boeshi",
+      "country": "US",
+      "channel_url": "https://www.youtube.com/channel/UCSlJ_3JEKqA7QVUJg1C7o9w/videos",
+      "layout": "split",
+      "facecam": {
+        "x": 0,
+        "y": 155,
+        "w": 420,
+        "h": 246,
+        "gameplay_x": 507,
+        "gameplay_y": 0,
+        "gameplay_w": 906,
+        "gameplay_h": 1080,
+        "top_h": 634
+      },
+      "credits": "@Boeshi",
+      "tags": ["Boeshi", "Boeshi GTA 6", "GTA 6", "GTA VI", "GTA 6 funny moments", "gaming shorts", "viral gaming clips"]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Runtime deps only — verified against actual imports in daily/ and the root modules.
+# Nothing else is needed: the YouTube uploader and Data API calls use stdlib urllib.
+yt-dlp==2026.11.23
+youtube-transcript-api==1.2.6

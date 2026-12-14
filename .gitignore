@@ -1,0 +1,21 @@
+# Secrets — never commit
+client_secret*.json
+work/yt_token.json
+*.pem
+*.key
+.env
+.env.*
+
+# Renders, downloads, scratch
+state/tmp/
+clips/
+*.mp4
+*.wav.tmp
+__pycache__/
+*.pyc
+
+# Per-run working data: keep the ledger, drop the heavy bits
+work/*
+!work/daily/
+work/daily/*
+!work/daily/ledger.json
