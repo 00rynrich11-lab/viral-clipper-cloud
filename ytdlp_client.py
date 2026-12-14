@@ -17,6 +17,10 @@ without editing code:
                            order when the preferred group is walled
                            (default ``tv; tv,web_safari; web_embedded; android_vr;
                            tv_simply; web_safari; ios; android; mweb; default``)
+  YTDLP_IMPERSONATE        TLS/HTTP fingerprint to mimic via curl_cffi
+                           (default ``chrome``; ``none`` disables it). YouTube
+                           walls datacenter IPs by TLS fingerprint, so this is
+                           the cheapest fix that needs no account cookies.
   YTDLP_JS_RUNTIMES        value for ``--js-runtimes`` (default ``node``)
   YTDLP_STATE_FILE         file remembering the group that worked last time
                            (default ``<repo>/state/tmp/ytdlp_client``)
@@ -30,6 +34,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_CLIENTS = os.environ.get("YTDLP_PLAYER_CLIENT", "tv,web_safari").strip() or "tv,web_safari"
 DEFAULT_FALLBACKS = "tv; tv,web_safari; web_embedded; android_vr; tv_simply; web_safari; ios; android; mweb; default"
 JS_RUNTIMES = os.environ.get("YTDLP_JS_RUNTIMES", "node").strip()
+IMPERSONATE = os.environ.get("YTDLP_IMPERSONATE", "chrome").strip()
 STATE_FILE = os.environ.get("YTDLP_STATE_FILE") or os.path.join(BASE, "state", "tmp", "ytdlp_client")
 
 #: yt-dlp wants the last --extractor-args for an extractor to win, so callers that
@@ -100,6 +105,8 @@ def command(extra, spec=None, retries=None):
     one for an extractor), so per-attempt overrides stay possible.
     """
     cmd = ["yt-dlp"]
+    if IMPERSONATE and IMPERSONATE.lower() not in ("none", "off", "0"):
+        cmd += ["--impersonate", IMPERSONATE]
     if JS_RUNTIMES:
         cmd += ["--js-runtimes", JS_RUNTIMES]
     ea = extractor_args(spec)

@@ -72,6 +72,7 @@ jobs:
         run: |
           python -m yt_dlp --version
           node --version
+          python -c "import curl_cffi; print('curl_cffi', curl_cffi.__version__)"
 
       - name: Install fonts
         run: |
