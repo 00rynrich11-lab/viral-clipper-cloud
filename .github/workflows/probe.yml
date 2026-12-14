@@ -46,7 +46,11 @@ jobs:
           chmod +x /tmp/wgcf
           /tmp/wgcf register --accept-tos
           /tmp/wgcf generate
-          sudo wg-quick up ./wgcf-profile.conf
+          sudo mkdir -p /etc/wireguard
+          sudo cp wgcf-profile.conf /etc/wireguard/wgcf.conf
+          sudo chmod 600 /etc/wireguard/wgcf.conf
+          sudo wg-quick up wgcf
+          sudo wg show
           sleep 3
 
       - name: Egress identity
