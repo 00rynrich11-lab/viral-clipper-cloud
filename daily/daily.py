@@ -252,7 +252,7 @@ def cmd_scan(args):
     # 1) Roster channels: latest uploads (flat pass -> one batched API call)
     roster_ids = {}
     for s in roster.get("streamers", []):
-        for e in yt_flat(s["channel_url"], limit=3):
+        for e in yt_flat(s["channel_url"], limit=6):
             vid = e.get("id")
             if not vid or not is_gta(e.get("title")):
                 continue
@@ -527,7 +527,7 @@ def cmd_render(args):
             print(f"  QA FAIL {out_mp4}: {problems}")
             continue
         meta = {
-            "clip_id": f"{vid}_{i:02d}",
+            "clip_id": f"{vid}_i{int(item['idx']):03d}",
             "file": out_mp4,
             "streamer": item.get("streamer"),
             "source_url": item["source_url"],
@@ -662,9 +662,18 @@ def cmd_auto(args):
     """Fully automated daily fallback: scan -> prep best sources -> render 5 -> upload."""
     day = day_dir(args.date)
     src_root = os.path.join(day, "sources")
-    # never build a plan from a video this channel has already clipped
-    used_vids = {(u.get("clip_id") or "").rsplit("_", 1)[0]
-                 for u in load_ledger().get("uploads", []) if u.get("clip_id")}
+    uploads = load_ledger().get("uploads", [])
+    # Stable per-moment identity since 2026-12-14: {vid}_i{idx:03d}.
+    # Legacy ids ({vid}_{pos}) cannot be mapped back to a moment, so those
+    # sources stay fully retired: never risk re-uploading a published moment.
+    strict_vids, used_moments = set(), {}
+    for u in uploads:
+        cid = u.get("clip_id") or ""
+        hit = re.match(r"^(.+)_i(\d{3})$", cid)
+        if hit:
+            used_moments.setdefault(hit.group(1), set()).add(int(hit.group(2)))
+        elif u.get("video_id"):
+            strict_vids.add(u["video_id"])
 
     prepared = [v for v in (os.listdir(src_root) if os.path.isdir(src_root) else [])
                 if os.path.exists(os.path.join(src_root, v, "moments.json"))]
@@ -672,9 +681,10 @@ def cmd_auto(args):
     if not prepared or getattr(args, "rescan", False):
         # 1) discovery
         scan_ns = argparse.Namespace(date=args.date, queries=getattr(args, "queries", None) or [
-            "gta 6 stream", "gta 6 live", "gta 6 funny moments", "gta 6 rage", "gta 6 police chase"])
+            "gta 6 stream", "gta 6 live", "gta 6 funny moments", "gta 6 rage", "gta 6 police chase",
+            "gta 6 roleplay", "gta 6 heist", "gta 6 gameplay", "gta 6 update", "gta 6 trolling"])
         cands = cmd_scan(scan_ns) or []
-        cands = [c for c in cands if c["video_id"] not in used_vids]
+        cands = [c for c in cands if c["video_id"] not in strict_vids]
         # streamer-diverse pick: at most one source per streamer
         picked, seen_streamers = [], set()
         for c in cands:
@@ -709,14 +719,16 @@ def cmd_auto(args):
     docs = []
     for vid in os.listdir(src_root) if os.path.isdir(src_root) else []:
         doc = load_json(os.path.join(src_root, vid, "moments.json"), None)
-        if doc and doc.get("moments") and doc.get("video_id") not in used_vids:
+        if doc and doc.get("moments") and doc.get("video_id") not in strict_vids:
             docs.append(doc)
     docs.sort(key=lambda d: max(m["score"] for m in d["moments"]), reverse=True)
 
     # 5 clips: try up to 2 per source across top sources for variety
     for round_no in (0, 1):
         for doc in docs:
-            ranked = sorted(doc["moments"], key=lambda x: x["score"], reverse=True)
+            done_idx = used_moments.get(doc["video_id"], set())
+            ranked = [m for m in sorted(doc["moments"], key=lambda x: x["score"], reverse=True)
+                      if int(m["idx"]) not in done_idx]
             if len(ranked) <= round_no:
                 continue
             m = ranked[round_no]
@@ -771,7 +783,8 @@ def main():
     s = sub.add_parser("scan")
     s.add_argument("--date")
     s.add_argument("--queries", nargs="*", default=[
-        "gta 6 stream", "gta 6 funny moments", "gta 6 rage", "gta 6 fails",
+        "gta 6 stream", "gta 6 live", "gta 6 funny moments", "gta 6 rage", "gta 6 police chase",
+        "gta 6 roleplay", "gta 6 heist", "gta 6 gameplay", "gta 6 update", "gta 6 trolling",
     ])
     s.set_defaults(func=cmd_scan)
 

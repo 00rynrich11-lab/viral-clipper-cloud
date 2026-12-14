@@ -1,0 +1,909 @@
+clip	Set up job	﻿2026-12-14T12:11:33.5631741Z Current runner version: '2.338.2'
+clip	Set up job	2026-12-14T12:11:33.5657561Z ##[group]Runner Image Provisioner
+clip	Set up job	2026-12-14T12:11:33.5658844Z Hosted Compute Agent
+clip	Set up job	2026-12-14T12:11:33.5659760Z Version: 20261111.635
+clip	Set up job	2026-12-14T12:11:33.5660719Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+clip	Set up job	2026-12-14T12:11:33.5661986Z Build Date: 2026-11-11T01:49:01Z
+clip	Set up job	2026-12-14T12:11:33.5663101Z Worker ID: ***74fdd33f-299d-4ba9-bc50-f601b7e2ea00***
+clip	Set up job	2026-12-14T12:11:33.5664198Z Region: westcentralus
+clip	Set up job	2026-12-14T12:11:33.5665070Z Cloud: Azure
+clip	Set up job	2026-12-14T12:11:33.5665875Z ##[endgroup]
+clip	Set up job	2026-12-14T12:11:33.5667681Z ##[group]Operating System
+clip	Set up job	2026-12-14T12:11:33.5668674Z Ubuntu
+clip	Set up job	2026-12-14T12:11:33.5669415Z 26.04.1
+clip	Set up job	2026-12-14T12:11:33.5670263Z LTS
+clip	Set up job	2026-12-14T12:11:33.5671047Z ##[endgroup]
+clip	Set up job	2026-12-14T12:11:33.5671988Z ##[group]Runner Image
+clip	Set up job	2026-12-14T12:11:33.5672914Z Image: ubuntu-26.04
+clip	Set up job	2026-12-14T12:11:33.5673751Z Version: 20261129.15.1
+clip	Set up job	2026-12-14T12:11:33.5675091Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+clip	Set up job	2026-12-14T12:11:33.5677160Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+clip	Set up job	2026-12-14T12:11:33.5678476Z ##[endgroup]
+clip	Set up job	2026-12-14T12:11:33.5680107Z ##[group]GITHUB_TOKEN Permissions
+clip	Set up job	2026-12-14T12:11:33.5682492Z Contents: write
+clip	Set up job	2026-12-14T12:11:33.5683488Z Metadata: read
+clip	Set up job	2026-12-14T12:11:33.5684378Z ##[endgroup]
+clip	Set up job	2026-12-14T12:11:33.5686623Z Secret source: Actions
+clip	Set up job	2026-12-14T12:11:33.5688058Z Cache mode: write
+clip	Set up job	2026-12-14T12:11:33.5689066Z Prepare workflow directory
+clip	Set up job	2026-12-14T12:11:33.6272223Z Prepare all required actions
+clip	Set up job	2026-12-14T12:11:33.6342372Z Getting action download info
+clip	Set up job	2026-12-14T12:11:34.0473013Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+clip	Set up job	2026-12-14T12:11:34.1463697Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+clip	Set up job	2026-12-14T12:11:34.2205054Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+clip	Set up job	2026-12-14T12:11:34.3915310Z Complete job name: clip
+clip	Run actions/checkout@v4	﻿2026-12-14T12:11:34.4876653Z ##[group]Run actions/checkout@v4
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4877933Z with:
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4878713Z   repository: 00rynrich11-lab/viral-clipper-cloud
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4883401Z   token: ***
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4884108Z   ssh-strict: true
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4884815Z   ssh-user: git
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4885516Z   persist-credentials: true
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4886271Z   clean: true
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4886989Z   sparse-checkout-cone-mode: true
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4887776Z   fetch-depth: 1
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4888458Z   fetch-tags: false
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4889178Z   show-progress: true
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4889882Z   lfs: false
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4890547Z   submodules: false
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4891566Z   set-safe-directory: true
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4892432Z   allow-unsafe-pr-checkout: false
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4893529Z env:
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4894512Z   CLIP_TMPDIR: /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/state/tmp
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4895651Z   CLIP_OUTDIR: 
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4899243Z   YT_CLIENT_SECRET_JSON: ***
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4905662Z   YT_TOKEN_JSON: ***
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4906407Z   MAX_CLIPS: 1
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4907089Z   PRIVACY: unlisted
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4907794Z   NO_UPLOAD: true
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.4908492Z ##[endgroup]
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8080552Z Syncing repository: 00rynrich11-lab/viral-clipper-cloud
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8083397Z ##[group]Getting Git version info
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8084589Z Working directory is '/home/runner/work/viral-clipper-cloud/viral-clipper-cloud'
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8086547Z [command]/usr/bin/git version
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8120942Z git version 2.56.1
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8143319Z ##[endgroup]
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8165667Z Temporarily overriding HOME='/home/runner/work/_temp/2e457dfb-fd4f-4abb-ba54-3f52ac88bb3c' before making global git config changes
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8169494Z Adding repository directory to the temporary git global config as a safe directory
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8173462Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/viral-clipper-cloud/viral-clipper-cloud
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8246457Z Deleting the contents of '/home/runner/work/viral-clipper-cloud/viral-clipper-cloud'
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8249947Z ##[group]Initializing the repository
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8254375Z [command]/usr/bin/git init /home/runner/work/viral-clipper-cloud/viral-clipper-cloud
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8393591Z hint: Using 'master' as the name for the initial branch. This default branch name
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8396250Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8398601Z hint: to use in all of your new repositories, which will suppress this warning,
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8400368Z hint: call:
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8401871Z hint:
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8403317Z hint: 	git config --global init.defaultBranch <name>
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8404897Z hint:
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8406440Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8408579Z hint: 'development'. The just-created branch can be renamed via this command:
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8410417Z hint:
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8411824Z hint: 	git branch -m <name>
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8413060Z hint:
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8414566Z hint: Disable this message with "git config set advice.defaultBranchName false"
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8417281Z Initialized empty Git repository in /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/.git/
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8421913Z [command]/usr/bin/git remote add origin https://github.com/00rynrich11-lab/viral-clipper-cloud
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8486516Z ##[endgroup]
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8487749Z ##[group]Disabling automatic garbage collection
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8490967Z [command]/usr/bin/git config --local gc.auto 0
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8543642Z ##[endgroup]
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8544901Z ##[group]Setting up auth
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8552235Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.8606736Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.9165167Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.9218070Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.9484637Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.9519551Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.9784397Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.9823072Z ##[endgroup]
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.9825670Z ##[group]Fetching the repository
+clip	Run actions/checkout@v4	2026-12-14T12:11:34.9836878Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2c39d18fcc1ade6473fc578df432f81876df5672:refs/remotes/origin/main
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4571063Z From https://github.com/00rynrich11-lab/viral-clipper-cloud
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4575043Z  * [new ref]         2c39d18fcc1ade6473fc578df432f81876df5672 -> origin/main
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4595150Z ##[endgroup]
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4597191Z ##[group]Determining the checkout info
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4598999Z ##[endgroup]
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4600244Z [command]/usr/bin/git sparse-checkout disable
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4645076Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4677787Z ##[group]Checking out the ref
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4680930Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4804462Z Switched to a new branch 'main'
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4811448Z branch 'main' set up to track 'origin/main'.
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4818835Z ##[endgroup]
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4863587Z [command]/usr/bin/git log -1 --format=%H
+clip	Run actions/checkout@v4	2026-12-14T12:11:35.4887717Z 2c39d18fcc1ade6473fc578df432f81876df5672
+clip	Install ffmpeg	﻿2026-12-14T12:11:35.5208689Z ##[group]Run sudo apt-get update -y
+clip	Install ffmpeg	2026-12-14T12:11:35.5210762Z ^[[36;1msudo apt-get update -y^[[0m
+clip	Install ffmpeg	2026-12-14T12:11:35.5213283Z ^[[36;1msudo apt-get install -y --no-install-recommends ffmpeg fontconfig^[[0m
+clip	Install ffmpeg	2026-12-14T12:11:35.5254556Z shell: /usr/bin/bash -e ***0***
+clip	Install ffmpeg	2026-12-14T12:11:35.5256239Z env:
+clip	Install ffmpeg	2026-12-14T12:11:35.5258285Z   CLIP_TMPDIR: /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/state/tmp
+clip	Install ffmpeg	2026-12-14T12:11:35.5260727Z   CLIP_OUTDIR: 
+clip	Install ffmpeg	2026-12-14T12:11:35.5269648Z   YT_CLIENT_SECRET_JSON: ***
+clip	Install ffmpeg	2026-12-14T12:11:35.5285762Z   YT_TOKEN_JSON: ***
+clip	Install ffmpeg	2026-12-14T12:11:35.5287235Z   MAX_CLIPS: 1
+clip	Install ffmpeg	2026-12-14T12:11:35.5288592Z   PRIVACY: unlisted
+clip	Install ffmpeg	2026-12-14T12:11:35.5289982Z   NO_UPLOAD: true
+clip	Install ffmpeg	2026-12-14T12:11:35.5291704Z ##[endgroup]
+clip	Install ffmpeg	2026-12-14T12:11:35.6117458Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+clip	Install ffmpeg	2026-12-14T12:11:35.6485939Z Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
+clip	Install ffmpeg	2026-12-14T12:11:35.6495143Z Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
+clip	Install ffmpeg	2026-12-14T12:11:35.6514615Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.6566872Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.6593214Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.6814782Z Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [213 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7039018Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [992 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7104603Z Get:16 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [198 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7114545Z Get:17 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main armhf Packages [1186 B]
+clip	Install ffmpeg	2026-12-14T12:11:35.7203384Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [220 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7243354Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [478 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7283715Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [161 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7335127Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [708 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7360457Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [145 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7373718Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [18.5 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7379595Z Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [2512 B]
+clip	Install ffmpeg	2026-12-14T12:11:35.7387526Z Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-backports/universe amd64v3 Packages [3144 B]
+clip	Install ffmpeg	2026-12-14T12:11:35.7397892Z Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [857 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7886056Z Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [185 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7908391Z Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [614 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7943694Z Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [123 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7964148Z Get:23 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [684 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.7999530Z Get:24 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [142 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.8010714Z Get:25 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse amd64v3 Packages [28.7 kB]
+clip	Install ffmpeg	2026-12-14T12:11:35.8017548Z Get:26 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [4024 B]
+clip	Install ffmpeg	2026-12-14T12:11:39.2565956Z Fetched 6194 kB in 1s (12.4 MB/s)
+clip	Install ffmpeg	2026-12-14T12:11:39.9366140Z Reading package lists...
+clip	Install ffmpeg	2026-12-14T12:11:39.9700205Z Reading package lists...
+clip	Install ffmpeg	2026-12-14T12:11:40.1252742Z Building dependency tree...
+clip	Install ffmpeg	2026-12-14T12:11:40.1260566Z Reading state information...
+clip	Install ffmpeg	2026-12-14T12:11:40.1583645Z fontconfig is already the newest version (2.17.1-3ubuntu1).
+clip	Install ffmpeg	2026-12-14T12:11:40.2141966Z fontconfig set to manually installed.
+clip	Install ffmpeg	2026-12-14T12:11:40.2142849Z Solving dependencies...
+clip	Install ffmpeg	2026-12-14T12:11:40.2947141Z The following additional packages will be installed:
+clip	Install ffmpeg	2026-12-14T12:11:40.2948586Z   libass9 libasyncns0 libavc1394-0 libavcodec62 libavdevice62 libavfilter11
+clip	Install ffmpeg	2026-12-14T12:11:40.2949853Z   libavformat62 libavutil60 libbluray3 libbs2b0 libcdio-cdda2t64
+clip	Install ffmpeg	2026-12-14T12:11:40.2951385Z   libcdio-paranoia2t64 libcdio19t64 libchromaprint1 libcjson1 libcodec2-1.2
+clip	Install ffmpeg	2026-12-14T12:11:40.2952733Z   libdav1d7 libdc1394-25 libdecor-0-0 libdvdnav4 libdvdread8t64 libflac14
+clip	Install ffmpeg	2026-12-14T12:11:40.2954003Z   libflite1 libgme0 libgsm1 libiec61883-0 libjack-jackd2-0 liblilv-0-0
+clip	Install ffmpeg	2026-12-14T12:11:40.2955221Z   libmbedcrypto16 libmp3lame0 libmpg123-0t64 libmysofa1 libopenal-data
+clip	Install ffmpeg	2026-12-14T12:11:40.2957297Z   libopenal1 libopenmpt0t64 libopus0 libplacebo360 libpulse0 librav1e0.8
+clip	Install ffmpeg	2026-12-14T12:11:40.2958467Z   libraw1394-11 librist4 librubberband3 libsamplerate0 libsdl2-2.0-0
+clip	Install ffmpeg	2026-12-14T12:11:40.2959598Z   libsdl2-classic libserd-0-0 libshine3 libsndfile1 libsord-0-0 libsoxr0
+clip	Install ffmpeg	2026-12-14T12:11:40.2960606Z   libspeex1 libsratom-0-0 libsrt1.5-gnutls libssh-4 libsvtav1enc2
+clip	Install ffmpeg	2026-12-14T12:11:40.2963889Z   libswresample6 libswscale9 libtheoradec2 libtheoraenc2 libtwolame0
+clip	Install ffmpeg	2026-12-14T12:11:40.2964965Z   libudfread3 libunibreak6 libva-drm2 libva-x11-2 libva2 libvdpau1
+clip	Install ffmpeg	2026-12-14T12:11:40.2965999Z   libvidstab1.1 libvorbisenc2 libvpl2 libvpx12 libx264-165 libx265-215
+clip	Install ffmpeg	2026-12-14T12:11:40.2966956Z   libxcb-shape0 libxv1 libxvidcore4 libzimg2 libzix-0-0 libzvbi-common
+clip	Install ffmpeg	2026-12-14T12:11:40.2967845Z   libzvbi0t64 ocl-icd-libopencl1
+clip	Install ffmpeg	2026-12-14T12:11:40.2968362Z Suggested packages:
+clip	Install ffmpeg	2026-12-14T12:11:40.2968861Z   ffmpeg-doc libcuda1 libnvcuvid1 libnvidia-encode1 libbluray-bdj libdvdcss2
+clip	Install ffmpeg	2026-12-14T12:11:40.2969758Z   jackd2 libportaudio2 opus-tools pulseaudio libraw1394-doc serdi sordi speex
+clip	Install ffmpeg	2026-12-14T12:11:40.2970323Z   opencl-icd
+clip	Install ffmpeg	2026-12-14T12:11:40.2970642Z Recommended packages:
+clip	Install ffmpeg	2026-12-14T12:11:40.2971135Z   libaacs0 default-libdecor-0-plugin-1 | libdecor-0-plugin-1
+clip	Install ffmpeg	2026-12-14T12:11:40.2972130Z   libpipewire-0.3-0t64
+clip	Install ffmpeg	2026-12-14T12:11:40.3351703Z The following NEW packages will be installed:
+clip	Install ffmpeg	2026-12-14T12:11:40.3352629Z   ffmpeg libass9 libasyncns0 libavc1394-0 libavcodec62 libavdevice62
+clip	Install ffmpeg	2026-12-14T12:11:40.3353630Z   libavfilter11 libavformat62 libavutil60 libbluray3 libbs2b0 libcdio-cdda2t64
+clip	Install ffmpeg	2026-12-14T12:11:40.3354747Z   libcdio-paranoia2t64 libcdio19t64 libchromaprint1 libcjson1 libcodec2-1.2
+clip	Install ffmpeg	2026-12-14T12:11:40.3362290Z   libdav1d7 libdc1394-25 libdecor-0-0 libdvdnav4 libdvdread8t64 libflac14
+clip	Install ffmpeg	2026-12-14T12:11:40.3363635Z   libflite1 libgme0 libgsm1 libiec61883-0 libjack-jackd2-0 liblilv-0-0
+clip	Install ffmpeg	2026-12-14T12:11:40.3364833Z   libmbedcrypto16 libmp3lame0 libmpg123-0t64 libmysofa1 libopenal-data
+clip	Install ffmpeg	2026-12-14T12:11:40.3365833Z   libopenal1 libopenmpt0t64 libopus0 libplacebo360 libpulse0 librav1e0.8
+clip	Install ffmpeg	2026-12-14T12:11:40.3366573Z   libraw1394-11 librist4 librubberband3 libsamplerate0 libsdl2-2.0-0
+clip	Install ffmpeg	2026-12-14T12:11:40.3367276Z   libsdl2-classic libserd-0-0 libshine3 libsndfile1 libsord-0-0 libsoxr0
+clip	Install ffmpeg	2026-12-14T12:11:40.3367979Z   libspeex1 libsratom-0-0 libsrt1.5-gnutls libssh-4 libsvtav1enc2
+clip	Install ffmpeg	2026-12-14T12:11:40.3368668Z   libswresample6 libswscale9 libtheoradec2 libtheoraenc2 libtwolame0
+clip	Install ffmpeg	2026-12-14T12:11:40.3369356Z   libudfread3 libunibreak6 libva-drm2 libva-x11-2 libva2 libvdpau1
+clip	Install ffmpeg	2026-12-14T12:11:40.3370030Z   libvidstab1.1 libvorbisenc2 libvpl2 libvpx12 libx264-165 libx265-215
+clip	Install ffmpeg	2026-12-14T12:11:40.3370719Z   libxcb-shape0 libxv1 libxvidcore4 libzimg2 libzix-0-0 libzvbi-common
+clip	Install ffmpeg	2026-12-14T12:11:40.3371920Z   libzvbi0t64 ocl-icd-libopencl1
+clip	Install ffmpeg	2026-12-14T12:11:40.3583123Z 0 upgraded, 81 newly installed, 0 to remove and 207 not upgraded.
+clip	Install ffmpeg	2026-12-14T12:11:40.3583659Z Need to get 66.4 MB of archives.
+clip	Install ffmpeg	2026-12-14T12:11:40.3584453Z After this operation, 174 MB of additional disk space will be used.
+clip	Install ffmpeg	2026-12-14T12:11:40.3585521Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+clip	Install ffmpeg	2026-12-14T12:11:40.3789204Z Get:2 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 libva2 amd64 2.23.0-1ubuntu1.1 [77.2 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.3821026Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 libva-drm2 amd64 2.23.0-1ubuntu1.1 [7142 B]
+clip	Install ffmpeg	2026-12-14T12:11:40.3837967Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 libva-x11-2 amd64 2.23.0-1ubuntu1.1 [12.3 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.3852988Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libvdpau1 amd64 1.5-4 [27.7 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.3870150Z Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libvpl2 amd64 1:2.16.0-1 [135 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.3895766Z Get:7 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 ocl-icd-libopencl1 amd64 2.3.4-1 [41.0 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.3914587Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libavutil60 amd64 7:8.0.1-3ubuntu2 [485 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.3959318Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcodec2-1.2 amd64 1.2.0-4 [9016 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.4438679Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libdav1d7 amd64 1.5.3-1 [561 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.4485487Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgsm1 amd64 1.0.23-2 [30.2 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.4504226Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libmpg123-0t64 amd64 1.33.3-2 [180 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.4530058Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libmp3lame0 amd64 3.101~svn6525+dfsg-2ubuntu0.1 [123 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.4552594Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libopus0 amd64 1.6.1-1 [3557 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.4786904Z Get:15 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 librav1e0.8 amd64 0.8.1-7 [1062 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.4855212Z Get:16 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libshine3 amd64 3.1.1-3build1 [24.9 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.4872201Z Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libspeex1 amd64 1.2.1-3ubuntu0.26.04.1 [64.1 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.4895780Z Get:18 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libsvtav1enc2 amd64 2.3.0+dfsg-1build1 [2782 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.5079174Z Get:19 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libsoxr0 amd64 0.1.3-4.1 [82.0 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.5100511Z Get:20 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libswresample6 amd64 7:8.0.1-3ubuntu2 [80.9 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.5568235Z Get:21 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libtheoradec2 amd64 1.2.0+dfsg-6 [56.5 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.5588209Z Get:22 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libtheoraenc2 amd64 1.2.0+dfsg-6 [108 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.5610281Z Get:23 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libtwolame0 amd64 0.4.0-2build4 [53.3 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.5628014Z Get:24 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libvorbisenc2 amd64 1.3.7-3build2 [79.9 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.5659679Z Get:25 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libvpx12 amd64 1.16.0-3 [1257 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.5813841Z Get:26 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libx264-165 amd64 2:0.165.3222+gitb35605ac-3build1 [610 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.5879858Z Get:27 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libx265-215 amd64 4.1-4 [1321 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6000928Z Get:28 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libxvidcore4 amd64 2:1.3.7-3 [221 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6029102Z Get:29 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libzvbi-common all 0.2.44-1ubuntu2 [43.0 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6046878Z Get:30 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libzvbi0t64 amd64 0.2.44-1ubuntu2 [266 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6083674Z Get:31 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libavcodec62 amd64 7:8.0.1-3ubuntu2 [10.2 MB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6662041Z Get:32 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libraw1394-11 amd64 2.1.2-2build4 [26.3 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6681621Z Get:33 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libavc1394-0 amd64 0.5.4-5build4 [15.9 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6698365Z Get:34 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libunibreak6 amd64 6.1-3build1 [25.0 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6715253Z Get:35 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libass9 amd64 1:0.17.4-2 [117 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6737856Z Get:36 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libudfread3 amd64 1.2.0-2 [17.2 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6753724Z Get:37 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libbluray3 amd64 1:1.4.1-1 [133 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.6777706Z Get:38 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libchromaprint1 amd64 1.6.0-2build1 [34.0 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7209920Z Get:39 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libdvdread8t64 amd64 7.0.1-1 [63.8 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7229738Z Get:40 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libdvdnav4 amd64 7.0.0-2 [40.0 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7246953Z Get:41 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgme0 amd64 0.6.4-1 [145 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7272118Z Get:42 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libopenmpt0t64 amd64 0.8.4-1 [749 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7325408Z Get:43 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcjson1 amd64 1.7.19-2 [22.9 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7343173Z Get:44 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libmbedcrypto16 amd64 3.6.5-0.1ubuntu2 [262 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7371963Z Get:45 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 librist4 amd64 0.2.11+dfsg-1build1 [76.9 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7392045Z Get:46 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libsrt1.5-gnutls amd64 1.5.4-3 [342 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7425745Z Get:47 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libssh-4 amd64 0.11.3-1ubuntu2.1 [209 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7451441Z Get:48 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libavformat62 amd64 7:8.0.1-3ubuntu2 [1330 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7532987Z Get:49 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libbs2b0 amd64 3.1.0+dfsg-8build1 [11.5 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.7554708Z Get:50 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libflite1 amd64 2.2-7build1 [13.5 MB]
+clip	Install ffmpeg	2026-12-14T12:11:40.8326205Z Get:51 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libserd-0-0 amd64 0.32.6-1 [44.5 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.8352839Z Get:52 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libzix-0-0 amd64 0.8.0-1 [25.2 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.8360258Z Get:53 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libsord-0-0 amd64 0.16.20-1 [16.2 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.8375591Z Get:54 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libsratom-0-0 amd64 0.6.20-1 [17.9 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.8391815Z Get:55 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 liblilv-0-0 amd64 0.26.2-1 [44.4 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.8410838Z Get:56 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libmysofa1 amd64 1.3.3+dfsg-1ubuntu2 [1159 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.8494295Z Get:57 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libplacebo360 amd64 7.360.0-3 [2985 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.9358394Z Get:58 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libsamplerate0 amd64 0.2.2-4build2 [1342 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.9486622Z Get:59 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 librubberband3 amd64 4.0.0+dfsg-2ubuntu1 [154 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.9510586Z Get:60 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libswscale9 amd64 7:8.0.1-3ubuntu2 [544 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.9597883Z Get:61 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libvidstab1.1 amd64 1.1.0-2.1 [40.2 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.9628278Z Get:62 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libzimg2 amd64 3.0.6+ds1-1 [196 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.9673622Z Get:63 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libavfilter11 amd64 7:8.0.1-3ubuntu2 [5073 kB]
+clip	Install ffmpeg	2026-12-14T12:11:40.9987094Z Get:64 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libcdio19t64 amd64 2.2.0-4build1 [64.8 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0007370Z Get:65 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libcdio-cdda2t64 amd64 10.2+2.0.2-2 [17.1 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0025397Z Get:66 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libcdio-paranoia2t64 amd64 10.2+2.0.2-2 [17.3 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0041013Z Get:67 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libdc1394-25 amd64 2.2.6-6 [101 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0064474Z Get:68 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libiec61883-0 amd64 1.2.0-8 [26.0 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0084054Z Get:69 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libjack-jackd2-0 amd64 1.9.22~dfsg-5build1 [294 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0115482Z Get:70 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libopenal-data all 1:1.25.1-2 [163 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0140324Z Get:71 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libopenal1 amd64 1:1.25.1-2 [775 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0200062Z Get:72 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libasyncns0 amd64 0.8-7 [12.5 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0216171Z Get:73 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libflac14 amd64 1.5.0+ds-5 [172 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0241553Z Get:74 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libsndfile1 amd64 1.2.2-4ubuntu0.26.04.2 [227 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0270634Z Get:75 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpulse0 amd64 1:17.0+dfsg1-2ubuntu4 [295 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0304668Z Get:76 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcb-shape0 amd64 1.17.0-2ubuntu1 [6196 B]
+clip	Install ffmpeg	2026-12-14T12:11:41.0809200Z Get:77 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxv1 amd64 2:1.0.13-1 [11.0 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0826638Z Get:78 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libavdevice62 amd64 7:8.0.1-3ubuntu2 [76.5 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0847010Z Get:79 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libdecor-0-0 amd64 0.2.5-1 [16.5 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0863641Z Get:80 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libsdl2-classic amd64 2.32.10+dfsg-6 [716 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0929194Z Get:81 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libsdl2-2.0-0 amd64 2.32.10+dfsg-6 [14.0 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.0946601Z Get:82 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 ffmpeg amd64 7:8.0.1-3ubuntu2 [2036 kB]
+clip	Install ffmpeg	2026-12-14T12:11:41.4885233Z Fetched 66.4 MB in 1s (85.8 MB/s)
+clip	Install ffmpeg	2026-12-14T12:11:41.5128696Z Selecting previously unselected package libva2:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:41.5426824Z (Reading database ... 
+clip	Install ffmpeg	2026-12-14T12:11:41.5427279Z (Reading database ... 5%
+clip	Install ffmpeg	2026-12-14T12:11:41.5427641Z (Reading database ... 10%
+clip	Install ffmpeg	2026-12-14T12:11:41.5428002Z (Reading database ... 15%
+clip	Install ffmpeg	2026-12-14T12:11:41.5428338Z (Reading database ... 20%
+clip	Install ffmpeg	2026-12-14T12:11:41.5429037Z (Reading database ... 25%
+clip	Install ffmpeg	2026-12-14T12:11:41.5429608Z (Reading database ... 30%
+clip	Install ffmpeg	2026-12-14T12:11:41.5430066Z (Reading database ... 35%
+clip	Install ffmpeg	2026-12-14T12:11:41.5430810Z (Reading database ... 40%
+clip	Install ffmpeg	2026-12-14T12:11:41.5431146Z (Reading database ... 45%
+clip	Install ffmpeg	2026-12-14T12:11:41.5431908Z (Reading database ... 50%
+clip	Install ffmpeg	2026-12-14T12:11:41.5755807Z (Reading database ... 55%
+clip	Install ffmpeg	2026-12-14T12:11:41.6138160Z (Reading database ... 60%
+clip	Install ffmpeg	2026-12-14T12:11:41.6509702Z (Reading database ... 65%
+clip	Install ffmpeg	2026-12-14T12:11:41.6896648Z (Reading database ... 70%
+clip	Install ffmpeg	2026-12-14T12:11:41.7346530Z (Reading database ... 75%
+clip	Install ffmpeg	2026-12-14T12:11:41.8134581Z (Reading database ... 80%
+clip	Install ffmpeg	2026-12-14T12:11:41.9559702Z (Reading database ... 85%
+clip	Install ffmpeg	2026-12-14T12:11:42.1122231Z (Reading database ... 90%
+clip	Install ffmpeg	2026-12-14T12:11:42.2634819Z (Reading database ... 95%
+clip	Install ffmpeg	2026-12-14T12:11:42.2635354Z (Reading database ... 100%
+clip	Install ffmpeg	2026-12-14T12:11:42.2635937Z (Reading database ... 214387 files and directories currently installed.)
+clip	Install ffmpeg	2026-12-14T12:11:42.2673660Z Preparing to unpack .../00-libva2_2.23.0-1ubuntu1.1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.2973232Z Unpacking libva2:amd64 (2.23.0-1ubuntu1.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.3221671Z Selecting previously unselected package libva-drm2:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.3352131Z Preparing to unpack .../01-libva-drm2_2.23.0-1ubuntu1.1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.3362892Z Unpacking libva-drm2:amd64 (2.23.0-1ubuntu1.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.3615747Z Selecting previously unselected package libva-x11-2:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.3748307Z Preparing to unpack .../02-libva-x11-2_2.23.0-1ubuntu1.1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.3757020Z Unpacking libva-x11-2:amd64 (2.23.0-1ubuntu1.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.3976344Z Selecting previously unselected package libvdpau1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.4102509Z Preparing to unpack .../03-libvdpau1_1.5-4_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.4111909Z Unpacking libvdpau1:amd64 (1.5-4) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.4346476Z Selecting previously unselected package libvpl2.
+clip	Install ffmpeg	2026-12-14T12:11:42.4475072Z Preparing to unpack .../04-libvpl2_1%3a2.16.0-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.4483364Z Unpacking libvpl2 (1:2.16.0-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.4721545Z Selecting previously unselected package ocl-icd-libopencl1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.4850687Z Preparing to unpack .../05-ocl-icd-libopencl1_2.3.4-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.4858423Z Unpacking ocl-icd-libopencl1:amd64 (2.3.4-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.5557440Z Selecting previously unselected package libavutil60:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.5686184Z Preparing to unpack .../06-libavutil60_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.5695548Z Unpacking libavutil60:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.5974472Z Selecting previously unselected package libcodec2-1.2:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.6102328Z Preparing to unpack .../07-libcodec2-1.2_1.2.0-4_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.6110158Z Unpacking libcodec2-1.2:amd64 (1.2.0-4) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.6904423Z Selecting previously unselected package libdav1d7:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.7040300Z Preparing to unpack .../08-libdav1d7_1.5.3-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.7051922Z Unpacking libdav1d7:amd64 (1.5.3-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.7331103Z Selecting previously unselected package libgsm1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.7465201Z Preparing to unpack .../09-libgsm1_1.0.23-2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.7473430Z Unpacking libgsm1:amd64 (1.0.23-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.7694076Z Selecting previously unselected package libmpg123-0t64:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.7827990Z Preparing to unpack .../10-libmpg123-0t64_1.33.3-2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.7837391Z Unpacking libmpg123-0t64:amd64 (1.33.3-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.8079963Z Selecting previously unselected package libmp3lame0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.8214289Z Preparing to unpack .../11-libmp3lame0_3.101~svn6525+dfsg-2ubuntu0.1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.8223015Z Unpacking libmp3lame0:amd64 (3.101~svn6525+dfsg-2ubuntu0.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.8450726Z Selecting previously unselected package libopus0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.8583747Z Preparing to unpack .../12-libopus0_1.6.1-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.8592963Z Unpacking libopus0:amd64 (1.6.1-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.9000382Z Selecting previously unselected package librav1e0.8:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.9132074Z Preparing to unpack .../13-librav1e0.8_0.8.1-7_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.9140149Z Unpacking librav1e0.8:amd64 (0.8.1-7) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.9499149Z Selecting previously unselected package libshine3:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.9630507Z Preparing to unpack .../14-libshine3_3.1.1-3build1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.9639260Z Unpacking libshine3:amd64 (3.1.1-3build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:42.9852297Z Selecting previously unselected package libspeex1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:42.9986167Z Preparing to unpack .../15-libspeex1_1.2.1-3ubuntu0.26.04.1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:42.9994972Z Unpacking libspeex1:amd64 (1.2.1-3ubuntu0.26.04.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.0269839Z Selecting previously unselected package libsvtav1enc2:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.0402432Z Preparing to unpack .../16-libsvtav1enc2_2.3.0+dfsg-1build1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.0410263Z Unpacking libsvtav1enc2:amd64 (2.3.0+dfsg-1build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.0942532Z Selecting previously unselected package libsoxr0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.1076480Z Preparing to unpack .../17-libsoxr0_0.1.3-4.1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.1085254Z Unpacking libsoxr0:amd64 (0.1.3-4.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.1338972Z Selecting previously unselected package libswresample6:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.1470817Z Preparing to unpack .../18-libswresample6_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.1479189Z Unpacking libswresample6:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.1717623Z Selecting previously unselected package libtheoradec2:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.1849050Z Preparing to unpack .../19-libtheoradec2_1.2.0+dfsg-6_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.1858780Z Unpacking libtheoradec2:amd64 (1.2.0+dfsg-6) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.2079694Z Selecting previously unselected package libtheoraenc2:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.2211583Z Preparing to unpack .../20-libtheoraenc2_1.2.0+dfsg-6_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.2220755Z Unpacking libtheoraenc2:amd64 (1.2.0+dfsg-6) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.2466693Z Selecting previously unselected package libtwolame0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.2595701Z Preparing to unpack .../21-libtwolame0_0.4.0-2build4_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.2605329Z Unpacking libtwolame0:amd64 (0.4.0-2build4) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.2828670Z Selecting previously unselected package libvorbisenc2:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.2958416Z Preparing to unpack .../22-libvorbisenc2_1.3.7-3build2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.2966771Z Unpacking libvorbisenc2:amd64 (1.3.7-3build2) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.3207927Z Selecting previously unselected package libvpx12:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.3336934Z Preparing to unpack .../23-libvpx12_1.16.0-3_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.3345920Z Unpacking libvpx12:amd64 (1.16.0-3) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.3729506Z Selecting previously unselected package libx264-165:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.3860623Z Preparing to unpack .../24-libx264-165_2%3a0.165.3222+gitb35605ac-3build1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.3869949Z Unpacking libx264-165:amd64 (2:0.165.3222+gitb35605ac-3build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.4178142Z Selecting previously unselected package libx265-215:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.4309450Z Preparing to unpack .../25-libx265-215_4.1-4_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.4323274Z Unpacking libx265-215:amd64 (4.1-4) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.4994989Z Selecting previously unselected package libxvidcore4:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.5129051Z Preparing to unpack .../26-libxvidcore4_2%3a1.3.7-3_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.5137247Z Unpacking libxvidcore4:amd64 (2:1.3.7-3) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.5373713Z Selecting previously unselected package libzvbi-common.
+clip	Install ffmpeg	2026-12-14T12:11:43.5506341Z Preparing to unpack .../27-libzvbi-common_0.2.44-1ubuntu2_all.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.5516495Z Unpacking libzvbi-common (0.2.44-1ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.6108503Z Selecting previously unselected package libzvbi0t64:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.6240448Z Preparing to unpack .../28-libzvbi0t64_0.2.44-1ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.6249004Z Unpacking libzvbi0t64:amd64 (0.2.44-1ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.6504659Z Selecting previously unselected package libavcodec62:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.6636363Z Preparing to unpack .../29-libavcodec62_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.6645148Z Unpacking libavcodec62:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.7976098Z Selecting previously unselected package libraw1394-11:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.8110849Z Preparing to unpack .../30-libraw1394-11_2.1.2-2build4_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.8119292Z Unpacking libraw1394-11:amd64 (2.1.2-2build4) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.8346167Z Selecting previously unselected package libavc1394-0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.8479099Z Preparing to unpack .../31-libavc1394-0_0.5.4-5build4_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.8487462Z Unpacking libavc1394-0:amd64 (0.5.4-5build4) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.8715333Z Selecting previously unselected package libunibreak6:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.8847738Z Preparing to unpack .../32-libunibreak6_6.1-3build1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.8856387Z Unpacking libunibreak6:amd64 (6.1-3build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.9089907Z Selecting previously unselected package libass9:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.9224108Z Preparing to unpack .../33-libass9_1%3a0.17.4-2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.9233173Z Unpacking libass9:amd64 (1:0.17.4-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.9466093Z Selecting previously unselected package libudfread3:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.9599727Z Preparing to unpack .../34-libudfread3_1.2.0-2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.9608133Z Unpacking libudfread3:amd64 (1.2.0-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:43.9829577Z Selecting previously unselected package libbluray3:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:43.9964117Z Preparing to unpack .../35-libbluray3_1%3a1.4.1-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:43.9973582Z Unpacking libbluray3:amd64 (1:1.4.1-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.0212654Z Selecting previously unselected package libchromaprint1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.0343896Z Preparing to unpack .../36-libchromaprint1_1.6.0-2build1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.0353478Z Unpacking libchromaprint1:amd64 (1.6.0-2build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.0576221Z Selecting previously unselected package libdvdread8t64:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.0708828Z Preparing to unpack .../37-libdvdread8t64_7.0.1-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.0717868Z Unpacking libdvdread8t64:amd64 (7.0.1-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.0956311Z Selecting previously unselected package libdvdnav4:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.1093708Z Preparing to unpack .../38-libdvdnav4_7.0.0-2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.1123226Z Unpacking libdvdnav4:amd64 (7.0.0-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.1349142Z Selecting previously unselected package libgme0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.1480485Z Preparing to unpack .../39-libgme0_0.6.4-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.1489548Z Unpacking libgme0:amd64 (0.6.4-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.1723638Z Selecting previously unselected package libopenmpt0t64:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.1854948Z Preparing to unpack .../40-libopenmpt0t64_0.8.4-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.1864105Z Unpacking libopenmpt0t64:amd64 (0.8.4-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.2173931Z Selecting previously unselected package libcjson1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.2306419Z Preparing to unpack .../41-libcjson1_1.7.19-2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.2318455Z Unpacking libcjson1:amd64 (1.7.19-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.2559952Z Selecting previously unselected package libmbedcrypto16:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.2691777Z Preparing to unpack .../42-libmbedcrypto16_3.6.5-0.1ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.2707346Z Unpacking libmbedcrypto16:amd64 (3.6.5-0.1ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.2948157Z Selecting previously unselected package librist4:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.3078931Z Preparing to unpack .../43-librist4_0.2.11+dfsg-1build1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.3088571Z Unpacking librist4:amd64 (0.2.11+dfsg-1build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.3363368Z Selecting previously unselected package libsrt1.5-gnutls:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.3494291Z Preparing to unpack .../44-libsrt1.5-gnutls_1.5.4-3_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.3503341Z Unpacking libsrt1.5-gnutls:amd64 (1.5.4-3) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.3762985Z Selecting previously unselected package libssh-4:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.3891851Z Preparing to unpack .../45-libssh-4_0.11.3-1ubuntu2.1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.3900621Z Unpacking libssh-4:amd64 (0.11.3-1ubuntu2.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.4145336Z Selecting previously unselected package libavformat62:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.4275372Z Preparing to unpack .../46-libavformat62_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.4287789Z Unpacking libavformat62:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.4642500Z Selecting previously unselected package libbs2b0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.4773161Z Preparing to unpack .../47-libbs2b0_3.1.0+dfsg-8build1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.4782083Z Unpacking libbs2b0:amd64 (3.1.0+dfsg-8build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.5025657Z Selecting previously unselected package libflite1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.5155466Z Preparing to unpack .../48-libflite1_2.2-7build1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.5163447Z Unpacking libflite1:amd64 (2.2-7build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.6238249Z Selecting previously unselected package libserd-0-0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.6372737Z Preparing to unpack .../49-libserd-0-0_0.32.6-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.6381688Z Unpacking libserd-0-0:amd64 (0.32.6-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.6625192Z Selecting previously unselected package libzix-0-0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.6759427Z Preparing to unpack .../50-libzix-0-0_0.8.0-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.6768370Z Unpacking libzix-0-0:amd64 (0.8.0-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.6999983Z Selecting previously unselected package libsord-0-0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.7132691Z Preparing to unpack .../51-libsord-0-0_0.16.20-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.7141582Z Unpacking libsord-0-0:amd64 (0.16.20-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.7360850Z Selecting previously unselected package libsratom-0-0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.7493657Z Preparing to unpack .../52-libsratom-0-0_0.6.20-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.7503159Z Unpacking libsratom-0-0:amd64 (0.6.20-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.7753618Z Selecting previously unselected package liblilv-0-0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.7884751Z Preparing to unpack .../53-liblilv-0-0_0.26.2-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.7897513Z Unpacking liblilv-0-0:amd64 (0.26.2-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.8130237Z Selecting previously unselected package libmysofa1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.8261529Z Preparing to unpack .../54-libmysofa1_1.3.3+dfsg-1ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.8269592Z Unpacking libmysofa1:amd64 (1.3.3+dfsg-1ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.8553046Z Selecting previously unselected package libplacebo360:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.8684826Z Preparing to unpack .../55-libplacebo360_7.360.0-3_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.8695224Z Unpacking libplacebo360:amd64 (7.360.0-3) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.9286211Z Selecting previously unselected package libsamplerate0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.9421642Z Preparing to unpack .../56-libsamplerate0_0.2.2-4build2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.9429898Z Unpacking libsamplerate0:amd64 (0.2.2-4build2) ...
+clip	Install ffmpeg	2026-12-14T12:11:44.9709014Z Selecting previously unselected package librubberband3:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:44.9842219Z Preparing to unpack .../57-librubberband3_4.0.0+dfsg-2ubuntu1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:44.9851711Z Unpacking librubberband3:amd64 (4.0.0+dfsg-2ubuntu1) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.0125656Z Selecting previously unselected package libswscale9:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.0258923Z Preparing to unpack .../58-libswscale9_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.0267647Z Unpacking libswscale9:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.0552732Z Selecting previously unselected package libvidstab1.1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.0687122Z Preparing to unpack .../59-libvidstab1.1_1.1.0-2.1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.0695834Z Unpacking libvidstab1.1:amd64 (1.1.0-2.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.0919886Z Selecting previously unselected package libzimg2:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.1065330Z Preparing to unpack .../60-libzimg2_3.0.6+ds1-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.1076964Z Unpacking libzimg2:amd64 (3.0.6+ds1-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.1341937Z Selecting previously unselected package libavfilter11:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.1475770Z Preparing to unpack .../61-libavfilter11_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.1485585Z Unpacking libavfilter11:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.2308866Z Selecting previously unselected package libcdio19t64:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.2444390Z Preparing to unpack .../62-libcdio19t64_2.2.0-4build1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.2458040Z Unpacking libcdio19t64:amd64 (2.2.0-4build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.2685736Z Selecting previously unselected package libcdio-cdda2t64:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.2821075Z Preparing to unpack .../63-libcdio-cdda2t64_10.2+2.0.2-2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.2830651Z Unpacking libcdio-cdda2t64:amd64 (10.2+2.0.2-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.3054998Z Selecting previously unselected package libcdio-paranoia2t64:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.3187155Z Preparing to unpack .../64-libcdio-paranoia2t64_10.2+2.0.2-2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.3196517Z Unpacking libcdio-paranoia2t64:amd64 (10.2+2.0.2-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.3427800Z Selecting previously unselected package libdc1394-25:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.3562345Z Preparing to unpack .../65-libdc1394-25_2.2.6-6_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.3577290Z Unpacking libdc1394-25:amd64 (2.2.6-6) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.3823356Z Selecting previously unselected package libiec61883-0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.3954099Z Preparing to unpack .../66-libiec61883-0_1.2.0-8_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.3966937Z Unpacking libiec61883-0:amd64 (1.2.0-8) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.4198722Z Selecting previously unselected package libjack-jackd2-0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.4330794Z Preparing to unpack .../67-libjack-jackd2-0_1.9.22~dfsg-5build1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.4401609Z Unpacking libjack-jackd2-0:amd64 (1.9.22~dfsg-5build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.4668916Z Selecting previously unselected package libopenal-data.
+clip	Install ffmpeg	2026-12-14T12:11:45.4800966Z Preparing to unpack .../68-libopenal-data_1%3a1.25.1-2_all.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.4809742Z Unpacking libopenal-data (1:1.25.1-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.5072164Z Selecting previously unselected package libopenal1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.5202533Z Preparing to unpack .../69-libopenal1_1%3a1.25.1-2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.5211536Z Unpacking libopenal1:amd64 (1:1.25.1-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.5531989Z Selecting previously unselected package libasyncns0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.5662784Z Preparing to unpack .../70-libasyncns0_0.8-7_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.5674075Z Unpacking libasyncns0:amd64 (0.8-7) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.5969682Z Selecting previously unselected package libflac14:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.6103296Z Preparing to unpack .../71-libflac14_1.5.0+ds-5_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.6113178Z Unpacking libflac14:amd64 (1.5.0+ds-5) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.6351925Z Selecting previously unselected package libsndfile1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.6483521Z Preparing to unpack .../72-libsndfile1_1.2.2-4ubuntu0.26.04.2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.6492745Z Unpacking libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.2) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.6748808Z Selecting previously unselected package libpulse0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.6884320Z Preparing to unpack .../73-libpulse0_1%3a17.0+dfsg1-2ubuntu4_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.6893687Z Unpacking libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.7174009Z Selecting previously unselected package libxcb-shape0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.7308723Z Preparing to unpack .../74-libxcb-shape0_1.17.0-2ubuntu1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.7318617Z Unpacking libxcb-shape0:amd64 (1.17.0-2ubuntu1) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.7535474Z Selecting previously unselected package libxv1:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.7668579Z Preparing to unpack .../75-libxv1_2%3a1.0.13-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.7729721Z Unpacking libxv1:amd64 (2:1.0.13-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.7959880Z Selecting previously unselected package libavdevice62:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.8091567Z Preparing to unpack .../76-libavdevice62_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.8102767Z Unpacking libavdevice62:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.8329165Z Selecting previously unselected package libdecor-0-0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.8462044Z Preparing to unpack .../77-libdecor-0-0_0.2.5-1_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.8469862Z Unpacking libdecor-0-0:amd64 (0.2.5-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.8694787Z Selecting previously unselected package libsdl2-classic:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.8826160Z Preparing to unpack .../78-libsdl2-classic_2.32.10+dfsg-6_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.8836339Z Unpacking libsdl2-classic:amd64 (2.32.10+dfsg-6) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.9139222Z Selecting previously unselected package libsdl2-2.0-0:amd64.
+clip	Install ffmpeg	2026-12-14T12:11:45.9270023Z Preparing to unpack .../79-libsdl2-2.0-0_2.32.10+dfsg-6_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.9279508Z Unpacking libsdl2-2.0-0:amd64 (2.32.10+dfsg-6) ...
+clip	Install ffmpeg	2026-12-14T12:11:45.9497071Z Selecting previously unselected package ffmpeg.
+clip	Install ffmpeg	2026-12-14T12:11:45.9627649Z Preparing to unpack .../80-ffmpeg_7%3a8.0.1-3ubuntu2_amd64v3.deb ...
+clip	Install ffmpeg	2026-12-14T12:11:45.9639640Z Unpacking ffmpeg (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0477573Z Setting up libgme0:amd64 (0.6.4-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0501035Z Setting up libchromaprint1:amd64 (1.6.0-2build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0522919Z Setting up libdvdread8t64:amd64 (7.0.1-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0543805Z Setting up libraw1394-11:amd64 (2.1.2-2build4) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0565305Z Setting up libudfread3:amd64 (1.2.0-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0611795Z Setting up libspeex1:amd64 (1.2.1-3ubuntu0.26.04.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0649683Z Setting up libshine3:amd64 (3.1.1-3build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0673362Z Setting up libvpl2 (1:2.16.0-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0695628Z Setting up libtwolame0:amd64 (0.4.0-2build4) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0717129Z Setting up libgsm1:amd64 (1.0.23-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0740270Z Setting up libsoxr0:amd64 (0.1.3-4.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0762071Z Setting up libzix-0-0:amd64 (0.8.0-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0785172Z Setting up libx264-165:amd64 (2:0.165.3222+gitb35605ac-3build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0807333Z Setting up libcodec2-1.2:amd64 (1.2.0-4) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0827626Z Setting up libmysofa1:amd64 (1.3.3+dfsg-1ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0854664Z Setting up libxcb-shape0:amd64 (1.17.0-2ubuntu1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0877660Z Setting up libcdio19t64:amd64 (2.2.0-4build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0900380Z Setting up libmpg123-0t64:amd64 (1.33.3-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0919307Z Setting up libcjson1:amd64 (1.7.19-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0963308Z Setting up libxvidcore4:amd64 (2:1.3.7-3) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.0989163Z Setting up libtheoraenc2:amd64 (1.2.0+dfsg-6) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1010638Z Setting up libcdio-cdda2t64:amd64 (10.2+2.0.2-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1033724Z Setting up librav1e0.8:amd64 (0.8.1-7) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1063892Z Setting up libtheoradec2:amd64 (1.2.0+dfsg-6) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1085532Z Setting up libvpx12:amd64 (1.16.0-3) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1117264Z Setting up libva2:amd64 (2.23.0-1ubuntu1.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1141580Z Setting up libsvtav1enc2:amd64 (2.3.0+dfsg-1build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1160617Z Setting up libopus0:amd64 (1.6.1-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1181555Z Setting up libcdio-paranoia2t64:amd64 (10.2+2.0.2-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1203196Z Setting up libdc1394-25:amd64 (2.2.6-6) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1223539Z Setting up libxv1:amd64 (2:1.0.13-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1241532Z Setting up libflac14:amd64 (1.5.0+ds-5) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1260834Z Setting up libssh-4:amd64 (0.11.3-1ubuntu2.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1280028Z Setting up libplacebo360:amd64 (7.360.0-3) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1297954Z Setting up libvidstab1.1:amd64 (1.1.0-2.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1317783Z Setting up libsrt1.5-gnutls:amd64 (1.5.4-3) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1335039Z Setting up libflite1:amd64 (2.2-7build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1353968Z Setting up libdav1d7:amd64 (1.5.3-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1375521Z Setting up libva-drm2:amd64 (2.23.0-1ubuntu1.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1396679Z Setting up ocl-icd-libopencl1:amd64 (2.3.4-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1419155Z Setting up libasyncns0:amd64 (0.8-7) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1436580Z Setting up libvdpau1:amd64 (1.5-4) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1460940Z Setting up libbs2b0:amd64 (3.1.0+dfsg-8build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1478176Z Setting up libdecor-0-0:amd64 (0.2.5-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1495418Z Setting up libzimg2:amd64 (3.0.6+ds1-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1516030Z Setting up libopenal-data (1:1.25.1-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1540669Z Setting up libbluray3:amd64 (1:1.4.1-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1560003Z Setting up libunibreak6:amd64 (6.1-3build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1584840Z Setting up libmbedcrypto16:amd64 (3.6.5-0.1ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1602783Z Setting up libx265-215:amd64 (4.1-4) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1622717Z Setting up libsamplerate0:amd64 (0.2.2-4build2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1640427Z Setting up libva-x11-2:amd64 (2.23.0-1ubuntu1.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1661358Z Setting up libopenmpt0t64:amd64 (0.8.4-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1678983Z Setting up libzvbi-common (0.2.44-1ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1696243Z Setting up libmp3lame0:amd64 (3.101~svn6525+dfsg-2ubuntu0.1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1715661Z Setting up libvorbisenc2:amd64 (1.3.7-3build2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1739158Z Setting up libdvdnav4:amd64 (7.0.0-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1756679Z Setting up libiec61883-0:amd64 (1.2.0-8) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1776549Z Setting up libserd-0-0:amd64 (0.32.6-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1793858Z Setting up libavc1394-0:amd64 (0.5.4-5build4) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1815884Z Setting up libzvbi0t64:amd64 (0.2.44-1ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1834084Z Setting up libavutil60:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1851911Z Setting up libopenal1:amd64 (1:1.25.1-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1878189Z Setting up librist4:amd64 (0.2.11+dfsg-1build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1896205Z Setting up libass9:amd64 (1:0.17.4-2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1915991Z Setting up libswscale9:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1935397Z Setting up librubberband3:amd64 (4.0.0+dfsg-2ubuntu1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1953048Z Setting up libswresample6:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1971443Z Setting up libjack-jackd2-0:amd64 (1.9.22~dfsg-5build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.1987934Z Setting up libsord-0-0:amd64 (0.16.20-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2005064Z Setting up libsratom-0-0:amd64 (0.6.20-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2042884Z Setting up libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2064690Z Setting up liblilv-0-0:amd64 (0.26.2-1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2084485Z Setting up libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2113481Z Setting up libavcodec62:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2133358Z Setting up libsdl2-classic:amd64 (2.32.10+dfsg-6) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2152872Z Setting up libavformat62:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2172449Z Setting up libavfilter11:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2194311Z Setting up libsdl2-2.0-0:amd64 (2.32.10+dfsg-6) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2211675Z Setting up libavdevice62:amd64 (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2230774Z Setting up ffmpeg (7:8.0.1-3ubuntu2) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2263651Z Processing triggers for man-db (2.13.1-1build1) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.2289370Z Not building database; man-db/auto-update is not 'true'.
+clip	Install ffmpeg	2026-12-14T12:11:46.2300724Z Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+clip	Install ffmpeg	2026-12-14T12:11:46.9258943Z 
+clip	Install ffmpeg	2026-12-14T12:11:46.9259650Z Running kernel seems to be up-to-date.
+clip	Install ffmpeg	2026-12-14T12:11:46.9260259Z 
+clip	Install ffmpeg	2026-12-14T12:11:46.9260553Z Restarting services...
+clip	Install ffmpeg	2026-12-14T12:11:46.9348219Z 
+clip	Install ffmpeg	2026-12-14T12:11:46.9348639Z Service restarts being deferred:
+clip	Install ffmpeg	2026-12-14T12:11:46.9352031Z  systemctl restart hosted-compute-agent.service
+clip	Install ffmpeg	2026-12-14T12:11:46.9352565Z 
+clip	Install ffmpeg	2026-12-14T12:11:46.9353000Z No containers need to be restarted.
+clip	Install ffmpeg	2026-12-14T12:11:46.9353421Z 
+clip	Install ffmpeg	2026-12-14T12:11:46.9353716Z No user sessions are running outdated binaries.
+clip	Install ffmpeg	2026-12-14T12:11:46.9354169Z 
+clip	Install ffmpeg	2026-12-14T12:11:46.9354593Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+clip	Run actions/setup-python@v5	﻿2026-12-14T12:11:47.7777297Z ##[group]Run actions/setup-python@v5
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7777731Z with:
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7778042Z   python-version: 3.11
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7778377Z   cache: pip
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7778710Z   cache-dependency-path: requirements.txt
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7779115Z   check-latest: false
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7781778Z   token: ***
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7782104Z   update-environment: true
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7782461Z   allow-prereleases: false
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7782799Z   freethreaded: false
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7783114Z env:
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7783563Z   CLIP_TMPDIR: /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/state/tmp
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7784085Z   CLIP_OUTDIR: 
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7785920Z   YT_CLIENT_SECRET_JSON: ***
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7789035Z   YT_TOKEN_JSON: ***
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7789346Z   MAX_CLIPS: 1
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7789644Z   PRIVACY: unlisted
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7789948Z   NO_UPLOAD: true
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.7790246Z ##[endgroup]
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.9141058Z ##[group]Installed versions
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.9266342Z (node:3415) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.9267826Z (Use `node --trace-deprecation ...` to show where the warning was created)
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.9268796Z Successfully set up CPython (3.11.18)
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.9269893Z ##[endgroup]
+clip	Run actions/setup-python@v5	2026-12-14T12:11:47.9652988Z [command]/opt/hostedtoolcache/Python/3.11.18/x64/bin/pip cache dir
+clip	Run actions/setup-python@v5	2026-12-14T12:11:48.7757179Z /home/runner/.cache/pip
+clip	Run actions/setup-python@v5	2026-12-14T12:11:48.9919475Z pip cache is not found
+clip	Install Python deps	﻿2026-12-14T12:11:49.0063727Z ##[group]Run python -m pip install --upgrade pip && python -m pip install -r requirements.txt
+clip	Install Python deps	2026-12-14T12:11:49.0064552Z ^[[36;1mpython -m pip install --upgrade pip && python -m pip install -r requirements.txt^[[0m
+clip	Install Python deps	2026-12-14T12:11:49.0100706Z shell: /usr/bin/bash -e ***0***
+clip	Install Python deps	2026-12-14T12:11:49.0101077Z env:
+clip	Install Python deps	2026-12-14T12:11:49.0101804Z   CLIP_TMPDIR: /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/state/tmp
+clip	Install Python deps	2026-12-14T12:11:49.0102345Z   CLIP_OUTDIR: 
+clip	Install Python deps	2026-12-14T12:11:49.0104200Z   YT_CLIENT_SECRET_JSON: ***
+clip	Install Python deps	2026-12-14T12:11:49.0107328Z   YT_TOKEN_JSON: ***
+clip	Install Python deps	2026-12-14T12:11:49.0107650Z   MAX_CLIPS: 1
+clip	Install Python deps	2026-12-14T12:11:49.0107948Z   PRIVACY: unlisted
+clip	Install Python deps	2026-12-14T12:11:49.0108256Z   NO_UPLOAD: true
+clip	Install Python deps	2026-12-14T12:11:49.0108648Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Install Python deps	2026-12-14T12:11:49.0109197Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+clip	Install Python deps	2026-12-14T12:11:49.0109737Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Install Python deps	2026-12-14T12:11:49.0110232Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Install Python deps	2026-12-14T12:11:49.0110756Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Install Python deps	2026-12-14T12:11:49.0111561Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+clip	Install Python deps	2026-12-14T12:11:49.0112024Z ##[endgroup]
+clip	Install Python deps	2026-12-14T12:11:49.9239201Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (26.3)
+clip	Install Python deps	2026-12-14T12:11:50.0339179Z Collecting pip
+clip	Install Python deps	2026-12-14T12:11:50.1036554Z   Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+clip	Install Python deps	2026-12-14T12:11:50.1262110Z Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+clip	Install Python deps	2026-12-14T12:11:50.2277004Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 34.3 MB/s  0:00:00
+clip	Install Python deps	2026-12-14T12:11:50.3703022Z Installing collected packages: pip
+clip	Install Python deps	2026-12-14T12:11:50.3704444Z   Attempting uninstall: pip
+clip	Install Python deps	2026-12-14T12:11:50.3717633Z     Found existing installation: pip 26.3
+clip	Install Python deps	2026-12-14T12:11:50.4354240Z     Uninstalling pip-26.3:
+clip	Install Python deps	2026-12-14T12:11:50.4414612Z       Successfully uninstalled pip-26.3
+clip	Install Python deps	2026-12-14T12:11:51.3519225Z Successfully installed pip-26.3.1
+clip	Install Python deps	2026-12-14T12:11:51.8598943Z Collecting yt-dlp==2026.11.23 (from -r requirements.txt (line 3))
+clip	Install Python deps	2026-12-14T12:11:51.9285433Z   Downloading yt_dlp-2026.11.23-py3-none-any.whl.metadata (183 kB)
+clip	Install Python deps	2026-12-14T12:11:52.0096176Z Collecting youtube-transcript-api==1.2.6 (from -r requirements.txt (line 4))
+clip	Install Python deps	2026-12-14T12:11:52.0288864Z   Downloading youtube_transcript_api-1.2.6-py3-none-any.whl.metadata (26 kB)
+clip	Install Python deps	2026-12-14T12:11:52.0579441Z Collecting defusedxml<0.8.0,>=0.7.1 (from youtube-transcript-api==1.2.6->-r requirements.txt (line 4))
+clip	Install Python deps	2026-12-14T12:11:52.0775071Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+clip	Install Python deps	2026-12-14T12:11:52.1173675Z Collecting requests (from youtube-transcript-api==1.2.6->-r requirements.txt (line 4))
+clip	Install Python deps	2026-12-14T12:11:52.1367764Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+clip	Install Python deps	2026-12-14T12:11:52.2828642Z Collecting charset_normalizer<4,>=2 (from requests->youtube-transcript-api==1.2.6->-r requirements.txt (line 4))
+clip	Install Python deps	2026-12-14T12:11:52.3028155Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+clip	Install Python deps	2026-12-14T12:11:52.3345673Z Collecting idna<4,>=2.5 (from requests->youtube-transcript-api==1.2.6->-r requirements.txt (line 4))
+clip	Install Python deps	2026-12-14T12:11:52.3539757Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+clip	Install Python deps	2026-12-14T12:11:52.3885705Z Collecting urllib3<3,>=1.26 (from requests->youtube-transcript-api==1.2.6->-r requirements.txt (line 4))
+clip	Install Python deps	2026-12-14T12:11:52.4079185Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+clip	Install Python deps	2026-12-14T12:11:52.4398364Z Collecting certifi>=2023.5.7 (from requests->youtube-transcript-api==1.2.6->-r requirements.txt (line 4))
+clip	Install Python deps	2026-12-14T12:11:52.4629893Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+clip	Install Python deps	2026-12-14T12:11:52.4882200Z Downloading yt_dlp-2026.11.23-py3-none-any.whl (3.2 MB)
+clip	Install Python deps	2026-12-14T12:11:52.5620845Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 56.5 MB/s  0:00:00
+clip	Install Python deps	2026-12-14T12:11:52.5828545Z Downloading youtube_transcript_api-1.2.6-py3-none-any.whl (486 kB)
+clip	Install Python deps	2026-12-14T12:11:52.6077745Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+clip	Install Python deps	2026-12-14T12:11:52.6292425Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+clip	Install Python deps	2026-12-14T12:11:52.6510480Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+clip	Install Python deps	2026-12-14T12:11:52.6726353Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+clip	Install Python deps	2026-12-14T12:11:52.6938700Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+clip	Install Python deps	2026-12-14T12:11:52.7152008Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+clip	Install Python deps	2026-12-14T12:11:52.7951074Z Installing collected packages: yt-dlp, urllib3, idna, defusedxml, charset_normalizer, certifi, requests, youtube-transcript-api
+clip	Install Python deps	2026-12-14T12:11:54.7434240Z 
+clip	Install Python deps	2026-12-14T12:11:54.7445360Z Successfully installed certifi-2026.11.20 charset_normalizer-3.5.3 defusedxml-0.7.1 idna-3.22 requests-2.34.2 urllib3-2.8.0 youtube-transcript-api-1.2.6 yt-dlp-2026.11.23
+clip	Check yt-dlp and node	﻿2026-12-14T12:11:54.8022244Z ##[group]Run python -m yt_dlp --version
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8022777Z ^[[36;1mpython -m yt_dlp --version^[[0m
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8023162Z ^[[36;1mnode --version^[[0m
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8055518Z shell: /usr/bin/bash -e ***0***
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8055905Z env:
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8056362Z   CLIP_TMPDIR: /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/state/tmp
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8056906Z   CLIP_OUTDIR: 
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8058775Z   YT_CLIENT_SECRET_JSON: ***
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8062244Z   YT_TOKEN_JSON: ***
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8062580Z   MAX_CLIPS: 1
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8063085Z   PRIVACY: unlisted
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8063397Z   NO_UPLOAD: true
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8063781Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8064334Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8064874Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8065362Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8065868Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8066355Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+clip	Check yt-dlp and node	2026-12-14T12:11:54.8066780Z ##[endgroup]
+clip	Check yt-dlp and node	2026-12-14T12:11:55.0976870Z 2026.11.23
+clip	Check yt-dlp and node	2026-12-14T12:11:55.1821822Z v24.22.3
+clip	Install fonts	﻿2026-12-14T12:11:55.1898799Z ##[group]Run mkdir -p "$HOME/.fonts"
+clip	Install fonts	2026-12-14T12:11:55.1899288Z ^[[36;1mmkdir -p "$HOME/.fonts"^[[0m
+clip	Install fonts	2026-12-14T12:11:55.1899674Z ^[[36;1mcp assets/*.ttf "$HOME/.fonts/"^[[0m
+clip	Install fonts	2026-12-14T12:11:55.1900058Z ^[[36;1mfc-cache -f^[[0m
+clip	Install fonts	2026-12-14T12:11:55.1900431Z ^[[36;1mfc-list | grep -i -E "anton|poppins" | head^[[0m
+clip	Install fonts	2026-12-14T12:11:55.1932769Z shell: /usr/bin/bash -e ***0***
+clip	Install fonts	2026-12-14T12:11:55.1933148Z env:
+clip	Install fonts	2026-12-14T12:11:55.1933615Z   CLIP_TMPDIR: /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/state/tmp
+clip	Install fonts	2026-12-14T12:11:55.1934153Z   CLIP_OUTDIR: 
+clip	Install fonts	2026-12-14T12:11:55.1936073Z   YT_CLIENT_SECRET_JSON: ***
+clip	Install fonts	2026-12-14T12:11:55.1939226Z   YT_TOKEN_JSON: ***
+clip	Install fonts	2026-12-14T12:11:55.1939544Z   MAX_CLIPS: 1
+clip	Install fonts	2026-12-14T12:11:55.1939846Z   PRIVACY: unlisted
+clip	Install fonts	2026-12-14T12:11:55.1940157Z   NO_UPLOAD: true
+clip	Install fonts	2026-12-14T12:11:55.1940536Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Install fonts	2026-12-14T12:11:55.1941092Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+clip	Install fonts	2026-12-14T12:11:55.1941938Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Install fonts	2026-12-14T12:11:55.1942438Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Install fonts	2026-12-14T12:11:55.1942924Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Install fonts	2026-12-14T12:11:55.1943426Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+clip	Install fonts	2026-12-14T12:11:55.1943851Z ##[endgroup]
+clip	Install fonts	2026-12-14T12:11:57.3175361Z /home/runner/.fonts/Poppins-Bold.ttf: Poppins:style=Bold
+clip	Install fonts	2026-12-14T12:11:57.3176279Z /home/runner/.fonts/Anton-Regular.ttf: Anton:style=Regular
+clip	Install fonts	2026-12-14T12:11:57.3177069Z /home/runner/.fonts/Poppins-ExtraBold.ttf: Poppins,Poppins ExtraBold:style=ExtraBold,Regular
+clip	Verify credentials present	﻿2026-12-14T12:11:57.3228450Z ##[group]Run test -n "$YT_CLIENT_SECRET_JSON" || *** echo "::error::missing secret YT_CLIENT_SECRET_JSON"; exit 1; ***
+clip	Verify credentials present	2026-12-14T12:11:57.3229411Z ^[[36;1mtest -n "$YT_CLIENT_SECRET_JSON" || *** echo "::error::missing secret YT_CLIENT_SECRET_JSON"; exit 1; ***^[[0m
+clip	Verify credentials present	2026-12-14T12:11:57.3230119Z ^[[36;1mif [ "$NO_UPLOAD" = "true" ]; then echo "render-only run"; else^[[0m
+clip	Verify credentials present	2026-12-14T12:11:57.3230753Z ^[[36;1m  test -n "$YT_TOKEN_JSON" || *** echo "::error::missing secret YT_TOKEN_JSON"; exit 1; ***^[[0m
+clip	Verify credentials present	2026-12-14T12:11:57.3231557Z ^[[36;1mfi^[[0m
+clip	Verify credentials present	2026-12-14T12:11:57.3263955Z shell: /usr/bin/bash -e ***0***
+clip	Verify credentials present	2026-12-14T12:11:57.3264345Z env:
+clip	Verify credentials present	2026-12-14T12:11:57.3264813Z   CLIP_TMPDIR: /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/state/tmp
+clip	Verify credentials present	2026-12-14T12:11:57.3265344Z   CLIP_OUTDIR: 
+clip	Verify credentials present	2026-12-14T12:11:57.3267264Z   YT_CLIENT_SECRET_JSON: ***
+clip	Verify credentials present	2026-12-14T12:11:57.3270454Z   YT_TOKEN_JSON: ***
+clip	Verify credentials present	2026-12-14T12:11:57.3270772Z   MAX_CLIPS: 1
+clip	Verify credentials present	2026-12-14T12:11:57.3271079Z   PRIVACY: unlisted
+clip	Verify credentials present	2026-12-14T12:11:57.3271665Z   NO_UPLOAD: true
+clip	Verify credentials present	2026-12-14T12:11:57.3272055Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Verify credentials present	2026-12-14T12:11:57.3272608Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+clip	Verify credentials present	2026-12-14T12:11:57.3273152Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Verify credentials present	2026-12-14T12:11:57.3273636Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Verify credentials present	2026-12-14T12:11:57.3274133Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Verify credentials present	2026-12-14T12:11:57.3274627Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+clip	Verify credentials present	2026-12-14T12:11:57.3275233Z ##[endgroup]
+clip	Verify credentials present	2026-12-14T12:11:57.3326449Z render-only run
+clip	Run pipeline	﻿2026-12-14T12:11:57.3357914Z ##[group]Run mkdir -p state/tmp
+clip	Run pipeline	2026-12-14T12:11:57.3358360Z ^[[36;1mmkdir -p state/tmp^[[0m
+clip	Run pipeline	2026-12-14T12:11:57.3358755Z ^[[36;1mif [ "$NO_UPLOAD" = "true" ]; then^[[0m
+clip	Run pipeline	2026-12-14T12:11:57.3359333Z ^[[36;1m  python3 daily/daily.py auto --max "$MAX_CLIPS" --privacy "$PRIVACY" --no-upload^[[0m
+clip	Run pipeline	2026-12-14T12:11:57.3359865Z ^[[36;1melse^[[0m
+clip	Run pipeline	2026-12-14T12:11:57.3360319Z ^[[36;1m  python3 daily/daily.py auto --max "$MAX_CLIPS" --privacy "$PRIVACY"^[[0m
+clip	Run pipeline	2026-12-14T12:11:57.3360823Z ^[[36;1mfi^[[0m
+clip	Run pipeline	2026-12-14T12:11:57.3389276Z shell: /usr/bin/bash -e ***0***
+clip	Run pipeline	2026-12-14T12:11:57.3389650Z env:
+clip	Run pipeline	2026-12-14T12:11:57.3390115Z   CLIP_TMPDIR: /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/state/tmp
+clip	Run pipeline	2026-12-14T12:11:57.3390645Z   CLIP_OUTDIR: 
+clip	Run pipeline	2026-12-14T12:11:57.3392779Z   YT_CLIENT_SECRET_JSON: ***
+clip	Run pipeline	2026-12-14T12:11:57.3395938Z   YT_TOKEN_JSON: ***
+clip	Run pipeline	2026-12-14T12:11:57.3396266Z   MAX_CLIPS: 1
+clip	Run pipeline	2026-12-14T12:11:57.3396577Z   PRIVACY: unlisted
+clip	Run pipeline	2026-12-14T12:11:57.3396904Z   NO_UPLOAD: true
+clip	Run pipeline	2026-12-14T12:11:57.3397290Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Run pipeline	2026-12-14T12:11:57.3397879Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+clip	Run pipeline	2026-12-14T12:11:57.3398436Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Run pipeline	2026-12-14T12:11:57.3398937Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Run pipeline	2026-12-14T12:11:57.3399437Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Run pipeline	2026-12-14T12:11:57.3399936Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+clip	Run pipeline	2026-12-14T12:11:57.3400368Z ##[endgroup]
+clip	Run pipeline	2026-12-14T12:13:57.0940524Z scan: 6 source candidates, 24 trending shorts -> /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/work/daily/2026-12-14
+clip	Run pipeline	2026-12-14T12:13:57.0942053Z       28,614 v/h | foltyn             | 662s | I Tried To Escape GTA 6!
+clip	Run pipeline	2026-12-14T12:13:57.0943027Z       17,638 v/h | tmartn             | 1328s | Building the Best Car in GTA 6 (Max Level On & Off Road Setu
+clip	Run pipeline	2026-12-14T12:13:57.0944084Z       15,328 v/h | foltyn             | 1058s | I Snuck Inside The PRISON In GTA 6..
+clip	Run pipeline	2026-12-14T12:13:57.0945035Z       11,874 v/h | foltyn             | 985s | I Followed GANG MEMBERS In GTA 6 For 24 Hours..
+clip	Run pipeline	2026-12-14T12:13:57.0947530Z        5,309 v/h | tmartn             | 3369s | GTA 6 - Part 49 - Full Gellhorn Raceway Mission Line (All Ra
+clip	Run pipeline	2026-12-14T12:13:57.0948648Z        2,598 v/h | tmartn             | 1652s | GTA 6 - What Happens if you Fail the Sinfrontera Heist? (Alt
+clip	Run pipeline	2026-12-14T12:13:57.0949464Z auto: nothing usable
+clip	Commit ledger	﻿2026-12-14T12:13:57.1083161Z ##[group]Run git config user.name "clip-bot"
+clip	Commit ledger	2026-12-14T12:13:57.1083656Z ^[[36;1mgit config user.name "clip-bot"^[[0m
+clip	Commit ledger	2026-12-14T12:13:57.1084146Z ^[[36;1mgit config user.email "clip-bot@users.noreply.github.com"^[[0m
+clip	Commit ledger	2026-12-14T12:13:57.1084703Z ^[[36;1mgit add -f work/daily/ledger.json 2>/dev/null || true^[[0m
+clip	Commit ledger	2026-12-14T12:13:57.1085231Z ^[[36;1mgit add -f work/daily/*/ready/*/meta.json 2>/dev/null || true^[[0m
+clip	Commit ledger	2026-12-14T12:13:57.1085720Z ^[[36;1mif git diff --cached --quiet; then^[[0m
+clip	Commit ledger	2026-12-14T12:13:57.1086117Z ^[[36;1m  echo "no ledger change"^[[0m
+clip	Commit ledger	2026-12-14T12:13:57.1086456Z ^[[36;1melse^[[0m
+clip	Commit ledger	2026-12-14T12:13:57.1086806Z ^[[36;1m  git commit -m "chore: ledger $(date -u +%F)"^[[0m
+clip	Commit ledger	2026-12-14T12:13:57.1087210Z ^[[36;1m  git push^[[0m
+clip	Commit ledger	2026-12-14T12:13:57.1087512Z ^[[36;1mfi^[[0m
+clip	Commit ledger	2026-12-14T12:13:57.1119297Z shell: /usr/bin/bash -e ***0***
+clip	Commit ledger	2026-12-14T12:13:57.1119673Z env:
+clip	Commit ledger	2026-12-14T12:13:57.1120144Z   CLIP_TMPDIR: /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/state/tmp
+clip	Commit ledger	2026-12-14T12:13:57.1120677Z   CLIP_OUTDIR: 
+clip	Commit ledger	2026-12-14T12:13:57.1122681Z   YT_CLIENT_SECRET_JSON: ***
+clip	Commit ledger	2026-12-14T12:13:57.1125817Z   YT_TOKEN_JSON: ***
+clip	Commit ledger	2026-12-14T12:13:57.1126130Z   MAX_CLIPS: 1
+clip	Commit ledger	2026-12-14T12:13:57.1126427Z   PRIVACY: unlisted
+clip	Commit ledger	2026-12-14T12:13:57.1126733Z   NO_UPLOAD: true
+clip	Commit ledger	2026-12-14T12:13:57.1127118Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Commit ledger	2026-12-14T12:13:57.1127683Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+clip	Commit ledger	2026-12-14T12:13:57.1128432Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Commit ledger	2026-12-14T12:13:57.1128934Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Commit ledger	2026-12-14T12:13:57.1129420Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Commit ledger	2026-12-14T12:13:57.1129916Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+clip	Commit ledger	2026-12-14T12:13:57.1130342Z ##[endgroup]
+clip	Commit ledger	2026-12-14T12:13:57.1301340Z no ledger change
+clip	Upload clips as artifacts	﻿2026-12-14T12:13:57.1381492Z ##[group]Run actions/upload-artifact@v4
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1381938Z with:
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1382245Z   name: clips-49283211671
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1382599Z   path: work/daily/**/ready/**/*.mp4
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1382974Z   if-no-files-found: warn
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1383311Z   retention-days: 3
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1383631Z   compression-level: 6
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1383951Z   overwrite: false
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1384277Z   include-hidden-files: false
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1384610Z env:
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1385071Z   CLIP_TMPDIR: /home/runner/work/viral-clipper-cloud/viral-clipper-cloud/state/tmp
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1385605Z   CLIP_OUTDIR: 
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1387460Z   YT_CLIENT_SECRET_JSON: ***
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1390579Z   YT_TOKEN_JSON: ***
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1390898Z   MAX_CLIPS: 1
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1391380Z   PRIVACY: unlisted
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1391712Z   NO_UPLOAD: true
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1392096Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1392645Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1393221Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1393722Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1394215Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1394724Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+clip	Upload clips as artifacts	2026-12-14T12:13:57.1395154Z ##[endgroup]
+clip	Upload clips as artifacts	2026-12-14T12:13:57.3074116Z (node:3644) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+clip	Upload clips as artifacts	2026-12-14T12:13:57.3075111Z (Use `node --trace-deprecation ...` to show where the warning was created)
+clip	Upload clips as artifacts	2026-12-14T12:13:57.3183560Z ##[warning]No files were found with the provided path: work/daily/**/ready/**/*.mp4. No artifacts will be uploaded.
+clip	Post Run actions/setup-python@v5	﻿2026-12-14T12:13:57.3438395Z Post job cleanup.
+clip	Post Run actions/setup-python@v5	2026-12-14T12:13:57.4760548Z (node:3656) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+clip	Post Run actions/setup-python@v5	2026-12-14T12:13:57.4761884Z (Use `node --trace-deprecation ...` to show where the warning was created)
+clip	Post Run actions/setup-python@v5	2026-12-14T12:13:57.4998260Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/viral-clipper-cloud/viral-clipper-cloud --files-from manifest.txt --use-compress-program zstdmt
+clip	Post Run actions/setup-python@v5	2026-12-14T12:13:57.7365326Z (node:3656) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+clip	Post Run actions/setup-python@v5	2026-12-14T12:13:58.4620938Z Sent 6810981 of 6810981 (100.0%), 8.8 MBs/sec
+clip	Post Run actions/setup-python@v5	2026-12-14T12:13:58.7030025Z Cache saved with the key: setup-python-Linux-x64-26.04-Ubuntu-python-3.11.18-pip-039564fc47462ad8d52e9ec133d6f3048b6ffdb1fca38fa3b9a6b34319cff45a
+clip	Post Run actions/checkout@v4	﻿2026-12-14T12:13:58.7190462Z Post job cleanup.
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8087797Z [command]/usr/bin/git version
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8133751Z git version 2.56.1
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8177712Z Temporarily overriding HOME='/home/runner/work/_temp/5f02a0db-0406-48b4-bfbd-2098c6531452' before making global git config changes
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8179443Z Adding repository directory to the temporary git global config as a safe directory
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8186683Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/viral-clipper-cloud/viral-clipper-cloud
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8231764Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8270433Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8606557Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8634209Z http.https://github.com/.extraheader
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8646739Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.8702561Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.9024878Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+clip	Post Run actions/checkout@v4	2026-12-14T12:13:58.9069257Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+clip	Complete job	﻿2026-12-14T12:13:58.9566156Z Cleaning up orphan processes
+clip	Complete job	2026-12-14T12:13:59.0044050Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -86,6 +86,14 @@ jobs:
             python3 daily/daily.py auto --max "$MAX_CLIPS" --privacy "$PRIVACY"
           fi
 
+      - name: Assert a clip was rendered
+        if: always()
+        run: |
+          if ! find work/daily -name "*.mp4" -print -quit | grep -q .; then
+            echo "::error::no mp4 rendered — scan/prep produced no usable clip"
+            exit 1
+          fi
+
       - name: Commit ledger
         if: always()
         run: |
@@ -106,5 +114,5 @@ jobs:
         with:
           name: clips-${{ github.run_id }}
           path: work/daily/**/ready/**/*.mp4
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 3
