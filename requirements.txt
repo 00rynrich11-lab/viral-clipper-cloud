@@ -2,3 +2,4 @@
 # Nothing else is needed: the YouTube uploader and Data API calls use stdlib urllib.
 yt-dlp==2026.11.23
 youtube-transcript-api==1.2.6
+bgutil-ytdlp-pot-provider==2.0.2

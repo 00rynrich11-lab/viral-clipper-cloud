@@ -64,3 +64,30 @@ commits only `work/daily/ledger.json` and per-day `meta.json`.
 - Interactive OAuth (`--auth`) and the `@sdcard` gallery delivery.
 - `preview_shot1.mp4`, `campaign/`, `work/` history, and the local check scripts.
 - Anything that reads `channels.json` (standalone `auto_clipper.py` runs).
+
+## Verification log
+
+### Run 49284126350 — render-only, MAX_CLIPS=1, NO_UPLOAD=true — **failure**
+
+Scanned fine (`8 source candidates, 23 trending shorts`), then the only attempted clip
+died at download:
+
+```
+auto: prep failed Oi8d-APzFS4: audio download failed:
+ERROR: [youtube] Oi8d-APzFS4: Sign in to confirm you're not a bot.
+  Use --cookies-from-browser or --cookies for the authentication.
+auto: nothing usable
+```
+
+Steps: `Run pipeline` = success (it exits 0 on "nothing usable"), `Assert a clip was
+rendered` = failure (`no mp4 rendered — scan/prep produced no usable clip`),
+`Upload clips as artifacts` = failure (`No files were found ... work/daily/**/ready/**/*.mp4`).
+No upload ran (only `NO_UPLOAD=true`, no `uploaded` log line).
+
+**Blocker 6 — YouTube bot check on datacenter IPs.** GitHub-hosted runners are flagged;
+yt-dlp needs authenticated cookies. The workflow has no cookie input at all (only
+`YT_CLIENT_SECRET_JSON` / `YT_TOKEN_JSON` for the upload API, which do not help yt-dlp).
+Fix: add a `YT_COOKIES` secret (Netscape `cookies.txt` exported from a logged-in
+browser) → write it to `state/cookies.txt` at 0600 in the workflow and pass
+`--cookies state/cookies.txt` to every yt-dlp call in `daily/source.py` / `audio fetch`.
+Standard mitigation, not a code defect. Public/unlisted videos still hit this.
