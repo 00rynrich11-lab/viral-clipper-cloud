@@ -19,3 +19,8 @@ work/*
 !work/daily/
 work/daily/*
 !work/daily/ledger.json
+
+cloud/*.log
+cloud/run-*.json
+cloud/artifact-check/
+cloud/.auth_url
