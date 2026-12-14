@@ -27,6 +27,7 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, BASE)
 import auto_clipper as ac  # noqa: E402
 import youtube_uploader as yu  # noqa: E402
+import ytdlp_client as ytc  # noqa: E402
 
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 DAILY_DIR = os.path.join(BASE, "daily")
@@ -87,7 +88,7 @@ def save_json(path, data):
 def yt_meta(url, timeout=45):
     """Single-video metadata. Returns {} on failure (never raises)."""
     try:
-        p = run(["yt-dlp", "-J", "--no-warnings", "--no-playlist", "--js-runtimes", "node", url],
+        p = run(ytc.command(["-J", "--no-warnings", "--no-playlist", url], retries=1),
                 check=False, timeout=timeout)
     except subprocess.TimeoutExpired:
         print(f"yt-dlp timeout {timeout}s: {url}", file=sys.stderr)
@@ -164,7 +165,7 @@ def fmt_secs(sec):
 
 
 def yt_flat(url, limit=None):
-    cmd = ["yt-dlp", "--flat-playlist", "-J", "--no-warnings", "--js-runtimes", "node"]
+    cmd = ytc.command(["--flat-playlist", "-J", "--no-warnings"], retries=1)
     if limit:
         cmd += ["--playlist-end", str(limit)]
     cmd.append(url)

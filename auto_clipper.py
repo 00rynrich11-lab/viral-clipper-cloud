@@ -18,6 +18,8 @@ import subprocess
 import sys
 import time
 
+import ytdlp_client as ytc
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(BASE, "channels.json")
 STATE_PATH = os.path.join(BASE, "work/processed.json")
@@ -53,10 +55,10 @@ def save_state(state):
 
 
 def get_latest_videos(channel_url, limit=3):
-    p = run([
-        "yt-dlp", "--flat-playlist", "--dump-single-json",
+    p = run(ytc.command([
+        "--flat-playlist", "--dump-single-json",
         "--playlist-end", str(limit), channel_url,
-    ])
+    ]))
     data = json.loads(p.stdout)
     entries = data.get("entries") or []
     videos = []
@@ -71,26 +73,50 @@ def get_latest_videos(channel_url, limit=3):
     return videos
 
 
+AUDIO_EXTS = ("webm", "m4a", "opus", "mka", "ogg", "mp3", "aac")
+
+
+def audio_file(work_dir):
+    """Whatever container yt-dlp actually wrote for the audio (251=webm, 140=m4a...)."""
+    try:
+        names = sorted(os.listdir(work_dir))
+    except OSError:
+        return None
+    for name in names:
+        stem, _, ext = name.partition(".")
+        if stem != "audio" or ext not in AUDIO_EXTS:
+            continue
+        path = os.path.join(work_dir, name)
+        if os.path.getsize(path) > 1000:
+            return path
+    return None
+
+
 def fetch_audio_and_subs(video_url, work_dir):
-    """Audio is mandatory, subtitles are best-effort (YouTube 429s subtitles often)."""
+    """Audio is mandatory, subtitles are best-effort (YouTube 429s subtitles often).
+
+    Every player-client group (ytdlp_client.attempts) is tried in order and the
+    first one that yields a real audio file is remembered for the rest of the run.
+    A datacenter IP that YouTube bot-walls needs this loop: one hardcoded client
+    kills the whole pipeline.
+    """
     os.makedirs(work_dir, exist_ok=True)
-    audio_path = os.path.join(work_dir, "audio.webm")
-    if not os.path.exists(audio_path):
-        base = ["yt-dlp", "--js-runtimes", "node", "-f", "251/140/ba",
-                "-o", os.path.join(work_dir, "audio.%(ext)s"), video_url]
-        attempts = [
-            base,
-            base[:1] + ["--extractor-args", "youtube:player_client=tv_embedded"] + base[1:],
-            base[:1] + ["--extractor-args", "youtube:player_client=android"] + base[1:],
-        ]
-        err = ""
-        for cmd in attempts:
-            p = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
-            if os.path.exists(audio_path):
+    audio_path = audio_file(work_dir)
+    if not audio_path:
+        extra = ["-f", "251/140/ba", "-o", os.path.join(work_dir, "audio.%(ext)s"), video_url]
+        errors = []
+        for spec in ytc.attempts():
+            p = subprocess.run(ytc.command(extra, spec=spec, retries=2),
+                               stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+            audio_path = audio_file(work_dir)
+            print(f"  audio {ytc.label(spec)} -> "
+                  f"{'ok ' + os.path.basename(audio_path) if audio_path else 'failed'}", flush=True)
+            if audio_path:
+                ytc.remember(spec)
                 break
-            err = p.stderr[-1200:]
-        if not os.path.exists(audio_path):
-            raise RuntimeError(f"audio download failed:\n{err}")
+            errors.append(f"[{ytc.label(spec)}] {(p.stderr or '').strip()[-600:]}")
+        if not audio_path:
+            raise RuntimeError("audio download failed on every client:\n" + "\n".join(errors))
 
     json3 = None
     for cand in ("audio.en-orig.json3", "audio.en.json3"):
@@ -99,9 +125,9 @@ def fetch_audio_and_subs(video_url, work_dir):
             json3 = p
             break
     if not json3:
-        sub = ["yt-dlp", "--js-runtimes", "node", "--skip-download",
-               "--write-auto-subs", "--sub-langs", "en.*,en", "--sub-format", "json3",
-               "-o", os.path.join(work_dir, "audio.%(ext)s"), video_url]
+        sub = ytc.command(["--skip-download",
+                           "--write-auto-subs", "--sub-langs", "en.*,en", "--sub-format", "json3",
+                           "-o", os.path.join(work_dir, "audio.%(ext)s"), video_url])
         p = subprocess.run(sub, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
         for cand in ("audio.en-orig.json3", "audio.en.json3"):
             ap = os.path.join(work_dir, cand)
@@ -502,26 +528,29 @@ def render_moment(video_url, vid, idx, moment, channel_cfg, cfg, json3_path, ref
         os.remove(src_webm)  # stale partial from a killed run
     if not os.path.exists(src_webm):
         fmt = cfg.get("video_format", "308+251") + "/303+251/299+140/bestvideo[height<=1080]+bestaudio/best"
-        run([
-            "yt-dlp", "--js-runtimes", "node", "--no-part",
-            "--remote-components", "ejs:github",
-            "--retry", "4", "--fragment-retries", "4", "--sleep-requests", "1",
+        extra = [
+            "--no-part", "--remote-components", "ejs:github",
+            "--sleep-requests", "1",
             "-f", fmt,
             "--download-sections", f"*{dl_start:.1f}-{dl_end:.1f}",
             "-o", src_webm, video_url,
-        ], check=False)
+        ]
+        errors = []
+        for spec in ytc.attempts():
+            p = subprocess.run(ytc.command(extra, spec=spec, retries=3),
+                               stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+            got = os.path.exists(src_webm) and os.path.getsize(src_webm) > 400_000
+            print(f"  section {ytc.label(spec)} -> {'ok' if got else 'failed'}", flush=True)
+            if got:
+                ytc.remember(spec)
+                break
+            if os.path.exists(src_webm):
+                os.remove(src_webm)  # never let a partial poison the next client
+            errors.append(f"[{ytc.label(spec)}] {(p.stderr or '').strip()[-600:]}")
         if not (os.path.exists(src_webm) and os.path.getsize(src_webm) > 400_000):
-            # second pass: force a client that still serves the full ladder
-            run([
-                "yt-dlp", "--js-runtimes", "node", "--no-part",
-                "--remote-components", "ejs:github",
-                "--extractor-args", "youtube:player_client=visionos,web",
-                "-f", fmt,
-                "--download-sections", f"*{dl_start:.1f}-{dl_end:.1f}",
-                "-o", src_webm, video_url,
-            ], check=False)
-        if not (os.path.exists(src_webm) and os.path.getsize(src_webm) > 400_000):
-            raise RuntimeError(f"Failed downloading section for {vid} clip {idx}")
+            raise RuntimeError(
+                f"Failed downloading section for {vid} clip {idx} on every client:\n"
+                + "\n".join(errors))
 
     t0_global = align_t0(src_webm, dl_start, ref_pcm_path, work_dir)
     hs = max(0.0, hook_start - t0_global)
