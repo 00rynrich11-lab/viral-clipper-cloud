@@ -96,6 +96,10 @@ jobs:
             python3 daily/daily.py auto --max "$MAX_CLIPS" --privacy "$PRIVACY"
           fi
 
+      - name: POT provider log
+        if: always()
+        run: docker logs bgutil-provider 2>&1 | tail -40 || true
+
       - name: Assert a clip was rendered
         if: always()
         run: |

@@ -15,8 +15,8 @@ without editing code:
                            (default ``tv,web_safari``; ``default`` = pass nothing)
   YTDLP_CLIENT_FALLBACKS   extra client groups, separated by ``;``, tried in
                            order when the preferred group is walled
-                           (default ``tv; tv,web_safari; web_safari; ios; android;
-                           mweb; default``)
+                           (default ``tv; tv,web_safari; web_embedded; android_vr;
+                           tv_simply; web_safari; ios; android; mweb; default``)
   YTDLP_JS_RUNTIMES        value for ``--js-runtimes`` (default ``node``)
   YTDLP_STATE_FILE         file remembering the group that worked last time
                            (default ``<repo>/state/tmp/ytdlp_client``)
@@ -28,7 +28,7 @@ import os
 BASE = os.path.dirname(os.path.abspath(__file__))
 
 DEFAULT_CLIENTS = os.environ.get("YTDLP_PLAYER_CLIENT", "tv,web_safari").strip() or "tv,web_safari"
-DEFAULT_FALLBACKS = "tv; tv,web_safari; web_safari; ios; android; mweb; default"
+DEFAULT_FALLBACKS = "tv; tv,web_safari; web_embedded; android_vr; tv_simply; web_safari; ios; android; mweb; default"
 JS_RUNTIMES = os.environ.get("YTDLP_JS_RUNTIMES", "node").strip()
 STATE_FILE = os.environ.get("YTDLP_STATE_FILE") or os.path.join(BASE, "state", "tmp", "ytdlp_client")
 
