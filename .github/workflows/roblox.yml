@@ -1,0 +1,85 @@
+name: Roblox Reel Render
+
+on:
+  workflow_dispatch:
+    inputs:
+      frames:
+        description: "Optional frame range for a quick test, e.g. 0-29 (empty = full video)"
+        required: false
+        default: ""
+      gl:
+        description: "Remotion WebGL mode"
+        required: false
+        default: "swangle"
+      concurrency:
+        description: "Render concurrency"
+        required: false
+        default: "4"
+      crf:
+        description: "x264 CRF (max quality 16)"
+        required: false
+        default: "16"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: roblox-render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          cache-dependency-path: roblox/pnpm-lock.yaml
+
+      - name: Install deps
+        working-directory: roblox
+        run: pnpm install --frozen-lockfile
+
+      - name: Ensure Chrome Headless Shell
+        working-directory: roblox
+        run: pnpm exec remotion browser ensure
+
+      - name: Render
+        working-directory: roblox
+        env:
+          GL: ${{ github.event.inputs.gl }}
+          CONC: ${{ github.event.inputs.concurrency }}
+          CRF: ${{ github.event.inputs.crf }}
+          FRAMES: ${{ github.event.inputs.frames }}
+        run: |
+          mkdir -p out
+          ARGS="--props=projects/midnight-lantern-bridge/final.json --codec=h264 --crf=$CRF --pixel-format=yuv420p --gl=$GL --concurrency=$CONC --log=verbose"
+          if [ -n "$FRAMES" ]; then
+            pnpm exec remotion render Final out/mnl_test.mp4 $ARGS --frames="$FRAMES"
+          else
+            pnpm exec remotion render Final out/midnight-lantern-bridge.mp4 $ARGS
+          fi
+
+      - name: Probe output
+        if: always()
+        working-directory: roblox
+        run: |
+          ls -la out || true
+          for f in out/*.mp4; do [ -f "$f" ] && ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of compact "$f"; done || true
+
+      - name: Upload video artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: roblox-render-${{ github.run_id }}
+          path: roblox/out/*.mp4
+          if-no-files-found: error
+          retention-days: 7
