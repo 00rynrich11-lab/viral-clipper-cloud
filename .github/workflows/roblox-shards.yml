@@ -48,7 +48,7 @@ jobs:
           N: ${{ github.event.inputs.shards }}
           TOTAL: ${{ github.event.inputs.total_frames }}
         run: |
-          python3 - <<'EOF'
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
           import json, math, os
           n = int(os.environ["N"]); total = int(os.environ["TOTAL"])
           print("list=" + json.dumps(list(range(n))))
