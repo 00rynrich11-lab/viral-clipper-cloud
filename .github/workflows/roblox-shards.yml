@@ -1,0 +1,165 @@
+name: Roblox Reel Sharded Render
+
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: "Number of parallel shards (20 = full speed on free runners)"
+        required: false
+        default: "20"
+      total_frames:
+        description: "Total frames of the composition"
+        required: false
+        default: "3900"
+      gl:
+        description: "Remotion WebGL mode"
+        required: false
+        default: "swangle"
+      concurrency:
+        description: "Render concurrency per shard"
+        required: false
+        default: "1"
+      timeout:
+        description: "Remotion delayRender timeout in ms"
+        required: false
+        default: "180000"
+      crf:
+        description: "x264 CRF (max quality 16)"
+        required: false
+        default: "16"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: roblox-shards
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.gen.outputs.list }}
+      size: ${{ steps.gen.outputs.size }}
+      total: ${{ steps.gen.outputs.total }}
+    steps:
+      - id: gen
+        env:
+          N: ${{ github.event.inputs.shards }}
+          TOTAL: ${{ github.event.inputs.total_frames }}
+        run: |
+          python3 - <<'EOF'
+          import json, math, os
+          n = int(os.environ["N"]); total = int(os.environ["TOTAL"])
+          print("list=" + json.dumps(list(range(n))))
+          print("size=" + str(math.ceil(total / n)))
+          print("total=" + str(total))
+          EOF
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          cache-dependency-path: roblox/pnpm-lock.yaml
+
+      - name: Install deps
+        working-directory: roblox
+        run: pnpm install --frozen-lockfile
+
+      - name: Ensure Chrome Headless Shell
+        working-directory: roblox
+        run: pnpm exec remotion browser ensure
+
+      - name: Render shard
+        working-directory: roblox
+        env:
+          SHARD: ${{ matrix.shard }}
+          SIZE: ${{ needs.plan.outputs.size }}
+          TOTAL: ${{ needs.plan.outputs.total }}
+          GL: ${{ github.event.inputs.gl }}
+          CONC: ${{ github.event.inputs.concurrency }}
+          CRF: ${{ github.event.inputs.crf }}
+          TIMEOUT: ${{ github.event.inputs.timeout }}
+        run: |
+          mkdir -p out
+          START=$((SHARD * SIZE))
+          END=$((START + SIZE - 1))
+          if [ "$END" -ge "$TOTAL" ]; then END=$((TOTAL - 1)); fi
+          NAME=$(printf "shard_%02d.mp4" "$SHARD")
+          echo "shard $SHARD -> frames $START-$END -> $NAME"
+          pnpm exec remotion render Final "out/$NAME" \
+            --props=projects/midnight-lantern-bridge/final.json \
+            --codec=h264 --crf="$CRF" --pixel-format=yuv420p \
+            --gl="$GL" --concurrency="$CONC" --timeout="$TIMEOUT" \
+            --frames="$START-$END" --log=verbose
+
+      - name: Probe shard
+        if: always()
+        working-directory: roblox
+        run: |
+          ls -la out || true
+          for f in out/*.mp4; do [ -f "$f" ] && ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,nb_frames -of compact "$f"; done || true
+
+      - name: Upload shard artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: roblox-shard-${{ matrix.shard }}
+          path: roblox/out/shard_*.mp4
+          if-no-files-found: error
+          retention-days: 7
+
+  merge:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download all shards
+        uses: actions/download-artifact@v4
+        with:
+          pattern: roblox-shard-*
+          path: shards
+          merge-multiple: true
+
+      - name: Concat shards and mux full audio
+        run: |
+          mkdir -p out
+          ls -la shards
+          : > list.txt
+          for f in $(ls shards/shard_*.mp4 | sort); do
+            echo "file '$PWD/$f'" >> list.txt
+          done
+          cat list.txt
+          ffmpeg -hide_banner -f concat -safe 0 -i list.txt \
+            -i roblox/public/audio/midnight-lantern-bridge.wav \
+            -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 256k \
+            -af apad -shortest -movflags +faststart -y out/midnight-lantern-bridge.mp4
+
+      - name: Probe final
+        run: |
+          ls -la out
+          ffprobe -v error -show_entries format=duration,size,bit_rate -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of compact out/midnight-lantern-bridge.mp4
+
+      - name: Upload final video
+        uses: actions/upload-artifact@v4
+        with:
+          name: roblox-final-${{ github.run_id }}
+          path: out/midnight-lantern-bridge.mp4
+          if-no-files-found: error
+          retention-days: 14
