@@ -14,7 +14,11 @@ on:
       concurrency:
         description: "Render concurrency"
         required: false
-        default: "4"
+        default: "2"
+      timeout:
+        description: "Remotion delayRender timeout in ms"
+        required: false
+        default: "180000"
       crf:
         description: "x264 CRF (max quality 16)"
         required: false
@@ -59,9 +63,10 @@ jobs:
           CONC: ${{ github.event.inputs.concurrency }}
           CRF: ${{ github.event.inputs.crf }}
           FRAMES: ${{ github.event.inputs.frames }}
+          TIMEOUT: ${{ github.event.inputs.timeout }}
         run: |
           mkdir -p out
-          ARGS="--props=projects/midnight-lantern-bridge/final.json --codec=h264 --crf=$CRF --pixel-format=yuv420p --gl=$GL --concurrency=$CONC --log=verbose"
+          ARGS="--props=projects/midnight-lantern-bridge/final.json --codec=h264 --crf=$CRF --pixel-format=yuv420p --gl=$GL --concurrency=$CONC --timeout=$TIMEOUT --log=verbose"
           if [ -n "$FRAMES" ]; then
             pnpm exec remotion render Final out/mnl_test.mp4 $ARGS --frames="$FRAMES"
           else
