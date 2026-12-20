@@ -438,3 +438,101 @@ vfx.add("props", (p) => {
   }
   return { object: g, update: () => {} };
 });
+
+// ---------------------------------------------------------------- label (billboard name tag with text)
+// A rounded dark plaque with a downward pointer, drawn on a canvas and billboarded as a sprite.
+// p: { text, pos, h (world height in studs), color, bg, border, glow, flicker: [f0,f1], pop: [f0,len], fadeOut: [f0,f1], appear, vanish }
+const rrPath = (g: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number) => {
+  g.beginPath();
+  g.moveTo(x + r, y); g.lineTo(x + w - r, y); g.quadraticCurveTo(x + w, y, x + w, y + r);
+  g.lineTo(x + w, y + h - r); g.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  g.lineTo(x + r, y + h); g.quadraticCurveTo(x, y + h, x, y + h - r);
+  g.lineTo(x, y + r); g.quadraticCurveTo(x, y, x + r, y); g.closePath();
+};
+vfx.add("label", (p, seed) => {
+  const text = String(p.text ?? "");
+  const CH = 192, FONT = 104;
+  const mctx = document.createElement("canvas").getContext("2d")!;
+  mctx.font = `900 ${FONT}px "DejaVu Sans", "Liberation Sans", Arial, sans-serif`;
+  const tw = Math.ceil(mctx.measureText(text).width);
+  const CW = Math.max(220, tw + 116);
+  const c = document.createElement("canvas"); c.width = CW; c.height = CH;
+  const g = c.getContext("2d")!;
+  const pad = 8, panelH = CH - 40, r = 36;
+  const bg = p.bg ?? "rgba(10,14,24,0.92)", border = p.border ?? "#fff3d0", color = p.color ?? "#fff8e6";
+  // outer pointer
+  g.beginPath(); g.moveTo(CW / 2 - 22, panelH - 8); g.lineTo(CW / 2, CH - 4); g.lineTo(CW / 2 + 22, panelH - 8); g.closePath();
+  g.fillStyle = bg; g.fill(); g.lineWidth = 7; g.strokeStyle = border; g.stroke();
+  // panel
+  rrPath(g, pad, pad, CW - pad * 2, panelH - pad, r);
+  if (p.glow) { g.save(); g.shadowColor = color; g.shadowBlur = 26; g.fillStyle = bg; g.fill(); g.restore(); }
+  g.fillStyle = bg; g.fill(); g.lineWidth = 7; g.strokeStyle = border; g.stroke();
+  // text
+  g.font = `900 ${FONT}px "DejaVu Sans", "Liberation Sans", Arial, sans-serif`;
+  g.textAlign = "center"; g.textBaseline = "middle";
+  const tx = CW / 2, ty = (pad + panelH - 8) / 2 + 4;
+  g.lineJoin = "round"; g.lineWidth = 16; g.strokeStyle = p.textStroke ?? "#05070c"; g.strokeText(text, tx, ty);
+  g.fillStyle = color;
+  if (p.glow) { g.shadowColor = color; g.shadowBlur = 18; }
+  g.fillText(text, tx, ty);
+  g.shadowBlur = 0;
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+  const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false, fog: false, toneMapped: false, opacity: 1 });
+  const sp = new THREE.Sprite(mat);
+  const h = p.h ?? 0.98;
+  const base = [h * (CW / CH), h] as [number, number];
+  sp.scale.set(base[0], base[1], 1);
+  sp.position.set(...((p.pos ?? [0, 6.35, 0]) as [number, number, number]));
+  const basePos = sp.position.clone();
+  const group = new THREE.Group(); group.add(sp);
+  const flick = p.flicker as [number, number] | undefined, pop = p.pop as [number, number] | undefined;
+  const fadeOut = p.fadeOut as [number, number] | undefined;
+  const appear = p.appear as number | undefined, vanish = p.vanish as number | undefined;
+  return { object: group, update: (f) => {
+    const k = Math.ceil(f);
+    if (appear !== undefined && k < appear) { group.visible = false; return; }
+    if (vanish !== undefined && k > vanish) { group.visible = false; return; }
+    let op = (p.opacity as number | undefined) ?? 1, sc = 1, dx = 0;
+    if (pop) {
+      const [f0, len = 8] = pop;
+      if (f < f0) { group.visible = false; return; }
+      const t = Math.min(1, Math.max(0, (f - f0) / len));
+      const c1 = 1.70158, c3 = c1 + 1;
+      sc = t >= 1 ? 1 : 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+    }
+    if (fadeOut) op *= Math.max(0, Math.min(1, 1 - (f - fadeOut[0]) / Math.max(1, fadeOut[1] - fadeOut[0])));
+    if (flick) {
+      const [f0, f1] = flick;
+      if (k >= f0 && k <= f1) {
+        const q = hash01(k * 7 + 3, seed);
+        if (q < 0.34) op *= 0.10; else op *= 0.80 + 0.20 * hash01(k * 13 + 5, seed);
+        dx = (hash01(k * 17 + 9, seed) - 0.5) * 0.10;
+      }
+    }
+    group.visible = op > 0.01 && sc > 0.001;
+    mat.opacity = op;
+    sp.scale.set(base[0] * sc, base[1] * sc, 1);
+    sp.position.set(basePos.x + dx, basePos.y, basePos.z);
+  } };
+});
+
+// ---------------------------------------------------------------- drop (one falling water drop for the first rain beat)
+vfx.add("drop", (p) => {
+  const from: [number, number, number] = p.from ?? [0, 8.5, -10];
+  const to: [number, number, number] = p.to ?? [0, 5.4, -10];
+  const f0 = p.f0 ?? 0, f1 = p.f1 ?? f0 + 12;
+  const col = p.color ?? "#aee8ff";
+  const mat = new THREE.MeshStandardMaterial({ color: col, emissive: new THREE.Color(col), emissiveIntensity: 1.4, roughness: 0.15, transparent: true, opacity: 0.95, toneMapped: false });
+  const m = new THREE.Mesh(new THREE.SphereGeometry(p.size ?? 0.09, 12, 12), mat);
+  m.scale.set(0.7, 1.7, 0.7);
+  const group = new THREE.Group(); group.add(m);
+  return { object: group, update: (f) => {
+    if (f < f0 || f > f1) { group.visible = false; return; }
+    group.visible = true;
+    const u = Math.min(1, (f - f0) / Math.max(1, f1 - f0));
+    const e = u * u;
+    m.position.set(from[0] + (to[0] - from[0]) * u, from[1] + (to[1] - from[1]) * e, from[2] + (to[2] - from[2]) * u);
+    mat.opacity = 0.95 * (1 - Math.max(0, (u - 0.85) / 0.15));
+  } };
+});

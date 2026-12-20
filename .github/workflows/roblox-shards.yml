@@ -10,7 +10,7 @@ on:
       total_frames:
         description: "Total frames of the composition"
         required: false
-        default: "3900"
+        default: "1763"
       gl:
         description: "Remotion WebGL mode"
         required: false
@@ -103,7 +103,7 @@ jobs:
           NAME=$(printf "shard_%02d.mp4" "$SHARD")
           echo "shard $SHARD -> frames $START-$END -> $NAME"
           pnpm exec remotion render Final "out/$NAME" \
-            --props=projects/midnight-lantern-bridge/final.json \
+            --props=projects/name-tag-drowning/final.json \
             --codec=h264 --crf="$CRF" --pixel-format=yuv420p \
             --gl="$GL" --concurrency="$CONC" --timeout="$TIMEOUT" \
             --frames="$START-$END" --log=verbose
@@ -150,19 +150,19 @@ jobs:
           done
           cat list.txt
           ffmpeg -hide_banner -f concat -safe 0 -i list.txt \
-            -i roblox/public/audio/midnight-lantern-bridge.wav \
+            -i roblox/public/audio/name-tag-drowning.wav \
             -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 256k \
-            -af apad -shortest -movflags +faststart -y out/midnight-lantern-bridge.mp4
+            -af apad -shortest -movflags +faststart -y out/name-tag-drowning.mp4
 
       - name: Probe final
         run: |
           ls -la out
-          ffprobe -v error -show_entries format=duration,size,bit_rate -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of compact out/midnight-lantern-bridge.mp4
+          ffprobe -v error -show_entries format=duration,size,bit_rate -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of compact out/name-tag-drowning.mp4
 
       - name: Upload final video
         uses: actions/upload-artifact@v4
         with:
           name: roblox-final-${{ github.run_id }}
-          path: out/midnight-lantern-bridge.mp4
+          path: out/name-tag-drowning.mp4
           if-no-files-found: error
           retention-days: 14

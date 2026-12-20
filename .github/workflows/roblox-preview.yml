@@ -1,0 +1,59 @@
+name: Roblox Preview Frames
+
+on:
+  workflow_dispatch:
+    inputs:
+      frames:
+        description: "Comma-separated frame numbers to render as JPEG stills"
+        required: false
+        default: "70,115,145,178,230,280,370,405,440,480,655,700,850,970,1030,1140,1230,1290,1345,1505,1545,1600,1675,1730"
+      props:
+        description: "Path to final.json"
+        required: false
+        default: "projects/name-tag-drowning/final.json"
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          cache-dependency-path: roblox/pnpm-lock.yaml
+
+      - name: Install deps
+        working-directory: roblox
+        run: pnpm install --frozen-lockfile
+
+      - name: Ensure Chrome Headless Shell
+        working-directory: roblox
+        run: pnpm exec remotion browser ensure
+
+      - name: Render preview stills
+        working-directory: roblox
+        env:
+          FRAMES: ${{ github.event.inputs.frames }}
+          PROPS: ${{ github.event.inputs.props }}
+        run: |
+          mkdir -p out/preview
+          node scripts/preview.mjs "$PROPS" "$FRAMES" out/preview
+          ls -la out/preview
+
+      - name: Upload preview frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: roblox-preview-${{ github.run_id }}
+          path: roblox/out/preview
+          if-no-files-found: error
+          retention-days: 7
