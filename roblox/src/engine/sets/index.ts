@@ -21,7 +21,23 @@ sets.add("nightField", (scene, p) => {
   const q = p as Partial<NightFieldParams>;
   buildNightField(scene, { ground: { ...NIGHT_FIELD_DEFAULTS.ground, ...q.ground }, houses: { ...NIGHT_FIELD_DEFAULTS.houses, ...q.houses }, canal: q.canal });
 });
-sets.add("aerialKingdoms", (scene, p) => buildAerialKingdoms(scene, { ...(aerialDefaults as unknown as AerialParams), ...p }));
+sets.add("aerialKingdoms", (scene, p) => {
+  // Deep-merge the nested objects: a shot override like { canal: { waterDark } } must not drop
+  // halfWidth/drift/length — NaN positions made the whole ground, towns and water invisible.
+  const d = aerialDefaults as unknown as AerialParams;
+  const q = p as Partial<AerialParams>;
+  const nest = <T extends object>(base: T, over?: Partial<T>): T =>
+    ({ ...base, ...(over ?? {}) }) as T;
+  return buildAerialKingdoms(scene, {
+    ...d, ...q,
+    plain: nest(d.plain, q.plain),
+    canal: nest(d.canal, q.canal),
+    left: nest(d.left, q.left),
+    right: nest(d.right, q.right),
+    smoke: q.smoke ?? d.smoke,
+    landmarks: q.landmarks ?? d.landmarks,
+  });
+});
 
 const street = (base: TownStreetParams): SetBuilder => (scene, p, seed) => {
   const q = p as Partial<TownStreetParams> & { flames?: boolean };
