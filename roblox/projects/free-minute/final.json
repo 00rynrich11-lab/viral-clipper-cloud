@@ -1,0 +1,8903 @@
+{
+ "shots": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "shots": [
+   {
+    "id": "01_in_this_world",
+    "frames": 19,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "11:59",
+     "guitarInWindow": true,
+     "cakeTray": true,
+     "fridgeAtDoor": true,
+     "registerOpen": false,
+     "groceriesVisible": false,
+     "bagAtDoor": false,
+     "coinsOnCounter": false,
+     "cardOnCounter": false,
+     "splash": false
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       0,
+       -10
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "neutralTalk"
+       },
+       {
+        "f": 9,
+        "v": "smug"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         0,
+         -10
+        ]
+       },
+       {
+        "f": 18,
+        "pos": [
+         0,
+         -8
+        ]
+       }
+      ],
+      "talk": [
+       [
+        1,
+        4
+       ],
+       [
+        4,
+        9
+       ],
+       [
+        9,
+        18
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 52,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        8.05,
+        14.05,
+        5.51
+       ],
+       "target": [
+        0,
+        6,
+        -20
+       ]
+      },
+      {
+       "f": 8,
+       "pos": [
+        7.64,
+        13.15,
+        10.81
+       ],
+       "target": [
+        0,
+        5.56,
+        -19.11
+       ],
+       "ease": "easeOutCubic"
+      },
+      {
+       "f": 18,
+       "pos": [
+        3.18,
+        8.18,
+        -0.53
+       ],
+       "target": [
+        0,
+        5,
+        -18
+       ],
+       "ease": "easeInOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 7,
+       "ampDeg": [
+        0.68,
+        0.71
+       ],
+       "mode": "alt",
+       "decay": 0.8
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "crowds": [
+     {
+      "palette": "water",
+      "count": 18,
+      "area": [
+       -14,
+       -40,
+       -3,
+       -14
+      ],
+      "facing": 20,
+      "cheer": 0,
+      "seed": 11,
+      "mood": "calm",
+      "walk": 0.6,
+      "walkDir": 0,
+      "bothWays": true,
+      "run": false
+     },
+     {
+      "palette": "fire",
+      "count": 16,
+      "area": [
+       3,
+       -40,
+       14,
+       -14
+      ],
+      "facing": -20,
+      "cheer": 0,
+      "seed": 12,
+      "mood": "calm",
+      "walk": 0.55,
+      "walkDir": 0,
+      "bothWays": true,
+      "run": false
+     }
+    ],
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "02_town_freezes",
+    "frames": 87,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true,
+     "splash": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -2,
+       -8
+      ],
+      "yaw": 10,
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     },
+     {
+      "character": "cole",
+      "pos": [
+       6,
+       -12
+      ],
+      "yaw": -30,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "neutralTalk"
+       }
+      ]
+     },
+     {
+      "character": "mayor",
+      "pos": [
+       4,
+       -6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        22,
+        -12
+       ],
+       "target": [
+        0,
+        21.5,
+        -28.1
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        0,
+        21.47,
+        -18.57
+       ],
+       "target": [
+        0,
+        21.5,
+        -28.1
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 20,
+       "pos": [
+        0,
+        20.96,
+        -19.95
+       ],
+       "target": [
+        0,
+        21.5,
+        -28.1
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 86,
+       "pos": [
+        0,
+        21.2,
+        -19.6
+       ],
+       "target": [
+        0,
+        21.5,
+        -28.1
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        1.1,
+        0.9
+       ],
+       "mode": "random",
+       "decay": 0.74
+      },
+      {
+       "f0": 0,
+       "f1": 9,
+       "ampDeg": [
+        0.51,
+        0.77
+       ],
+       "mode": "random",
+       "decay": 0.72
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "vfx": [
+     {
+      "type": "label",
+      "text": "FREEZE",
+      "pos": [
+       0,
+       9.5,
+       -30
+      ],
+      "h": 1,
+      "border": "#bfe8ff",
+      "color": "#f5fcff",
+      "bg": "rgba(10,18,30,0.88)",
+      "glow": 1,
+      "follow": 0,
+      "pop": [
+       64,
+       8
+      ]
+     }
+    ],
+    "crowds": [
+     {
+      "palette": "water",
+      "count": 22,
+      "area": [
+       -12,
+       -36,
+       12,
+       -6
+      ],
+      "facing": 0,
+      "cheer": 0,
+      "seed": 21,
+      "mood": "stunned",
+      "walk": 0,
+      "walkDir": 0,
+      "bothWays": false,
+      "run": false
+     }
+    ],
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "03_whatever_grab",
+    "frames": 53,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       0,
+       -10
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "armsUp",
+        "at": 10
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 10,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        7
+       ],
+       [
+        8,
+        11
+       ],
+       [
+        10,
+        18
+       ],
+       [
+        18,
+        21
+       ],
+       [
+        21,
+        25
+       ],
+       [
+        25,
+        32
+       ],
+       [
+        32,
+        36
+       ],
+       [
+        36,
+        46
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 50,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        6.2,
+        2
+       ],
+       "target": [
+        0,
+        4.2,
+        -10
+       ]
+      },
+      {
+       "f": 5,
+       "pos": [
+        0,
+        5.67,
+        -0.94
+       ],
+       "target": [
+        0,
+        4.2,
+        -10
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 24,
+       "pos": [
+        0,
+        5.66,
+        0.1
+       ],
+       "target": [
+        0,
+        4.2,
+        -10
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 29,
+       "pos": [
+        0,
+        5.09,
+        -3.68
+       ],
+       "target": [
+        0,
+        4.2,
+        -10
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 52,
+       "pos": [
+        0,
+        4.93,
+        -3.89
+       ],
+       "target": [
+        0,
+        4.2,
+        -10
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        0.7,
+        0.72
+       ],
+       "mode": "random",
+       "decay": 0.8
+      },
+      {
+       "f0": 29,
+       "f1": 33,
+       "ampDeg": [
+        0.35,
+        0.29
+       ],
+       "mode": "random",
+       "decay": 0.7
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "04_kids_cakes",
+    "frames": 32,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "cakeTray": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "cole",
+      "pos": [
+       8,
+       -14
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "runLeaning",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         8,
+         -14
+        ]
+       },
+       {
+        "f": 31,
+        "pos": [
+         10,
+         -16.4
+        ]
+       }
+      ]
+     },
+     {
+      "character": "ren",
+      "pos": [
+       -2,
+       -10
+      ],
+      "yaw": 40,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        14,
+        5.2,
+        -4
+       ],
+       "target": [
+        10,
+        3.5,
+        -16.4
+       ]
+      },
+      {
+       "f": 5,
+       "pos": [
+        11.91,
+        4.36,
+        -10.05
+       ],
+       "target": [
+        10,
+        3.5,
+        -16.4
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 31,
+       "pos": [
+        11.17,
+        4.26,
+        -10.34
+       ],
+       "target": [
+        10,
+        3.5,
+        -16.4
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        0.56,
+        0.74
+       ],
+       "mode": "random",
+       "decay": 0.74
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "05_mayor_fridge",
+    "frames": 40,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "fridgeAtDoor": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "mayor",
+      "pos": [
+       22,
+       -16
+      ],
+      "yaw": -20,
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         22,
+         -16
+        ]
+       },
+       {
+        "f": 39,
+        "pos": [
+         20,
+         -18
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 48,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        23.9,
+        4.97,
+        -11.96
+       ],
+       "target": [
+        20,
+        4,
+        -19.3
+       ]
+      },
+      {
+       "f": 17,
+       "pos": [
+        24.78,
+        5.71,
+        -7.04
+       ],
+       "target": [
+        20,
+        4,
+        -19.3
+       ],
+       "ease": "easeOutCubic"
+      },
+      {
+       "f": 39,
+       "pos": [
+        22.49,
+        5.66,
+        -8.26
+       ],
+       "target": [
+        20,
+        4,
+        -19.3
+       ],
+       "ease": "easeInOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        1.1,
+        0.9
+       ],
+       "mode": "random",
+       "decay": 0.74
+      },
+      {
+       "f0": 0,
+       "f1": 7,
+       "ampDeg": [
+        0.58,
+        0.64
+       ],
+       "mode": "alt",
+       "decay": 0.74
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "06_pigeon_samosa",
+    "frames": 46,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00"
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "boyA",
+      "pos": [
+       4,
+       -9
+      ],
+      "yaw": 20,
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 42,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        8,
+        3.2,
+        -1
+       ],
+       "target": [
+        5,
+        2,
+        -9
+       ]
+      },
+      {
+       "f": 7,
+       "pos": [
+        6.78,
+        2.71,
+        -4.06
+       ],
+       "target": [
+        5,
+        2,
+        -9
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 21,
+       "pos": [
+        6.51,
+        2.6,
+        -4.47
+       ],
+       "target": [
+        5,
+        2,
+        -9
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 45,
+       "pos": [
+        6.25,
+        2.5,
+        -4.63
+       ],
+       "target": [
+        5,
+        2,
+        -9
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 7,
+       "ampDeg": [
+        0.84,
+        0.62
+       ],
+       "mode": "alt",
+       "decay": 0.73
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "07_moms_birthday",
+    "frames": 38,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -4,
+       -10
+      ],
+      "yaw": -30,
+      "clips": [
+       {
+        "clip": "runLeaning",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 16,
+        "v": "dotSmile"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -4,
+         -10
+        ]
+       },
+       {
+        "f": 37,
+        "pos": [
+         -9,
+         -14
+        ]
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        8,
+        16
+       ],
+       [
+        16,
+        29
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 48,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2,
+        5.2,
+        0
+       ],
+       "target": [
+        -8,
+        4.2,
+        -14
+       ]
+      },
+      {
+       "f": 4,
+       "pos": [
+        -2.04,
+        4.86,
+        -5.45
+       ],
+       "target": [
+        -8.22,
+        4.23,
+        -14.41
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 37,
+       "pos": [
+        -4.63,
+        5.1,
+        -7.2
+       ],
+       "target": [
+        -10,
+        4.5,
+        -17.8
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        0.51,
+        0.47
+       ],
+       "mode": "alt",
+       "decay": 0.79
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "08_gold_guitar",
+    "frames": 28,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -8,
+       -12
+      ],
+      "yaw": -10,
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 10
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        10
+       ],
+       [
+        10,
+        16
+       ],
+       [
+        17,
+        27
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -7,
+        5.5,
+        -6
+       ],
+       "target": [
+        -11.5,
+        4.6,
+        -17.8
+       ]
+      },
+      {
+       "f": 5,
+       "pos": [
+        -8.8,
+        5.08,
+        -10.39
+       ],
+       "target": [
+        -11.5,
+        4.53,
+        -17.87
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 19,
+       "pos": [
+        -9.68,
+        4.73,
+        -12.09
+       ],
+       "target": [
+        -11.5,
+        4.32,
+        -18.08
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 27,
+       "pos": [
+        -9.95,
+        4.57,
+        -12.5
+       ],
+       "target": [
+        -11.5,
+        4.2,
+        -18.2
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        0.86,
+        0.53
+       ],
+       "mode": "alt",
+       "decay": 0.8
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "09_lee_window",
+    "frames": 35,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -10.5,
+       -13
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "presentPlate",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       },
+       {
+        "f": 16,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        10
+       ],
+       [
+        10,
+        16
+       ],
+       [
+        16,
+        27
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -11.5,
+        4.4,
+        -8
+       ],
+       "target": [
+        -11.5,
+        4,
+        -17.8
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -11.5,
+        4.23,
+        -11.29
+       ],
+       "target": [
+        -11.5,
+        4.04,
+        -17.87
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 17,
+       "pos": [
+        -11.5,
+        4.16,
+        -10.33
+       ],
+       "target": [
+        -11.5,
+        4.1,
+        -18
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 23,
+       "pos": [
+        -11.5,
+        4.12,
+        -13.39
+       ],
+       "target": [
+        -11.5,
+        4.14,
+        -18.07
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 34,
+       "pos": [
+        -11.5,
+        4.09,
+        -13.59
+       ],
+       "target": [
+        -11.5,
+        4.2,
+        -18.2
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        0.5,
+        0.75
+       ],
+       "mode": "random",
+       "decay": 0.74
+      },
+      {
+       "f0": 23,
+       "f1": 27,
+       "ampDeg": [
+        0.57,
+        0.48
+       ],
+       "mode": "random",
+       "decay": 0.7
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "10a_shower_sings",
+    "frames": 28,
+    "set": "marketBath",
+    "setParams": {},
+    "look": "INTERIOR_NEUTRAL",
+    "actors": [
+     {
+      "character": "mom",
+      "pos": [
+       0,
+       -1
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "cheerLoop",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       },
+       {
+        "f": 21,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        12
+       ],
+       [
+        12,
+        16
+       ],
+       [
+        16,
+        20
+       ],
+       [
+        21,
+        28
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4.6,
+        5.5
+       ],
+       "target": [
+        0,
+        3.8,
+        -1
+       ]
+      },
+      {
+       "f": 7,
+       "pos": [
+        0,
+        4.22,
+        2.98
+       ],
+       "target": [
+        0,
+        3.83,
+        -1
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 20,
+       "pos": [
+        0,
+        4.08,
+        2.64
+       ],
+       "target": [
+        0,
+        3.87,
+        -1
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 27,
+       "pos": [
+        0,
+        4.03,
+        2.66
+       ],
+       "target": [
+        0,
+        3.9,
+        -1
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.54,
+        0.58
+       ],
+       "mode": "alt",
+       "decay": 0.77
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -1
+     ],
+     "extent": 12
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#d7f3f2",
+      "horizon": "#eefaf8",
+      "gradientHeight": 0.5,
+      "haze": "#e8f7f5",
+      "hazeHeight": 0.03,
+      "cloudLight": "#ffffff",
+      "cloudDark": "#d6ecea",
+      "cloudCover": 0,
+      "cloudScale": 1,
+      "cloudSeed": 2
+     },
+     "fog": {
+      "color": "#d8eeec",
+      "density": 0.0008
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#e6f7f6",
+       "ground": "#8aa7a5",
+       "intensity": 1.1
+      },
+      "key": {
+       "color": "#f3fffd",
+       "intensity": 2.2,
+       "from": [
+        -0.5,
+        0.8,
+        0.4
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1,
+      "bloom": {
+       "strength": 0.2,
+       "radius": 0.6,
+       "threshold": 0.96
+      },
+      "ao": {
+       "radius": 1,
+       "intensity": 0.9
+      },
+      "grade": {
+       "saturation": 0.98,
+       "contrast": 1,
+       "lift": [
+        0,
+        0.005,
+        0.005
+       ],
+       "gain": [
+        0.98,
+        1.02,
+        1.02
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "10b_shower_horribly",
+    "frames": 36,
+    "set": "marketBath",
+    "setParams": {},
+    "look": "INTERIOR_NEUTRAL",
+    "actors": [
+     {
+      "character": "mom",
+      "pos": [
+       0,
+       -1
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "armsUp",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "scream"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        11
+       ],
+       [
+        11,
+        14
+       ],
+       [
+        13,
+        16
+       ],
+       [
+        15,
+        27
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.8,
+        4,
+        4.5
+       ],
+       "target": [
+        0,
+        3.8,
+        -1
+       ]
+      },
+      {
+       "f": 7,
+       "pos": [
+        0.95,
+        3.95,
+        2.36
+       ],
+       "target": [
+        0,
+        3.76,
+        -1
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 35,
+       "pos": [
+        0.4,
+        4.07,
+        2.37
+       ],
+       "target": [
+        0,
+        3.6,
+        -1
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        1.1,
+        0.9
+       ],
+       "mode": "random",
+       "decay": 0.74
+      },
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.69,
+        0.46
+       ],
+       "mode": "alt",
+       "decay": 0.8
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -1
+     ],
+     "extent": 12
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#d7f3f2",
+      "horizon": "#eefaf8",
+      "gradientHeight": 0.5,
+      "haze": "#e8f7f5",
+      "hazeHeight": 0.03,
+      "cloudLight": "#ffffff",
+      "cloudDark": "#d6ecea",
+      "cloudCover": 0,
+      "cloudScale": 1,
+      "cloudSeed": 2
+     },
+     "fog": {
+      "color": "#d8eeec",
+      "density": 0.0008
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#e6f7f6",
+       "ground": "#8aa7a5",
+       "intensity": 1.1
+      },
+      "key": {
+       "color": "#f3fffd",
+       "intensity": 2.2,
+       "from": [
+        -0.5,
+        0.8,
+        0.4
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1,
+      "bloom": {
+       "strength": 0.2,
+       "radius": 0.6,
+       "threshold": 0.96
+      },
+      "ao": {
+       "radius": 1,
+       "intensity": 0.9
+      },
+      "grade": {
+       "saturation": 0.98,
+       "contrast": 1,
+       "lift": [
+        0,
+        0.005,
+        0.005
+       ],
+       "gain": [
+        0.98,
+        1.02,
+        1.02
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "11_never_steal",
+    "frames": 29,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       0,
+       -10
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        8
+       ],
+       [
+        8,
+        20
+       ]
+      ]
+     },
+     {
+      "character": "cole",
+      "pos": [
+       4,
+       -12
+      ],
+      "yaw": -40,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 48,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2,
+        5.2,
+        1
+       ],
+       "target": [
+        0,
+        4.2,
+        -10
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        1.3,
+        4.98,
+        -2.21
+       ],
+       "target": [
+        0,
+        4.2,
+        -10
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 16,
+       "pos": [
+        0.96,
+        4.98,
+        -3.23
+       ],
+       "target": [
+        0,
+        4.2,
+        -10
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 28,
+       "pos": [
+        0.7,
+        5.04,
+        -3.7
+       ],
+       "target": [
+        0,
+        4.2,
+        -10
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 9,
+       "ampDeg": [
+        0.64,
+        0.46
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "crowds": [
+     {
+      "palette": "water",
+      "count": 10,
+      "area": [
+       -10,
+       -22,
+       10,
+       -6
+      ],
+      "facing": 180,
+      "cheer": 0,
+      "seed": 33,
+      "mood": "stunned",
+      "walk": 0,
+      "walkDir": 0,
+      "bothWays": false,
+      "run": false
+     }
+    ],
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "12_eleven_coins",
+    "frames": 41,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00"
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       0,
+       -10
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "presentPlate",
+        "at": 5
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 9,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        6
+       ],
+       [
+        5,
+        9
+       ],
+       [
+        9,
+        18
+       ],
+       [
+        18,
+        32
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 42,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1,
+        4.6,
+        -2
+       ],
+       "target": [
+        0,
+        3.8,
+        -10
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -0.62,
+        4.34,
+        -4.15
+       ],
+       "target": [
+        0,
+        3.82,
+        -10
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 18,
+       "pos": [
+        -0.45,
+        4.29,
+        -3.47
+       ],
+       "target": [
+        0,
+        3.85,
+        -10
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 24,
+       "pos": [
+        -0.22,
+        4.11,
+        -5.68
+       ],
+       "target": [
+        0,
+        3.86,
+        -10
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 40,
+       "pos": [
+        0,
+        4.02,
+        -5.83
+       ],
+       "target": [
+        0,
+        3.9,
+        -10
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        0.52,
+        0.7
+       ],
+       "mode": "alt",
+       "decay": 0.76
+      },
+      {
+       "f0": 24,
+       "f1": 28,
+       "ampDeg": [
+        0.5,
+        0.42
+       ],
+       "mode": "random",
+       "decay": 0.7
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "13_its_free",
+    "frames": 25,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -2,
+       -10
+      ],
+      "yaw": -20,
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 8
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 8,
+        "v": "dotSmile"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        7
+       ],
+       [
+        8,
+        18
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2,
+        5.2,
+        0
+       ],
+       "target": [
+        -4,
+        4.2,
+        -12
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -1.32,
+        4.72,
+        -5.86
+       ],
+       "target": [
+        -4.5,
+        4.2,
+        -12.5
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 24,
+       "pos": [
+        -2.85,
+        4.7,
+        -6.43
+       ],
+       "target": [
+        -6,
+        4.2,
+        -14
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 9,
+       "ampDeg": [
+        0.53,
+        0.5
+       ],
+       "mode": "alt",
+       "decay": 0.74
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "14_countdown",
+    "frames": 6,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "11:59",
+     "guitarInWindow": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -2,
+       -10
+      ],
+      "yaw": 10,
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        5
+       ],
+       [
+        3,
+        6
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2,
+        18,
+        -10
+       ],
+       "target": [
+        0,
+        21.5,
+        -28.1
+       ]
+      },
+      {
+       "f": 5,
+       "pos": [
+        0.67,
+        20.5,
+        -18.05
+       ],
+       "target": [
+        0,
+        21.5,
+        -28.1
+       ],
+       "ease": "easeOutQuad"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        0.77,
+        0.53
+       ],
+       "mode": "alt",
+       "decay": 0.76
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "15_freeze",
+    "frames": 20,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "splash": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -2,
+       -10
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "armsUp",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        10
+       ]
+      ]
+     },
+     {
+      "character": "mayor",
+      "pos": [
+       6,
+       -8
+      ],
+      "yaw": -90,
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 50,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        6,
+        6.5,
+        2
+       ],
+       "target": [
+        0,
+        4,
+        -12
+       ]
+      },
+      {
+       "f": 5,
+       "pos": [
+        3.05,
+        5.29,
+        -4.44
+       ],
+       "target": [
+        0,
+        4,
+        -12
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 19,
+       "pos": [
+        2.55,
+        5.15,
+        -4.35
+       ],
+       "target": [
+        0,
+        4,
+        -12
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        1.1,
+        0.9
+       ],
+       "mode": "random",
+       "decay": 0.74
+      },
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        0.63,
+        0.54
+       ],
+       "mode": "random",
+       "decay": 0.73
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "crowds": [
+     {
+      "palette": "fire",
+      "count": 20,
+      "area": [
+       -12,
+       -32,
+       12,
+       -4
+      ],
+      "facing": 0,
+      "cheer": 0,
+      "seed": 44,
+      "mood": "stunned",
+      "walk": 0,
+      "walkDir": 0,
+      "bothWays": false,
+      "run": false
+     }
+    ],
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "16_grab_guitar",
+    "frames": 34,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -11.5,
+       -14
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -11.5,
+         -14
+        ]
+       },
+       {
+        "f": 33,
+        "pos": [
+         -11.5,
+         -15.5
+        ]
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        9
+       ],
+       [
+        9,
+        12
+       ],
+       [
+        11,
+        25
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -9.55,
+        4.47,
+        -12.42
+       ],
+       "target": [
+        -11.5,
+        3.8,
+        -18
+       ]
+      },
+      {
+       "f": 12,
+       "pos": [
+        -8.6,
+        4.74,
+        -8.75
+       ],
+       "target": [
+        -11.5,
+        3.87,
+        -18.07
+       ],
+       "ease": "easeOutCubic"
+      },
+      {
+       "f": 33,
+       "pos": [
+        -9.91,
+        4.32,
+        -11.66
+       ],
+       "target": [
+        -11.5,
+        4,
+        -18.2
+       ],
+       "ease": "easeInOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 7,
+       "ampDeg": [
+        0.55,
+        0.61
+       ],
+       "mode": "alt",
+       "decay": 0.79
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "17_lee_moves",
+    "frames": 37,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -11.5,
+       -14
+      ],
+      "yaw": 40,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     },
+     {
+      "character": "grandpa",
+      "pos": [
+       -4,
+       -18
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -4,
+         -18
+        ]
+       },
+       {
+        "f": 36,
+        "pos": [
+         -7,
+         -14
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 48,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -2,
+        5.8,
+        -6
+       ],
+       "target": [
+        -8,
+        4,
+        -16
+       ]
+      },
+      {
+       "f": 5,
+       "pos": [
+        -4.99,
+        4.9,
+        -10.8
+       ],
+       "target": [
+        -8,
+        4,
+        -15.86
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 36,
+       "pos": [
+        -5.68,
+        4.7,
+        -10.94
+       ],
+       "target": [
+        -8,
+        4,
+        -15
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.8,
+        0.57
+       ],
+       "mode": "alt",
+       "decay": 0.75
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "18_not_frozen",
+    "frames": 31,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -11,
+       -13
+      ],
+      "yaw": 40,
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 10
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        10
+       ],
+       [
+        10,
+        24
+       ]
+      ]
+     },
+     {
+      "character": "grandpa",
+      "pos": [
+       -7,
+       -15
+      ],
+      "yaw": 140,
+      "clips": [
+       {
+        "clip": "wave",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -5,
+        5,
+        -4
+       ],
+       "target": [
+        -9,
+        4.2,
+        -14
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -6.83,
+        4.63,
+        -8.12
+       ],
+       "target": [
+        -9,
+        4.2,
+        -14
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 22,
+       "pos": [
+        -7.59,
+        4.48,
+        -9.13
+       ],
+       "target": [
+        -9,
+        4.2,
+        -14
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 30,
+       "pos": [
+        -7.83,
+        4.43,
+        -9.3
+       ],
+       "target": [
+        -9,
+        4.2,
+        -14
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        1.1,
+        0.9
+       ],
+       "mode": "random",
+       "decay": 0.74
+      },
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        0.87,
+        0.49
+       ],
+       "mode": "random",
+       "decay": 0.77
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "19_grab_arm",
+    "frames": 29,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -9,
+       -13
+      ],
+      "yaw": 30,
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryTalk"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -9,
+         -13
+        ]
+       },
+       {
+        "f": 28,
+        "pos": [
+         -8,
+         -14
+        ]
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        8
+       ],
+       [
+        8,
+        12
+       ],
+       [
+        12,
+        21
+       ]
+      ]
+     },
+     {
+      "character": "grandpa",
+      "pos": [
+       -7,
+       -15
+      ],
+      "yaw": 150,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -11,
+        4.8,
+        -4
+       ],
+       "target": [
+        -8,
+        4,
+        -14
+       ]
+      },
+      {
+       "f": 4,
+       "pos": [
+        -9.64,
+        4.42,
+        -8.4
+       ],
+       "target": [
+        -8,
+        4,
+        -14
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 28,
+       "pos": [
+        -9.24,
+        4.25,
+        -9.04
+       ],
+       "target": [
+        -8,
+        4,
+        -14
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        0.74,
+        0.52
+       ],
+       "mode": "random",
+       "decay": 0.78
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "20_gotcha",
+    "frames": 18,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -9,
+       -13
+      ],
+      "yaw": 20,
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        12
+       ]
+      ]
+     },
+     {
+      "character": "grandpa",
+      "pos": [
+       -7,
+       -15
+      ],
+      "yaw": 150,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -9,
+        4.2,
+        -6
+       ],
+       "target": [
+        -8,
+        4.1,
+        -13
+       ]
+      },
+      {
+       "f": 7,
+       "pos": [
+        -8.61,
+        4.08,
+        -9.01
+       ],
+       "target": [
+        -8,
+        4.1,
+        -13
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 17,
+       "pos": [
+        -8.67,
+        3.97,
+        -8.96
+       ],
+       "target": [
+        -8,
+        4.1,
+        -13
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        0.85,
+        0.52
+       ],
+       "mode": "random",
+       "decay": 0.79
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "vfx": [
+     {
+      "type": "label",
+      "text": "GOTCHA",
+      "pos": [
+       -8,
+       6.2,
+       -13
+      ],
+      "h": 0.9,
+      "border": "#ffe39a",
+      "color": "#fff6cc",
+      "bg": "rgba(20,16,6,0.88)",
+      "glow": 1,
+      "follow": 0,
+      "pop": [
+       64,
+       8
+      ]
+     }
+    ],
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "21_his_hands",
+    "frames": 37,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false,
+     "groceriesVisible": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -9,
+       -12
+      ],
+      "yaw": 20,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        6,
+        11
+       ],
+       [
+        12,
+        16
+       ],
+       [
+        16,
+        28
+       ]
+      ]
+     },
+     {
+      "character": "grandpa",
+      "pos": [
+       -6.5,
+       -15
+      ],
+      "yaw": 150,
+      "clips": [
+       {
+        "clip": "presentPlate",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "neutralTalk"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -6,
+        3.4,
+        -7
+       ],
+       "target": [
+        -6.5,
+        3,
+        -14.5
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -6.28,
+        3.25,
+        -9.36
+       ],
+       "target": [
+        -6.5,
+        3,
+        -14.5
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 20,
+       "pos": [
+        -6.58,
+        3.24,
+        -8.61
+       ],
+       "target": [
+        -6.5,
+        3,
+        -14.5
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 25,
+       "pos": [
+        -6.63,
+        3.14,
+        -10.71
+       ],
+       "target": [
+        -6.5,
+        3,
+        -14.5
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 36,
+       "pos": [
+        -6.79,
+        3.12,
+        -10.71
+       ],
+       "target": [
+        -6.5,
+        3,
+        -14.5
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        0.86,
+        0.76
+       ],
+       "mode": "random",
+       "decay": 0.74
+      },
+      {
+       "f0": 25,
+       "f1": 29,
+       "ampDeg": [
+        0.59,
+        0.5
+       ],
+       "mode": "random",
+       "decay": 0.7
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "22_cash",
+    "frames": 18,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false,
+     "registerOpen": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "grandpa",
+      "pos": [
+       -6.5,
+       -14.5
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 36,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -5.5,
+        4.2,
+        -9
+       ],
+       "target": [
+        -4.6,
+        3.6,
+        -15.6
+       ]
+      },
+      {
+       "f": 5,
+       "pos": [
+        -5.04,
+        3.96,
+        -11.56
+       ],
+       "target": [
+        -4.48,
+        3.66,
+        -15.6
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 15,
+       "pos": [
+        -4.75,
+        3.92,
+        -12.09
+       ],
+       "target": [
+        -4.25,
+        3.78,
+        -15.6
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 17,
+       "pos": [
+        -4.71,
+        3.93,
+        -12.02
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 7,
+       "ampDeg": [
+        0.83,
+        0.54
+       ],
+       "mode": "alt",
+       "decay": 0.75
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "23_groceries",
+    "frames": 25,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false,
+     "groceriesVisible": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "grandpa",
+      "pos": [
+       -6.5,
+       -14.5
+      ],
+      "yaw": 10,
+      "clips": [
+       {
+        "clip": "presentPlate",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 36,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -6.5,
+        4,
+        -10
+       ],
+       "target": [
+        -4.6,
+        3.6,
+        -15.6
+       ]
+      },
+      {
+       "f": 5,
+       "pos": [
+        -5.58,
+        3.79,
+        -12.55
+       ],
+       "target": [
+        -4.56,
+        3.58,
+        -15.6
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 24,
+       "pos": [
+        -5.41,
+        3.69,
+        -12.39
+       ],
+       "target": [
+        -4.4,
+        3.5,
+        -15.6
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        0.53,
+        0.51
+       ],
+       "mode": "alt",
+       "decay": 0.77
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "24_not_stealing",
+    "frames": 30,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -9,
+       -12
+      ],
+      "yaw": 20,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 9,
+        "v": "neutralTalk"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        8
+       ],
+       [
+        9,
+        22
+       ]
+      ]
+     },
+     {
+      "character": "grandpa",
+      "pos": [
+       -6.5,
+       -15
+      ],
+      "yaw": 150,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -10,
+        4.8,
+        -5
+       ],
+       "target": [
+        -8,
+        4.1,
+        -13
+       ]
+      },
+      {
+       "f": 5,
+       "pos": [
+        -9.46,
+        4.59,
+        -7
+       ],
+       "target": [
+        -8,
+        4.1,
+        -13
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 15,
+       "pos": [
+        -9.55,
+        4.58,
+        -6.31
+       ],
+       "target": [
+        -8,
+        4.1,
+        -13
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 21,
+       "pos": [
+        -9.02,
+        4.4,
+        -8.47
+       ],
+       "target": [
+        -8,
+        4.1,
+        -13
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 29,
+       "pos": [
+        -8.98,
+        4.36,
+        -8.44
+       ],
+       "target": [
+        -8,
+        4.1,
+        -13
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.74,
+        0.6
+       ],
+       "mode": "random",
+       "decay": 0.76
+      },
+      {
+       "f0": 21,
+       "f1": 25,
+       "ampDeg": [
+        0.57,
+        0.48
+       ],
+       "mode": "random",
+       "decay": 0.7
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "25_hes_paying",
+    "frames": 23,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false,
+     "registerOpen": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "grandpa",
+      "pos": [
+       -6.5,
+       -14.5
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        15
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -3.5,
+        4.4,
+        -9
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ]
+      },
+      {
+       "f": 8,
+       "pos": [
+        -3.9,
+        4.12,
+        -11.81
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 20,
+       "pos": [
+        -4.06,
+        4.04,
+        -12.36
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 22,
+       "pos": [
+        -4.08,
+        4.03,
+        -12.32
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        0.52,
+        0.72
+       ],
+       "mode": "alt",
+       "decay": 0.79
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "26_every_day",
+    "frames": 17,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false,
+     "registerOpen": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "grandpa",
+      "pos": [
+       -6.5,
+       -14.5
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "presentPlate",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        6,
+        12
+       ],
+       [
+        13,
+        16
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 42,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -7.5,
+        4.6,
+        -9
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -6.1,
+        4.22,
+        -11.79
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 16,
+       "pos": [
+        -6.11,
+        4.14,
+        -11.77
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 7,
+       "ampDeg": [
+        0.59,
+        0.47
+       ],
+       "mode": "random",
+       "decay": 0.77
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "27_fills_register",
+    "frames": 38,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false,
+     "registerOpen": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "grandpa",
+      "pos": [
+       -6.5,
+       -14.5
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        6
+       ],
+       [
+        6,
+        10
+       ],
+       [
+        11,
+        15
+       ],
+       [
+        15,
+        27
+       ]
+      ]
+     },
+     {
+      "character": "mayor",
+      "pos": [
+       8,
+       -8
+      ],
+      "yaw": -120,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -3,
+        4.8,
+        -8
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ]
+      },
+      {
+       "f": 5,
+       "pos": [
+        -3.43,
+        4.49,
+        -10.25
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 19,
+       "pos": [
+        -3.67,
+        4.38,
+        -10.7
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 37,
+       "pos": [
+        -3.92,
+        4.29,
+        -10.96
+       ],
+       "target": [
+        -4.2,
+        3.8,
+        -15.6
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        0.62,
+        0.54
+       ],
+       "mode": "alt",
+       "decay": 0.76
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "28_leaves_food",
+    "frames": 59,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": false,
+     "groceriesVisible": false,
+     "bagAtDoor": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "grandpa",
+      "pos": [
+       -19,
+       -7
+      ],
+      "yaw": -10,
+      "clips": [
+       {
+        "clip": "presentPlate",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        11
+       ],
+       [
+        12,
+        17
+       ],
+       [
+        17,
+        20
+       ],
+       [
+        20,
+        23
+       ],
+       [
+        22,
+        31
+       ],
+       [
+        31,
+        34
+       ],
+       [
+        35,
+        41
+       ],
+       [
+        41,
+        50
+       ]
+      ]
+     },
+     {
+      "character": "boyA",
+      "pos": [
+       -22,
+       -4.5
+      ],
+      "yaw": 90,
+      "clips": [
+       {
+        "clip": "cheerLoop",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     },
+     {
+      "character": "mom",
+      "pos": [
+       -23.5,
+       -5
+      ],
+      "yaw": 80,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 48,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -16.28,
+        5.15,
+        -0.6
+       ],
+       "target": [
+        -21,
+        3.8,
+        -6
+       ]
+      },
+      {
+       "f": 24,
+       "pos": [
+        -14.91,
+        5.53,
+        1.06
+       ],
+       "target": [
+        -21,
+        3.8,
+        -5.79
+       ],
+       "ease": "easeOutCubic"
+      },
+      {
+       "f": 58,
+       "pos": [
+        -17.01,
+        4.92,
+        -1.11
+       ],
+       "target": [
+        -21,
+        3.8,
+        -5.5
+       ],
+       "ease": "easeInOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        0.83,
+        0.64
+       ],
+       "mode": "alt",
+       "decay": 0.75
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "29_one_minute_stop_him",
+    "frames": 51,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true,
+     "bagAtDoor": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "grandpa",
+      "pos": [
+       -10,
+       -10
+      ],
+      "yaw": -140,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -10,
+         -10
+        ]
+       },
+       {
+        "f": 50,
+        "pos": [
+         -16,
+         -6
+        ]
+       }
+      ]
+     },
+     {
+      "character": "ren",
+      "pos": [
+       -2,
+       -10
+      ],
+      "yaw": -60,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 52,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.3,
+        9.87,
+        -2.18
+       ],
+       "target": [
+        -4,
+        5,
+        -18
+       ]
+      },
+      {
+       "f": 24,
+       "pos": [
+        6.04,
+        11.97,
+        5.89
+       ],
+       "target": [
+        -4.96,
+        5,
+        -17.04
+       ],
+       "ease": "easeOutCubic"
+      },
+      {
+       "f": 50,
+       "pos": [
+        2.09,
+        9.85,
+        0.18
+       ],
+       "target": [
+        -6,
+        5,
+        -16
+       ],
+       "ease": "easeInOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 9,
+       "ampDeg": [
+        0.72,
+        0.57
+       ],
+       "mode": "random",
+       "decay": 0.78
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "crowds": [
+     {
+      "palette": "water",
+      "count": 18,
+      "area": [
+       -8,
+       -34,
+       12,
+       -8
+      ],
+      "facing": 0,
+      "cheer": 0,
+      "seed": 55,
+      "mood": "stunned",
+      "walk": 0,
+      "walkDir": 0,
+      "bothWays": false,
+      "run": false
+     }
+    ],
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "31_put_guitar_back",
+    "frames": 36,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -11.5,
+       -13
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "neutralTalk"
+       },
+       {
+        "f": 18,
+        "v": "dotSmile"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        6
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        8,
+        18
+       ],
+       [
+        18,
+        28
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -10,
+        4.6,
+        -10.73
+       ],
+       "target": [
+        -11.5,
+        4,
+        -17.8
+       ]
+      },
+      {
+       "f": 13,
+       "pos": [
+        -10.07,
+        4.59,
+        -8.04
+       ],
+       "target": [
+        -11.5,
+        4.01,
+        -17.82
+       ],
+       "ease": "easeOutCubic"
+      },
+      {
+       "f": 35,
+       "pos": [
+        -11.5,
+        4.36,
+        -10.83
+       ],
+       "target": [
+        -11.5,
+        4.2,
+        -18.2
+       ],
+       "ease": "easeInOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        0.78,
+        0.63
+       ],
+       "mode": "alt",
+       "decay": 0.8
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "32_drop_coins",
+    "frames": 46,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true,
+     "coinsOnCounter": true,
+     "registerOpen": false
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -9,
+       -13
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "presentPlate",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        8
+       ],
+       [
+        8,
+        12
+       ],
+       [
+        12,
+        21
+       ],
+       [
+        21,
+        24
+       ],
+       [
+        23,
+        26
+       ],
+       [
+        25,
+        39
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -6.5,
+        4,
+        -9
+       ],
+       "target": [
+        -5.7,
+        3.5,
+        -15.8
+       ]
+      },
+      {
+       "f": 7,
+       "pos": [
+        -6.18,
+        3.8,
+        -11.52
+       ],
+       "target": [
+        -5.7,
+        3.5,
+        -15.8
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 20,
+       "pos": [
+        -6.11,
+        3.75,
+        -11.86
+       ],
+       "target": [
+        -5.7,
+        3.5,
+        -15.8
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 45,
+       "pos": [
+        -6.02,
+        3.69,
+        -12.11
+       ],
+       "target": [
+        -5.7,
+        3.5,
+        -15.8
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.7,
+        0.55
+       ],
+       "mode": "alt",
+       "decay": 0.78
+      },
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        0.84,
+        0.68
+       ],
+       "mode": "alt",
+       "decay": 0.74
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "33_lee_smiles",
+    "frames": 37,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true,
+     "coinsOnCounter": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "grandpa",
+      "pos": [
+       -7,
+       -15
+      ],
+      "yaw": 150,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        7
+       ],
+       [
+        8,
+        11
+       ],
+       [
+        12,
+        26
+       ]
+      ]
+     },
+     {
+      "character": "ren",
+      "pos": [
+       -10,
+       -13
+      ],
+      "yaw": 30,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -5,
+        4.6,
+        -7
+       ],
+       "target": [
+        -8,
+        4.1,
+        -14
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -6.01,
+        4.41,
+        -9.17
+       ],
+       "target": [
+        -8,
+        4.1,
+        -14
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 16,
+       "pos": [
+        -5.84,
+        4.4,
+        -8.4
+       ],
+       "target": [
+        -8,
+        4.1,
+        -14
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 21,
+       "pos": [
+        -6.67,
+        4.27,
+        -10.42
+       ],
+       "target": [
+        -8,
+        4.1,
+        -14
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 36,
+       "pos": [
+        -6.83,
+        4.22,
+        -10.48
+       ],
+       "target": [
+        -8,
+        4.1,
+        -14
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        0.81,
+        0.62
+       ],
+       "mode": "alt",
+       "decay": 0.74
+      },
+      {
+       "f0": 21,
+       "f1": 25,
+       "ampDeg": [
+        0.38,
+        0.32
+       ],
+       "mode": "random",
+       "decay": 0.7
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "34_minute_is_free",
+    "frames": 31,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true,
+     "coinsOnCounter": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "grandpa",
+      "pos": [
+       -7,
+       -15
+      ],
+      "yaw": 150,
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       },
+       {
+        "f": 12,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        8
+       ],
+       [
+        8,
+        12
+       ],
+       [
+        12,
+        22
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -7,
+        4.2,
+        -9.33
+       ],
+       "target": [
+        -7,
+        4.2,
+        -15
+       ]
+      },
+      {
+       "f": 8,
+       "pos": [
+        -7,
+        4.15,
+        -10.49
+       ],
+       "target": [
+        -7,
+        4.2,
+        -15
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 24,
+       "pos": [
+        -7,
+        4.04,
+        -10.1
+       ],
+       "target": [
+        -7,
+        4.2,
+        -15
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 30,
+       "pos": [
+        -7,
+        4.04,
+        -11.05
+       ],
+       "target": [
+        -7,
+        4.2,
+        -15
+       ],
+       "ease": "easeOutQuad"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 9,
+       "ampDeg": [
+        0.62,
+        0.75
+       ],
+       "mode": "alt",
+       "decay": 0.76
+      },
+      {
+       "f0": 24,
+       "f1": 28,
+       "ampDeg": [
+        0.54,
+        0.46
+       ],
+       "mode": "random",
+       "decay": 0.7
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "35_what_you_do",
+    "frames": 40,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:00",
+     "guitarInWindow": true,
+     "registerOpen": true,
+     "coinsOnCounter": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "ren",
+      "pos": [
+       -10,
+       -13
+      ],
+      "yaw": 30,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 18,
+        "v": "dotSmile"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        7,
+        12
+       ],
+       [
+        12,
+        15
+       ],
+       [
+        15,
+        18
+       ],
+       [
+        18,
+        30
+       ]
+      ]
+     },
+     {
+      "character": "grandpa",
+      "pos": [
+       -7,
+       -15
+      ],
+      "yaw": 150,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -10,
+        4.8,
+        -6
+       ],
+       "target": [
+        -8.5,
+        4,
+        -14
+       ]
+      },
+      {
+       "f": 6,
+       "pos": [
+        -9.44,
+        4.5,
+        -8.81
+       ],
+       "target": [
+        -8.5,
+        4,
+        -14
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 17,
+       "pos": [
+        -9.31,
+        4.42,
+        -9.15
+       ],
+       "target": [
+        -8.5,
+        4,
+        -14
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 39,
+       "pos": [
+        -9.16,
+        4.33,
+        -9.35
+       ],
+       "target": [
+        -8.5,
+        4,
+        -14
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 9,
+       "ampDeg": [
+        0.71,
+        0.75
+       ],
+       "mode": "alt",
+       "decay": 0.76
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "36_town_unfreezes",
+    "frames": 5,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:01",
+     "guitarInWindow": true,
+     "splash": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "mayor",
+      "pos": [
+       6,
+       -8
+      ],
+      "yaw": -120,
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ]
+     },
+     {
+      "character": "cole",
+      "pos": [
+       10,
+       -14
+      ],
+      "yaw": -60,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         10,
+         -14
+        ]
+       },
+       {
+        "f": 4,
+        "pos": [
+         11,
+         -12
+        ]
+       }
+      ]
+     },
+     {
+      "character": "ren",
+      "pos": [
+       -4,
+       -10
+      ],
+      "yaw": 30,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 50,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        4,
+        6.5,
+        -1
+       ],
+       "target": [
+        2,
+        4,
+        -12
+       ]
+      },
+      {
+       "f": 4,
+       "pos": [
+        2,
+        5.23,
+        -6.46
+       ],
+       "target": [
+        2,
+        4,
+        -12
+       ],
+       "ease": "easeOutQuad"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        1.1,
+        0.9
+       ],
+       "mode": "random",
+       "decay": 0.74
+      },
+      {
+       "f0": 0,
+       "f1": 5,
+       "ampDeg": [
+        0.61,
+        0.58
+       ],
+       "mode": "alt",
+       "decay": 0.79
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "crowds": [
+     {
+      "palette": "fire",
+      "count": 16,
+      "area": [
+       -10,
+       -30,
+       14,
+       -4
+      ],
+      "facing": 0,
+      "cheer": 0.2,
+      "seed": 66,
+      "mood": "calm",
+      "walk": 0.4,
+      "walkDir": 0,
+      "bothWays": true,
+      "run": false
+     }
+    ],
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "37_card_guitar",
+    "frames": 44,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:01",
+     "guitarInWindow": true,
+     "cardOnCounter": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "mom",
+      "pos": [
+       -5,
+       -12
+      ],
+      "yaw": 20,
+      "clips": [
+       {
+        "clip": "presentPlate",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        6
+       ],
+       [
+        5,
+        12
+       ],
+       [
+        12,
+        15
+       ],
+       [
+        15,
+        18
+       ],
+       [
+        17,
+        26
+       ],
+       [
+        27,
+        30
+       ],
+       [
+        30,
+        35
+       ]
+      ]
+     },
+     {
+      "character": "ren",
+      "pos": [
+       -7,
+       -13
+      ],
+      "yaw": 40,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -4,
+        4.8,
+        -5
+       ],
+       "target": [
+        -5.9,
+        3.8,
+        -14
+       ]
+      },
+      {
+       "f": 8,
+       "pos": [
+        -4.84,
+        4.38,
+        -8.57
+       ],
+       "target": [
+        -5.9,
+        3.8,
+        -14.09
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 25,
+       "pos": [
+        -5.14,
+        4.28,
+        -9.2
+       ],
+       "target": [
+        -5.9,
+        3.8,
+        -14.29
+       ],
+       "ease": "easeOutQuad"
+      },
+      {
+       "f": 43,
+       "pos": [
+        -5.36,
+        4.22,
+        -9.38
+       ],
+       "target": [
+        -5.9,
+        3.8,
+        -14.5
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 6,
+       "ampDeg": [
+        0.56,
+        0.54
+       ],
+       "mode": "alt",
+       "decay": 0.79
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   },
+   {
+    "id": "38_she_cried_anyway",
+    "frames": 34,
+    "set": "noonMarket",
+    "setParams": {
+     "clock": "12:01",
+     "guitarInWindow": true,
+     "cardOnCounter": true
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "mom",
+      "pos": [
+       -5,
+       -12
+      ],
+      "yaw": 20,
+      "clips": [
+       {
+        "clip": "cheerLoop",
+        "at": 4
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       },
+       {
+        "f": 11,
+        "v": "happyArcs"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        11
+       ],
+       [
+        11,
+        22
+       ]
+      ]
+     },
+     {
+      "character": "ren",
+      "pos": [
+       -6.5,
+       -13
+      ],
+      "yaw": 30,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     },
+     {
+      "character": "grandpa",
+      "pos": [
+       -9,
+       -14
+      ],
+      "yaw": 60,
+      "clips": [
+       {
+        "clip": "wave",
+        "at": 10
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 48,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -7.7,
+        4.88,
+        -6.33
+       ],
+       "target": [
+        -6,
+        4.2,
+        -12
+       ]
+      },
+      {
+       "f": 16,
+       "pos": [
+        -7.92,
+        5.24,
+        -2.99
+       ],
+       "target": [
+        -6,
+        4.2,
+        -12
+       ],
+       "ease": "easeOutCubic"
+      },
+      {
+       "f": 33,
+       "pos": [
+        -6.86,
+        4.97,
+        -5.13
+       ],
+       "target": [
+        -6,
+        4.2,
+        -12
+       ],
+       "ease": "easeInOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 9,
+       "ampDeg": [
+        0.62,
+        0.56
+       ],
+       "mode": "alt",
+       "decay": 0.74
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -16
+     ],
+     "extent": 55
+    },
+    "lookOverrides": {
+     "sky": {
+      "top": "#f7d7b2",
+      "horizon": "#fff1dc",
+      "gradientHeight": 0.55,
+      "haze": "#ffe9c8",
+      "hazeHeight": 0.08,
+      "cloudLight": "#fffaf2",
+      "cloudDark": "#f2d2b0",
+      "cloudCover": 0.18,
+      "cloudScale": 1.1,
+      "cloudSeed": 22
+     },
+     "fog": {
+      "color": "#f7e2c8",
+      "density": 0.0018
+     },
+     "lights": {
+      "hemi": {
+       "sky": "#fff3df",
+       "ground": "#b8a07a",
+       "intensity": 1.55
+      },
+      "key": {
+       "color": "#ffd89a",
+       "intensity": 3.2,
+       "from": [
+        0.45,
+        0.72,
+        0.55
+       ],
+       "shadow": true
+      }
+     },
+     "post": {
+      "toneMapping": "none",
+      "exposure": 1.02,
+      "bloom": {
+       "strength": 0.32,
+       "radius": 0.7,
+       "threshold": 0.92
+      },
+      "ao": {
+       "radius": 1.2,
+       "intensity": 0.8
+      },
+      "grade": {
+       "saturation": 1.08,
+       "contrast": 1.02,
+       "lift": [
+        0.01,
+        0.005,
+        0
+       ],
+       "gain": [
+        1.05,
+        1,
+        0.94
+       ],
+       "gamma": 1,
+       "vignette": 0
+      }
+     }
+    }
+   }
+  ],
+  "cast": {
+   "ren": {
+    "skin": "#dfb08a",
+    "hair": {
+     "style": "tufts",
+     "color": "#2b201a"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "varsity",
+      "color": "#e3a11a",
+      "strip": "#fff4dd",
+      "trim": "#1f7f86"
+     },
+     "sleeves": {
+      "color": "#e3a11a",
+      "length": 0.9,
+      "cuff": "#1f7f86"
+     },
+     "legs": {
+      "color": "#1f7f86",
+      "length": 0.72,
+      "shoes": "#d9482b"
+     }
+    }
+   },
+   "cole": {
+    "skin": "#c98f68",
+    "hair": {
+     "style": "spikyTop",
+     "color": "#3b2a1e"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plaid",
+      "color": "#1f8a5b",
+      "color2": "#f4ecd8"
+     },
+     "sleeves": {
+      "color": "#1f8a5b",
+      "length": 0.55,
+      "cuff": "#f4ecd8"
+     },
+     "legs": {
+      "color": "#3d4654",
+      "length": 0.6,
+      "shoes": "#f2f2f2"
+     }
+    }
+   },
+   "grandpa": {
+    "skin": "#d2a280",
+    "hair": {
+     "style": "sidePart",
+     "color": "#d6d8dc"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "coat",
+      "color": "#4f86b8",
+      "trim": "#f3e6c4"
+     },
+     "sleeves": {
+      "color": "#4f86b8",
+      "length": 1,
+      "cuff": "#f3e6c4"
+     },
+     "legs": {
+      "color": "#6a5645",
+      "length": 1,
+      "shoes": "#2f231d"
+     }
+    }
+   },
+   "mayor": {
+    "skin": "#e3ba98",
+    "hair": {
+     "style": "sidePart",
+     "color": "#383232"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "coat",
+      "color": "#7a4bb3",
+      "trim": "#f2c84b"
+     },
+     "sleeves": {
+      "color": "#7a4bb3",
+      "length": 1,
+      "cuff": "#f2c84b"
+     },
+     "legs": {
+      "color": "#e9e2d0",
+      "length": 1,
+      "shoes": "#ffffff"
+     }
+    }
+   },
+   "mom": {
+    "skin": "#e6b79a",
+    "hair": {
+     "style": "bun",
+     "color": "#5a3320"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#e2586b"
+     },
+     "sleeves": {
+      "color": "#e2586b",
+      "length": 0.95,
+      "cuff": "#f6d9a8"
+     },
+     "legs": {
+      "color": "#35648a",
+      "length": 1,
+      "shoes": "#f0e2c8"
+     }
+    }
+   },
+   "boyA": {
+    "skin": "#b97d55",
+    "hair": {
+     "style": "curly",
+     "color": "#4e301e"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plaid",
+      "color": "#d9772a",
+      "color2": "#f6e3b8"
+     },
+     "sleeves": {
+      "color": "#d9772a",
+      "length": 0.5,
+      "cuff": "#f6e3b8"
+     },
+     "legs": {
+      "color": "#5b4638",
+      "length": 0.55,
+      "shoes": "#e7dcc4"
+     }
+    }
+   }
+  }
+ },
+ "captions": [
+  {
+   "w": "in",
+   "f": 1
+  },
+  {
+   "w": "this",
+   "f": 4
+  },
+  {
+   "w": "world",
+   "f": 9
+  },
+  {
+   "w": "every",
+   "f": 19
+  },
+  {
+   "w": "day",
+   "f": 25
+  },
+  {
+   "w": "at",
+   "f": 30
+  },
+  {
+   "w": "twelve",
+   "f": 32
+  },
+  {
+   "w": "o'clock",
+   "f": 39
+  },
+  {
+   "w": "the",
+   "f": 55
+  },
+  {
+   "w": "whole",
+   "f": 58
+  },
+  {
+   "w": "town",
+   "f": 63
+  },
+  {
+   "w": "freezes",
+   "f": 70
+  },
+  {
+   "w": "for",
+   "f": 81
+  },
+  {
+   "w": "one",
+   "f": 85
+  },
+  {
+   "w": "minute",
+   "f": 90
+  },
+  {
+   "w": "whatever",
+   "f": 106
+  },
+  {
+   "w": "you",
+   "f": 114
+  },
+  {
+   "w": "grab",
+   "f": 116
+  },
+  {
+   "w": "in",
+   "f": 124
+  },
+  {
+   "w": "that",
+   "f": 127
+  },
+  {
+   "w": "minute",
+   "f": 131
+  },
+  {
+   "w": "is",
+   "f": 138
+  },
+  {
+   "w": "free",
+   "f": 142
+  },
+  {
+   "w": "kids",
+   "f": 159
+  },
+  {
+   "w": "grab",
+   "f": 164
+  },
+  {
+   "w": "cakes",
+   "f": 171
+  },
+  {
+   "w": "the",
+   "f": 191
+  },
+  {
+   "w": "mayor",
+   "f": 193
+  },
+  {
+   "w": "grabs",
+   "f": 200
+  },
+  {
+   "w": "a",
+   "f": 208
+  },
+  {
+   "w": "fridge",
+   "f": 210
+  },
+  {
+   "w": "a",
+   "f": 231
+  },
+  {
+   "w": "pigeon",
+   "f": 232
+  },
+  {
+   "w": "grabs",
+   "f": 240
+  },
+  {
+   "w": "a",
+   "f": 248
+  },
+  {
+   "w": "whole",
+   "f": 249
+  },
+  {
+   "w": "samosa",
+   "f": 254
+  },
+  {
+   "w": "it's",
+   "f": 277
+  },
+  {
+   "w": "my",
+   "f": 282
+  },
+  {
+   "w": "mom's",
+   "f": 285
+  },
+  {
+   "w": "birthday",
+   "f": 293
+  },
+  {
+   "w": "there's",
+   "f": 315
+  },
+  {
+   "w": "one",
+   "f": 319
+  },
+  {
+   "w": "gold",
+   "f": 325
+  },
+  {
+   "w": "guitar",
+   "f": 332
+  },
+  {
+   "w": "in",
+   "f": 343
+  },
+  {
+   "w": "mr",
+   "f": 345
+  },
+  {
+   "w": "lee's",
+   "f": 353
+  },
+  {
+   "w": "window",
+   "f": 359
+  },
+  {
+   "w": "the",
+   "f": 378
+  },
+  {
+   "w": "exact",
+   "f": 379
+  },
+  {
+   "w": "one",
+   "f": 390
+  },
+  {
+   "w": "she",
+   "f": 394
+  },
+  {
+   "w": "sings",
+   "f": 399
+  },
+  {
+   "w": "horribly",
+   "f": 406
+  },
+  {
+   "w": "in",
+   "f": 417
+  },
+  {
+   "w": "the",
+   "f": 419
+  },
+  {
+   "w": "shower",
+   "f": 421
+  },
+  {
+   "w": "I",
+   "f": 442
+  },
+  {
+   "w": "never",
+   "f": 443
+  },
+  {
+   "w": "steal",
+   "f": 450
+  },
+  {
+   "w": "but",
+   "f": 471
+  },
+  {
+   "w": "I",
+   "f": 474
+  },
+  {
+   "w": "have",
+   "f": 476
+  },
+  {
+   "w": "eleven",
+   "f": 480
+  },
+  {
+   "w": "coins",
+   "f": 489
+  },
+  {
+   "w": "and",
+   "f": 512
+  },
+  {
+   "w": "it's",
+   "f": 514
+  },
+  {
+   "w": "free",
+   "f": 520
+  },
+  {
+   "w": "three",
+   "f": 537
+  },
+  {
+   "w": "two",
+   "f": 539
+  },
+  {
+   "w": "one",
+   "f": 540
+  },
+  {
+   "w": "FREEZE",
+   "f": 543
+  },
+  {
+   "w": "I",
+   "f": 563
+  },
+  {
+   "w": "grab",
+   "f": 565
+  },
+  {
+   "w": "the",
+   "f": 572
+  },
+  {
+   "w": "guitar",
+   "f": 574
+  },
+  {
+   "w": "then",
+   "f": 597
+  },
+  {
+   "w": "mr",
+   "f": 601
+  },
+  {
+   "w": "lee",
+   "f": 609
+  },
+  {
+   "w": "moves",
+   "f": 613
+  },
+  {
+   "w": "he's",
+   "f": 634
+  },
+  {
+   "w": "not",
+   "f": 638
+  },
+  {
+   "w": "frozen",
+   "f": 644
+  },
+  {
+   "w": "I",
+   "f": 665
+  },
+  {
+   "w": "grab",
+   "f": 667
+  },
+  {
+   "w": "his",
+   "f": 673
+  },
+  {
+   "w": "arm",
+   "f": 677
+  },
+  {
+   "w": "GOTCHA",
+   "f": 694
+  },
+  {
+   "w": "then",
+   "f": 712
+  },
+  {
+   "w": "I",
+   "f": 716
+  },
+  {
+   "w": "see",
+   "f": 718
+  },
+  {
+   "w": "his",
+   "f": 724
+  },
+  {
+   "w": "hands",
+   "f": 728
+  },
+  {
+   "w": "CASH",
+   "f": 749
+  },
+  {
+   "w": "GROCERIES",
+   "f": 767
+  },
+  {
+   "w": "he's",
+   "f": 792
+  },
+  {
+   "w": "not",
+   "f": 795
+  },
+  {
+   "w": "stealing",
+   "f": 801
+  },
+  {
+   "w": "he's",
+   "f": 822
+  },
+  {
+   "w": "paying",
+   "f": 827
+  },
+  {
+   "w": "every",
+   "f": 845
+  },
+  {
+   "w": "day",
+   "f": 851
+  },
+  {
+   "w": "he",
+   "f": 858
+  },
+  {
+   "w": "fills",
+   "f": 862
+  },
+  {
+   "w": "his",
+   "f": 868
+  },
+  {
+   "w": "own",
+   "f": 873
+  },
+  {
+   "w": "register",
+   "f": 877
+  },
+  {
+   "w": "then",
+   "f": 900
+  },
+  {
+   "w": "leaves",
+   "f": 905
+  },
+  {
+   "w": "food",
+   "f": 912
+  },
+  {
+   "w": "for",
+   "f": 917
+  },
+  {
+   "w": "the",
+   "f": 920
+  },
+  {
+   "w": "family",
+   "f": 922
+  },
+  {
+   "w": "who",
+   "f": 931
+  },
+  {
+   "w": "can't",
+   "f": 935
+  },
+  {
+   "w": "pay",
+   "f": 941
+  },
+  {
+   "w": "in",
+   "f": 959
+  },
+  {
+   "w": "the",
+   "f": 961
+  },
+  {
+   "w": "one",
+   "f": 964
+  },
+  {
+   "w": "minute",
+   "f": 969
+  },
+  {
+   "w": "nobody",
+   "f": 975
+  },
+  {
+   "w": "can",
+   "f": 984
+  },
+  {
+   "w": "stop",
+   "f": 988
+  },
+  {
+   "w": "him",
+   "f": 996
+  },
+  {
+   "w": "I",
+   "f": 1010
+  },
+  {
+   "w": "put",
+   "f": 1011
+  },
+  {
+   "w": "the",
+   "f": 1016
+  },
+  {
+   "w": "guitar",
+   "f": 1018
+  },
+  {
+   "w": "back",
+   "f": 1028
+  },
+  {
+   "w": "I",
+   "f": 1046
+  },
+  {
+   "w": "drop",
+   "f": 1048
+  },
+  {
+   "w": "my",
+   "f": 1054
+  },
+  {
+   "w": "coins",
+   "f": 1058
+  },
+  {
+   "w": "on",
+   "f": 1067
+  },
+  {
+   "w": "the",
+   "f": 1069
+  },
+  {
+   "w": "counter",
+   "f": 1071
+  },
+  {
+   "w": "mr",
+   "f": 1092
+  },
+  {
+   "w": "lee",
+   "f": 1100
+  },
+  {
+   "w": "smiles",
+   "f": 1104
+  },
+  {
+   "w": "the",
+   "f": 1129
+  },
+  {
+   "w": "minute",
+   "f": 1129
+  },
+  {
+   "w": "is",
+   "f": 1137
+  },
+  {
+   "w": "free",
+   "f": 1141
+  },
+  {
+   "w": "what",
+   "f": 1160
+  },
+  {
+   "w": "you",
+   "f": 1164
+  },
+  {
+   "w": "do",
+   "f": 1167
+  },
+  {
+   "w": "in",
+   "f": 1172
+  },
+  {
+   "w": "it",
+   "f": 1175
+  },
+  {
+   "w": "isn't",
+   "f": 1178
+  },
+  {
+   "w": "mom",
+   "f": 1200
+  },
+  {
+   "w": "got",
+   "f": 1205
+  },
+  {
+   "w": "a",
+   "f": 1208
+  },
+  {
+   "w": "card",
+   "f": 1210
+  },
+  {
+   "w": "with",
+   "f": 1217
+  },
+  {
+   "w": "a",
+   "f": 1220
+  },
+  {
+   "w": "guitar",
+   "f": 1222
+  },
+  {
+   "w": "on",
+   "f": 1232
+  },
+  {
+   "w": "it",
+   "f": 1235
+  },
+  {
+   "w": "she",
+   "f": 1249
+  },
+  {
+   "w": "cried",
+   "f": 1253
+  },
+  {
+   "w": "anyway",
+   "f": 1260
+  }
+ ],
+ "audio": "audio/vo_emma38_master.wav"
+}
