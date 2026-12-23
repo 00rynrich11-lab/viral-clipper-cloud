@@ -1,0 +1,77 @@
+name: Roblox Storyboard Frames
+
+on:
+  workflow_dispatch:
+    inputs:
+      props:
+        description: "Path (inside roblox/) to storyboard.json"
+        required: true
+        default: "projects/free-minute/storyboard.json"
+      first:
+        description: "First storyboard frame index"
+        required: false
+        default: "0"
+      last:
+        description: "Last storyboard frame index (inclusive)"
+        required: false
+        default: "37"
+      scale:
+        description: "Render scale (1 = 1080x1920)"
+        required: false
+        default: "1"
+      tag:
+        description: "Artifact tag"
+        required: false
+        default: "free-minute"
+
+permissions:
+  contents: read
+
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          cache-dependency-path: roblox/pnpm-lock.yaml
+
+      - name: Install deps
+        working-directory: roblox
+        run: pnpm install --frozen-lockfile
+
+      - name: Ensure Chrome Headless Shell
+        working-directory: roblox
+        run: pnpm exec remotion browser ensure
+
+      - name: Render storyboard frames
+        working-directory: roblox
+        env:
+          PROPS: ${{ github.event.inputs.props }}
+          FIRST: ${{ github.event.inputs.first }}
+          LAST: ${{ github.event.inputs.last }}
+          SCALE: ${{ github.event.inputs.scale }}
+        run: |
+          mkdir -p out/board
+          pnpm exec remotion render Final out/board \
+            --props="$PROPS" \
+            --sequence --image-format=jpeg \
+            --gl=swangle --concurrency=2 --timeout=240000 --scale="$SCALE" \
+            --frames="$FIRST-$LAST" --log=error
+          ls -la out/board
+
+      - name: Upload storyboard frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: storyboard-frames-${{ github.event.inputs.tag }}
+          path: roblox/out/board/*.jpeg
+          if-no-files-found: error
+          retention-days: 7

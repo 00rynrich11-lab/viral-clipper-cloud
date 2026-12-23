@@ -21,7 +21,8 @@ const STRIDE: Record<string, number> = { walk: 4.6, runLeaning: 6.5 }; // studs 
 const TALK: Mouth[] = ["bigD", "smallD", "o", "smallD"];                 // mouth shapes cycled while a word is spoken, 3 frames each
 
 const SAMPLES = 8; // the reference smears into about 8 discrete ghost copies
-const BLUR_DEG = 0.45, BLUR_MOVE = 0.35; // per-frame camera turn (deg) / travel (studs) above which a frame is blurred
+const BLUR_DEG = 0.4, BLUR_MOVE = 0.28; // per-frame camera turn (deg) / travel (studs) above which a frame is blurred
+const BLUR_ZOOM = 0.018; // relative camera-radius change per frame (1.8%) above which fast zoom punches smear too
 
 type Built = { stage: Stage; spec: ShotSpec; start: number; update: (local: number) => void; seed: number };
 
@@ -92,9 +93,10 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
       const [x, z, dist, heading] = at(local);
       av.root.position.set(x, 0, z); av.root.rotation.y = heading; blob.position.set(x, 0.02, z);
       const pose: Pose = {};
+      const animSpeed = spec.animSpeed ?? 1;
       for (const c of [...(a.clips ?? [])].sort((p, q) => p.at - q.at)) if (local >= c.at) {
         // a walker's steps follow the ground: the loop advances with the distance covered, not with time
-        const t = path && STRIDE[c.clip] ? (dist / STRIDE[c.clip]) * (clips.get(c.clip).period ?? 20) : local - c.at;
+        const t = path && STRIDE[c.clip] ? (dist / STRIDE[c.clip]) * (clips.get(c.clip).period ?? 20) * animSpeed : (local - c.at) * animSpeed;
         Object.assign(pose, evalClip(c.clip, t));
       }
       const k = Math.ceil(local);                                   // faces change on whole frames
@@ -151,7 +153,7 @@ programs.add("reel", (e, props) => {
       if (mb === "off") return 1;
       if (Array.isArray(mb)) return mb.some(([a, z]) => local >= a && local <= z) ? SAMPLES : 1;
       const sp = cameraSpeed(b.stage.camera, b.spec.camera, local, b.seed);
-      return sp.deg > BLUR_DEG || sp.move > BLUR_MOVE ? SAMPLES : 1;
+      return sp.deg > BLUR_DEG || sp.move > BLUR_MOVE || Math.abs(sp.zoom) > BLUR_ZOOM ? SAMPLES : 1;
     },
   };
 });

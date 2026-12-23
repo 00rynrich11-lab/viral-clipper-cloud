@@ -1,0 +1,56 @@
+{
+  "ren": {
+    "skin": "#dfb08a",
+    "hair": { "style": "tufts", "color": "#2b201a" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#e3a11a", "strip": "#fff4dd", "trim": "#1f7f86" },
+      "sleeves": { "color": "#e3a11a", "length": 0.9, "cuff": "#1f7f86" },
+      "legs": { "color": "#1f7f86", "length": 0.72, "shoes": "#d9482b" }
+    }
+  },
+  "cole": {
+    "skin": "#c98f68",
+    "hair": { "style": "spikyTop", "color": "#3b2a1e" },
+    "outfit": {
+      "torso": { "kind": "plaid", "color": "#1f8a5b", "color2": "#f4ecd8" },
+      "sleeves": { "color": "#1f8a5b", "length": 0.55, "cuff": "#f4ecd8" },
+      "legs": { "color": "#3d4654", "length": 0.6, "shoes": "#f2f2f2" }
+    }
+  },
+  "grandpa": {
+    "skin": "#d2a280",
+    "hair": { "style": "sidePart", "color": "#d6d8dc" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#4f86b8", "trim": "#f3e6c4" },
+      "sleeves": { "color": "#4f86b8", "length": 1, "cuff": "#f3e6c4" },
+      "legs": { "color": "#6a5645", "length": 1, "shoes": "#2f231d" }
+    }
+  },
+  "mayor": {
+    "skin": "#e3ba98",
+    "hair": { "style": "sidePart", "color": "#383232" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#7a4bb3", "trim": "#f2c84b" },
+      "sleeves": { "color": "#7a4bb3", "length": 1, "cuff": "#f2c84b" },
+      "legs": { "color": "#e9e2d0", "length": 1, "shoes": "#ffffff" }
+    }
+  },
+  "mom": {
+    "skin": "#e6b79a",
+    "hair": { "style": "bun", "color": "#5a3320" },
+    "outfit": {
+      "torso": { "kind": "plain", "color": "#e2586b" },
+      "sleeves": { "color": "#e2586b", "length": 0.95, "cuff": "#f6d9a8" },
+      "legs": { "color": "#35648a", "length": 1, "shoes": "#f0e2c8" }
+    }
+  },
+  "boyA": {
+    "skin": "#b97d55",
+    "hair": { "style": "curly", "color": "#4e301e" },
+    "outfit": {
+      "torso": { "kind": "plaid", "color": "#d9772a", "color2": "#f6e3b8" },
+      "sleeves": { "color": "#d9772a", "length": 0.5, "cuff": "#f6e3b8" },
+      "legs": { "color": "#5b4638", "length": 0.55, "shoes": "#e7dcc4" }
+    }
+  }
+}

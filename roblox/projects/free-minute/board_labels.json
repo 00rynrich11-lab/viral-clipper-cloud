@@ -1,0 +1,382 @@
+[
+ {
+  "n": 1,
+  "id": "01_in_this_world",
+  "t": 0,
+  "dur": 0.63,
+  "line": "In this world",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "wide, push-in 35 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_town_freezes",
+  "t": 0.63,
+  "dur": 2.9,
+  "line": "every day at twelve o'clock the whole town freezes for one minute",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "medium, push-in 47 %, shake"
+ },
+ {
+  "n": 3,
+  "id": "03_whatever_grab",
+  "t": 3.53,
+  "dur": 1.77,
+  "line": "Whatever you grab in that minute is free",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 49 %, shake"
+ },
+ {
+  "n": 4,
+  "id": "04_kids_cakes",
+  "t": 5.3,
+  "dur": 1.07,
+  "line": "Kids grab cakes",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 53 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_mayor_fridge",
+  "t": 6.37,
+  "dur": 1.33,
+  "line": "The mayor grabs a fridge",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "medium, pull-back x1.4, shake"
+ },
+ {
+  "n": 6,
+  "id": "06_pigeon_samosa",
+  "t": 7.7,
+  "dur": 1.53,
+  "line": "A pigeon grabs a whole samosa",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 47 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_moms_birthday",
+  "t": 9.23,
+  "dur": 1.27,
+  "line": "It's my mom's birthday",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "medium, push-in 31 %, pan/whip, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_gold_guitar",
+  "t": 10.5,
+  "dur": 0.93,
+  "line": "There's one gold guitar",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 53 %, shake"
+ },
+ {
+  "n": 9,
+  "id": "09_lee_window",
+  "t": 11.43,
+  "dur": 1.17,
+  "line": "in Mr. Lee's window",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 53 %, shake"
+ },
+ {
+  "n": 10,
+  "id": "10a_shower_sings",
+  "t": 12.6,
+  "dur": 0.93,
+  "line": "The exact one she sings",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "marketBath",
+  "camera": "close-up, push-in 44 %, shake"
+ },
+ {
+  "n": 11,
+  "id": "10b_shower_horribly",
+  "t": 13.53,
+  "dur": 1.2,
+  "line": "horribly in the shower",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "marketBath",
+  "camera": "close-up, push-in 41 %, shake"
+ },
+ {
+  "n": 12,
+  "id": "11_never_steal",
+  "t": 14.73,
+  "dur": 0.97,
+  "line": "I never steal",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 43 %, shake"
+ },
+ {
+  "n": 13,
+  "id": "12_eleven_coins",
+  "t": 15.7,
+  "dur": 1.37,
+  "line": "But I have eleven coins",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 49 %, shake"
+ },
+ {
+  "n": 14,
+  "id": "13_its_free",
+  "t": 17.07,
+  "dur": 0.83,
+  "line": "And it's free",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "medium, push-in 39 %, shake"
+ },
+ {
+  "n": 15,
+  "id": "14_countdown",
+  "t": 17.9,
+  "dur": 0.2,
+  "line": "Three two one",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "medium, push-in 45 %, shake"
+ },
+ {
+  "n": 16,
+  "id": "15_freeze",
+  "t": 18.1,
+  "dur": 0.67,
+  "line": "freeze",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "medium, push-in 47 %, shake"
+ },
+ {
+  "n": 17,
+  "id": "16_grab_guitar",
+  "t": 18.77,
+  "dur": 1.13,
+  "line": "I grab the guitar",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 18,
+  "id": "17_lee_moves",
+  "t": 19.9,
+  "dur": 1.23,
+  "line": "Then Mr. Lee moves",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 60 %, shake"
+ },
+ {
+  "n": 19,
+  "id": "18_not_frozen",
+  "t": 21.13,
+  "dur": 1.03,
+  "line": "He's not frozen",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 55 %, shake"
+ },
+ {
+  "n": 20,
+  "id": "19_grab_arm",
+  "t": 22.17,
+  "dur": 0.97,
+  "line": "I grab his arm",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 51 %, shake"
+ },
+ {
+  "n": 21,
+  "id": "20_gotcha",
+  "t": 23.13,
+  "dur": 0.6,
+  "line": "Gotcha",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 42 %, shake"
+ },
+ {
+  "n": 22,
+  "id": "21_his_hands",
+  "t": 23.73,
+  "dur": 1.23,
+  "line": "Then I see his hands",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 49 %, shake"
+ },
+ {
+  "n": 23,
+  "id": "22_cash",
+  "t": 24.97,
+  "dur": 0.6,
+  "line": "Cash",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 46 %, shake"
+ },
+ {
+  "n": 24,
+  "id": "23_groceries",
+  "t": 25.57,
+  "dur": 0.83,
+  "line": "Groceries",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 43 %, shake"
+ },
+ {
+  "n": 25,
+  "id": "24_not_stealing",
+  "t": 26.4,
+  "dur": 1,
+  "line": "He's not stealing",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 44 %, shake"
+ },
+ {
+  "n": 26,
+  "id": "25_hes_paying",
+  "t": 27.4,
+  "dur": 0.77,
+  "line": "He's paying",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 51 %, shake"
+ },
+ {
+  "n": 27,
+  "id": "26_every_day",
+  "t": 28.17,
+  "dur": 0.57,
+  "line": "Every day he",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 42 %, shake"
+ },
+ {
+  "n": 28,
+  "id": "27_fills_register",
+  "t": 28.73,
+  "dur": 1.27,
+  "line": "fills his own register",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 40 %, shake"
+ },
+ {
+  "n": 29,
+  "id": "28_leaves_food",
+  "t": 30,
+  "dur": 1.97,
+  "line": "then leaves food for the family who can't pay",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 17 %, shake"
+ },
+ {
+  "n": 30,
+  "id": "29_one_minute_stop_him",
+  "t": 31.97,
+  "dur": 1.7,
+  "line": "In the one minute nobody can stop him",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "wide, shake"
+ },
+ {
+  "n": 31,
+  "id": "31_put_guitar_back",
+  "t": 33.67,
+  "dur": 1.2,
+  "line": "I put the guitar back",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_drop_coins",
+  "t": 34.87,
+  "dur": 1.53,
+  "line": "I drop my coins on the counter",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 46 %, shake"
+ },
+ {
+  "n": 33,
+  "id": "33_lee_smiles",
+  "t": 36.4,
+  "dur": 1.23,
+  "line": "Mr. Lee smiles",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 51 %, shake"
+ },
+ {
+  "n": 34,
+  "id": "34_minute_is_free",
+  "t": 37.63,
+  "dur": 1.03,
+  "line": "The minute is free",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 30 %, shake"
+ },
+ {
+  "n": 35,
+  "id": "35_what_you_do",
+  "t": 38.67,
+  "dur": 1.33,
+  "line": "What you do in it isn't",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 42 %, shake"
+ },
+ {
+  "n": 36,
+  "id": "36_town_unfreezes",
+  "t": 40,
+  "dur": 0.17,
+  "line": "Mom",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 50 %, shake"
+ },
+ {
+  "n": 37,
+  "id": "37_card_guitar",
+  "t": 40.17,
+  "dur": 1.47,
+  "line": "got a card with a guitar on it",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, push-in 44 %, shake"
+ },
+ {
+  "n": 38,
+  "id": "38_she_cried_anyway",
+  "t": 41.63,
+  "dur": 1.13,
+  "line": "She cried anyway",
+  "look": "PEACH_HIGHKEY",
+  "set": "noonMarket",
+  "camera": "close-up, shake"
+ }
+]

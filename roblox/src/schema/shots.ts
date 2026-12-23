@@ -55,6 +55,8 @@ export const shotSpec = z.object({
   lookOverrides: z.record(z.unknown()).optional(),
   /** "auto" (default) blurs frames where the camera turns or travels fast; "off"; or explicit local frame ranges */
   motionBlur: z.union([z.literal("auto"), z.literal("off"), z.array(z.tuple([z.number(), z.number()]))]).optional(),
+  /** playback speed multiplier for this shot's character animation (1 = authored speed) */
+  animSpeed: z.number().min(0.25).max(3).optional(),
   /** local frame shown on the shot's first frame (default 0). Storyboards use it to show one chosen frame per shot */
   startAt: z.number().optional(),
 }).strict();

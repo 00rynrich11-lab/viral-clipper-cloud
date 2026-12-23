@@ -55,11 +55,26 @@ export const evalCamera = (cam: THREE.PerspectiveCamera, spec: CameraSpec, f: nu
   cam.updateMatrixWorld();
 };
 
+/** spherical radius (camera → target) of a camera spec at an arbitrary frame; matches evalCamera */
+export const cameraRadius = (spec: CameraSpec, f: number) => {
+  const k = spec.keys;
+  let i = 1;
+  while (i < k.length - 1 && f > k[i].f) i++;
+  const a = k[Math.max(0, i - 1)], b = k[Math.min(i, k.length - 1)];
+  const e = a === b ? 0 : ease(b.ease ?? "linear", (f - a.f) / (b.f - a.f));
+  const ra = Math.hypot(a.pos[0] - a.target[0], a.pos[1] - a.target[1], a.pos[2] - a.target[2]);
+  const rb = Math.hypot(b.pos[0] - b.target[0], b.pos[1] - b.target[1], b.pos[2] - b.target[2]);
+  return ra * Math.pow(rb / ra, e);
+};
+
 /** angle in degrees between the view directions at two times, plus relative distance change: drives auto motion blur */
 export const cameraSpeed = (cam: THREE.PerspectiveCamera, spec: CameraSpec, f: number, seed = 0) => {
   evalCamera(cam, spec, f - 1, seed);
   const d0 = cam.getWorldDirection(new THREE.Vector3()), p0 = cam.position.clone();
   evalCamera(cam, spec, f, seed);
   const d1 = cam.getWorldDirection(new THREE.Vector3());
-  return { deg: (Math.acos(Math.min(1, d0.dot(d1))) * 180) / Math.PI, move: p0.distanceTo(cam.position) };
+  const r0 = cameraRadius(spec, f - 1), r1 = cameraRadius(spec, f);
+  // zoom = relative camera-radius change per frame (positive = pushing in), so fast zoom punches blur like whips
+  const zoom = r0 > 0 && r1 > 0 ? r0 / r1 - 1 : 0;
+  return { deg: (Math.acos(Math.min(1, d0.dot(d1))) * 180) / Math.PI, move: p0.distanceTo(cam.position), zoom };
 };
