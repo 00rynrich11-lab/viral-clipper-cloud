@@ -59,7 +59,7 @@ export const shotSpec = z.object({
   startAt: z.number().optional(),
 }).strict();
 
-export const shotsFile = z.object({ fps: z.literal(30), width: z.number().int(), height: z.number().int(), shots: z.array(shotSpec).min(1),
+export const shotsFile = z.object({ fps: z.literal(30), width: z.literal(1080), height: z.literal(1920), shots: z.array(shotSpec).min(1),
   /** the characters of this video (same format as cast.json); optional */
   cast: castFile.optional() }).strict();
 export type ShotSpec = z.infer<typeof shotSpec>;
