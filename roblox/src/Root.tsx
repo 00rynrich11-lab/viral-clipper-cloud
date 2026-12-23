@@ -22,8 +22,9 @@ export const Root: React.FC = () => (
     <Composition
       id="Final" component={Final} fps={30} width={1080} height={1920} durationInFrames={30} defaultProps={SAMPLE}
       calculateMetadata={({ props }) => {
-        const s = props.shots as unknown as { shots: { frames: number }[]; width?: number; height?: number };
-        return { durationInFrames: frames(s), width: s.width ?? 1080, height: s.height ?? 1920 };
+        const s = props.shots as unknown as { shots: { frames: number }[] };
+        // locked 9:16 full-bleed: every Roblox reel renders 1080x1920, whatever old props say
+        return { durationInFrames: frames(s), width: 1080, height: 1920 };
       }}
     />
     {/* Preview sheets. --props=projects/<name>/sheet.json (from scripts/sheet-props.ts) shows your own cast. */}
