@@ -55,19 +55,16 @@ jobs:
           OUT="out/${NAME}.mp4"
           ls -la out
           ffprobe -v error -show_entries format=duration,size,bit_rate -show_entries stream=codec_name,width,height,r_frame_rate,avg_frame_rate,nb_frames,pix_fmt,duration -of compact "$OUT"
-          ffprobe -v error -select_streams v:0 -show_entries packet=pts_time -of csv=p=0 "$OUT" | python3 -c "
-import sys
-from collections import Counter
-ts=sorted(float(x.strip().strip(',')) for x in sys.stdin if x.strip())
-d=[round(ts[i+1]-ts[i],4) for i in range(len(ts)-1)]
-print('frames',len(ts),'first',ts[0],'last',ts[-1],'deltas',Counter(d).most_common(4))
-"
           ffmpeg -hide_banner -nostats -i "$OUT" -af loudnorm=print_format=json -f null - 2>&1 | grep -E 'input_i|input_tp|input_lra'
+          ffmpeg -hide_banner -loglevel error -y -i "$OUT" -vf "select='eq(n,0)+eq(n,30)+eq(n,120)+eq(n,360)+eq(n,720)+eq(n,1080)+eq(n,1200)+eq(n,1282)',scale=270:-1,tile=4x2" -fps_mode vfr -frames:v 1 out/contact_sheet.jpg
+          ls -la out
 
       - name: Upload retimed final
         uses: actions/upload-artifact@v4
         with:
           name: roblox-retimed-${{ github.event.inputs.run_id }}
-          path: out/*.mp4
+          path: |
+            out/*.mp4
+            out/contact_sheet.jpg
           if-no-files-found: error
           retention-days: 14
