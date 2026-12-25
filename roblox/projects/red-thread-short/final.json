@@ -83,7 +83,7 @@
         4.1,
         -0.5
        ],
-       "ease": "easeInOut"
+       "ease": "smooth"
       }
      ]
     },
