@@ -1,0 +1,451 @@
+{
+ "casts": {
+  "hero": {
+   "skin": "#e3b18a",
+   "hair": {
+    "style": "tufts",
+    "color": "#2b201a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#1f7f86",
+     "strip": "#fff4dd",
+     "trim": "#fff4dd"
+    },
+    "sleeves": {
+     "color": "#1f7f86",
+     "length": 0.92,
+     "cuff": "#fff4dd"
+    },
+    "legs": {
+     "color": "#222836",
+     "length": 1,
+     "shoes": "#f5f3ef"
+    }
+   }
+  },
+  "roxy": {
+   "skin": "#d9a27c",
+   "hair": {
+    "style": "ponytail",
+    "color": "#221519"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#b3122a",
+     "trim": "#e8d9c5"
+    },
+    "sleeves": {
+     "color": "#b3122a",
+     "length": 1,
+     "cuff": "#1a1014"
+    },
+    "legs": {
+     "color": "#1e1c22",
+     "length": 1,
+     "shoes": "#151316"
+    }
+   }
+  }
+ },
+ "captions": [
+  {
+   "w": "My",
+   "at": 2,
+   "sec": 0.06666666666666667
+  },
+  {
+   "w": "red",
+   "at": 6,
+   "sec": 0.2
+  },
+  {
+   "w": "thread",
+   "at": 14,
+   "sec": 0.4666666666666667
+  },
+  {
+   "w": "picked",
+   "at": 25,
+   "sec": 0.8333333333333334
+  },
+  {
+   "w": "Roxy.",
+   "at": 32,
+   "sec": 1.0666666666666667
+  },
+  {
+   "w": "In",
+   "at": 59,
+   "sec": 1.9666666666666666
+  },
+  {
+   "w": "this",
+   "at": 61,
+   "sec": 2.033333333333333
+  },
+  {
+   "w": "town,",
+   "at": 67,
+   "sec": 2.2333333333333334
+  },
+  {
+   "w": "it",
+   "at": 80,
+   "sec": 2.6666666666666665
+  },
+  {
+   "w": "shows",
+   "at": 83,
+   "sec": 2.7666666666666666
+  },
+  {
+   "w": "who",
+   "at": 94,
+   "sec": 3.1333333333333333
+  },
+  {
+   "w": "you'll",
+   "at": 98,
+   "sec": 3.2666666666666666
+  },
+  {
+   "w": "wake",
+   "at": 104,
+   "sec": 3.466666666666667
+  },
+  {
+   "w": "up",
+   "at": 111,
+   "sec": 3.7
+  },
+  {
+   "w": "next",
+   "at": 116,
+   "sec": 3.8666666666666667
+  },
+  {
+   "w": "to.",
+   "at": 125,
+   "sec": 4.166666666666667
+  },
+  {
+   "w": "Roxy",
+   "at": 143,
+   "sec": 4.766666666666667
+  },
+  {
+   "w": "broke",
+   "at": 156,
+   "sec": 5.2
+  },
+  {
+   "w": "a",
+   "at": 164,
+   "sec": 5.466666666666667
+  },
+  {
+   "w": "guy's",
+   "at": 166,
+   "sec": 5.533333333333333
+  },
+  {
+   "w": "nose",
+   "at": 178,
+   "sec": 5.933333333333334
+  },
+  {
+   "w": "over",
+   "at": 189,
+   "sec": 6.3
+  },
+  {
+   "w": "a",
+   "at": 196,
+   "sec": 6.533333333333333
+  },
+  {
+   "w": "toaster.",
+   "at": 198,
+   "sec": 6.6
+  },
+  {
+   "w": "I",
+   "at": 224,
+   "sec": 7.466666666666667
+  },
+  {
+   "w": "tried",
+   "at": 226,
+   "sec": 7.533333333333333
+  },
+  {
+   "w": "scissors.",
+   "at": 236,
+   "sec": 7.866666666666666
+  },
+  {
+   "w": "The",
+   "at": 264,
+   "sec": 8.8
+  },
+  {
+   "w": "thread",
+   "at": 266,
+   "sec": 8.866666666666667
+  },
+  {
+   "w": "pulled",
+   "at": 278,
+   "sec": 9.266666666666667
+  },
+  {
+   "w": "tighter.",
+   "at": 286,
+   "sec": 9.533333333333333
+  },
+  {
+   "w": "Last",
+   "at": 311,
+   "sec": 10.366666666666667
+  },
+  {
+   "w": "night,",
+   "at": 319,
+   "sec": 10.633333333333333
+  },
+  {
+   "w": "she",
+   "at": 342,
+   "sec": 11.4
+  },
+  {
+   "w": "grabbed",
+   "at": 347,
+   "sec": 11.566666666666666
+  },
+  {
+   "w": "my",
+   "at": 356,
+   "sec": 11.866666666666667
+  },
+  {
+   "w": "collar",
+   "at": 360,
+   "sec": 12.0
+  },
+  {
+   "w": "and",
+   "at": 374,
+   "sec": 12.466666666666667
+  },
+  {
+   "w": "yanked",
+   "at": 377,
+   "sec": 12.566666666666666
+  },
+  {
+   "w": "me",
+   "at": 386,
+   "sec": 12.866666666666667
+  },
+  {
+   "w": "back.",
+   "at": 390,
+   "sec": 13.0
+  },
+  {
+   "w": "That",
+   "at": 411,
+   "sec": 13.7
+  },
+  {
+   "w": "sign",
+   "at": 416,
+   "sec": 13.866666666666667
+  },
+  {
+   "w": "would've",
+   "at": 427,
+   "sec": 14.233333333333333
+  },
+  {
+   "w": "killed",
+   "at": 435,
+   "sec": 14.5
+  },
+  {
+   "w": "me.",
+   "at": 445,
+   "sec": 14.833333333333334
+  },
+  {
+   "w": "She",
+   "at": 463,
+   "sec": 15.433333333333334
+  },
+  {
+   "w": "saved",
+   "at": 467,
+   "sec": 15.566666666666666
+  },
+  {
+   "w": "my",
+   "at": 478,
+   "sec": 15.933333333333334
+  },
+  {
+   "w": "life.",
+   "at": 483,
+   "sec": 16.1
+  },
+  {
+   "w": "This",
+   "at": 507,
+   "sec": 16.9
+  },
+  {
+   "w": "morning?",
+   "at": 512,
+   "sec": 17.066666666666666
+  },
+  {
+   "w": "She",
+   "at": 537,
+   "sec": 17.9
+  },
+  {
+   "w": "stole",
+   "at": 542,
+   "sec": 18.066666666666666
+  },
+  {
+   "w": "my",
+   "at": 553,
+   "sec": 18.433333333333334
+  },
+  {
+   "w": "blanket.",
+   "at": 558,
+   "sec": 18.6
+  }
+ ],
+ "shots": [
+  {
+   "id": "01_hook_thread",
+   "frames": 64,
+   "start": 0,
+   "end": 63,
+   "setParams": {
+    "variant": "crimson",
+    "threadTaut": 0.0
+   },
+   "actors": [
+    "hero",
+    "roxy"
+   ]
+  },
+  {
+   "id": "02_town_rule",
+   "frames": 77,
+   "start": 64,
+   "end": 140,
+   "setParams": {
+    "variant": "crimson",
+    "threadTaut": 0.12
+   },
+   "actors": [
+    "hero",
+    "roxy"
+   ]
+  },
+  {
+   "id": "03_roxy_toaster",
+   "frames": 82,
+   "start": 141,
+   "end": 222,
+   "setParams": {
+    "variant": "crimson",
+    "threadTaut": 0.0,
+    "toaster": true
+   },
+   "actors": [
+    "roxy",
+    "hero"
+   ]
+  },
+  {
+   "id": "04_scissors_tighter",
+   "frames": 82,
+   "start": 223,
+   "end": 304,
+   "setParams": {
+    "variant": "crimson",
+    "threadTaut": 0.95
+   },
+   "actors": [
+    "hero",
+    "roxy"
+   ]
+  },
+  {
+   "id": "05_collar_yank",
+   "frames": 106,
+   "start": 305,
+   "end": 410,
+   "setParams": {
+    "variant": "crimson",
+    "threadTaut": 0.6
+   },
+   "actors": [
+    "roxy",
+    "hero"
+   ]
+  },
+  {
+   "id": "06_sign_falls",
+   "frames": 64,
+   "start": 411,
+   "end": 474,
+   "setParams": {
+    "variant": "crimson",
+    "threadTaut": 0.3,
+    "signFallFrame": 12
+   },
+   "actors": [
+    "hero",
+    "roxy"
+   ]
+  },
+  {
+   "id": "07_saved_my_life",
+   "frames": 34,
+   "start": 475,
+   "end": 508,
+   "setParams": {
+    "variant": "crimson",
+    "threadTaut": 1.0
+   },
+   "actors": [
+    "hero",
+    "roxy"
+   ]
+  },
+  {
+   "id": "08_morning_blanket",
+   "frames": 138,
+   "start": 509,
+   "end": 646,
+   "setParams": {
+    "variant": "festival",
+    "threadTaut": 0.05
+   },
+   "actors": [
+    "roxy",
+    "hero"
+   ]
+  }
+ ]
+}

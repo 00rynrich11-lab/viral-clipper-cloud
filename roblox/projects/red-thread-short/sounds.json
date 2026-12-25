@@ -1,0 +1,18 @@
+[
+ {"t": 0.00, "type": "whoosh_air", "gain": -6},
+ {"t": 2.13, "type": "transition", "gain": -8},
+ {"t": 4.70, "type": "whoosh_short", "gain": -2},
+ {"t": 6.60, "type": "pop_soft", "gain": 4},
+ {"t": 7.43, "type": "whoosh_short", "gain": -2},
+ {"t": 7.86, "type": "whoosh_quick", "gain": 2},
+ {"t": 8.80, "type": "riser", "gain": -10},
+ {"t": 10.30, "type": "whoosh_air", "gain": -7},
+ {"t": 12.00, "type": "pop_soft", "gain": 2},
+ {"t": 12.58, "type": "whoosh_quick", "gain": 3},
+ {"t": 13.67, "type": "riser_burst", "gain": -8},
+ {"t": 14.07, "type": "vine_boom", "gain": -2},
+ {"t": 15.40, "type": "bell_pop", "gain": -5},
+ {"t": 16.93, "type": "transition", "gain": -6},
+ {"t": 18.06, "type": "pop_soft_in", "gain": 3},
+ {"t": 19.22, "type": "bruh", "gain": -4}
+]

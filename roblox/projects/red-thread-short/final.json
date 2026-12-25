@@ -1,0 +1,1208 @@
+{
+ "shots": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "shots": [
+   {
+    "id": "01_hook_thread",
+    "frames": 64,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "crimson",
+     "threadTaut": 0.0
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "hero",
+      "pos": [
+       -2.0,
+       3.3
+      ],
+      "yaw": 8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ]
+     },
+     {
+      "character": "roxy",
+      "pos": [
+       2.0,
+       3.3
+      ],
+      "yaw": -8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        6.6,
+        25
+       ],
+       "target": [
+        0,
+        4.6,
+        -1
+       ]
+      },
+      {
+       "f": 63,
+       "pos": [
+        0,
+        4.7,
+        17.5
+       ],
+       "target": [
+        0,
+        4.1,
+        -0.5
+       ],
+       "ease": "easeInOut"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      2,
+      3
+     ],
+     "extent": 18
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "02_town_rule",
+    "frames": 77,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "crimson",
+     "threadTaut": 0.12
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "hero",
+      "pos": [
+       -2.0,
+       3.3
+      ],
+      "yaw": 8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "shrugOut",
+        "at": 44
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "nervous"
+       }
+      ]
+     },
+     {
+      "character": "roxy",
+      "pos": [
+       2.0,
+       3.3
+      ],
+      "yaw": -8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "pointUp",
+        "at": 10
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4.0,
+        12.8
+       ],
+       "target": [
+        0,
+        3.5,
+        3.4
+       ]
+      },
+      {
+       "f": 76,
+       "pos": [
+        0.2,
+        3.9,
+        11.3
+       ],
+       "target": [
+        0.2,
+        3.5,
+        3.4
+       ]
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      2,
+      3
+     ],
+     "extent": 14
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "03_roxy_toaster",
+    "frames": 82,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "crimson",
+     "threadTaut": 0.0,
+     "toaster": true
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "roxy",
+      "pos": [
+       2.5,
+       3.3
+      ],
+      "yaw": -20,
+      "clips": [
+       {
+        "clip": "presentPlate",
+        "at": 0
+       },
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryFrown"
+       },
+       {
+        "f": 34,
+        "v": "smug"
+       },
+       {
+        "f": 62,
+        "v": "bigHappy"
+       }
+      ],
+      "prop": "toaster"
+     },
+     {
+      "character": "hero",
+      "pos": [
+       -2.7,
+       3.4
+      ],
+      "yaw": 14,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "handUpQuick",
+        "at": 8
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 40,
+        "v": "nervous"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.5,
+        3.8,
+        12.2
+       ],
+       "target": [
+        0.8,
+        3.6,
+        2.6
+       ]
+      },
+      {
+       "f": 81,
+       "pos": [
+        0.1,
+        3.9,
+        11.0
+       ],
+       "target": [
+        1.1,
+        3.6,
+        2.8
+       ]
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0.5,
+      2,
+      3
+     ],
+     "extent": 14
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "04_scissors_tighter",
+    "frames": 82,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "crimson",
+     "threadTaut": 0.95
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "hero",
+      "pos": [
+       -0.6,
+       3.4
+      ],
+      "yaw": 6,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "castForward",
+        "at": 14
+       },
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "castForward",
+        "at": 42
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 26,
+        "v": "nervous"
+       },
+       {
+        "f": 56,
+        "v": "grittedAngry"
+       }
+      ],
+      "prop": "scissors"
+     },
+     {
+      "character": "roxy",
+      "pos": [
+       2.55,
+       3.5
+      ],
+      "yaw": -12,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 48,
+        "v": "laugh"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.7,
+        3.9,
+        9.9
+       ],
+       "target": [
+        0.5,
+        3.5,
+        3.4
+       ]
+      },
+      {
+       "f": 81,
+       "pos": [
+        -0.9,
+        3.8,
+        8.6
+       ],
+       "target": [
+        0.5,
+        3.6,
+        3.4
+       ]
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      2,
+      3
+     ],
+     "extent": 13
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "05_collar_yank",
+    "frames": 106,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "crimson",
+     "threadTaut": 0.6
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "roxy",
+      "pos": [
+       0.9,
+       3.5
+      ],
+      "yaw": -12,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "reachForward",
+        "at": 30
+       },
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "shrugOut",
+        "at": 78
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryFrown"
+       },
+       {
+        "f": 62,
+        "v": "smug"
+       }
+      ]
+     },
+     {
+      "character": "hero",
+      "pos": [
+       -0.4,
+       3.7
+      ],
+      "yaw": 8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "nervous"
+       },
+       {
+        "f": 58,
+        "v": "hollowShock"
+       },
+       {
+        "f": 80,
+        "v": "scream"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -0.4,
+         3.7
+        ]
+       },
+       {
+        "f": 58,
+        "pos": [
+         -0.4,
+         3.7
+        ]
+       },
+       {
+        "f": 74,
+        "pos": [
+         -1.9,
+         5.0
+        ]
+       },
+       {
+        "f": 105,
+        "pos": [
+         -2.1,
+         5.3
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4.0,
+        11.6
+       ],
+       "target": [
+        0,
+        3.5,
+        3.8
+       ]
+      },
+      {
+       "f": 60,
+       "pos": [
+        0.2,
+        3.9,
+        10.6
+       ],
+       "target": [
+        0,
+        3.5,
+        3.8
+       ]
+      },
+      {
+       "f": 105,
+       "pos": [
+        -0.4,
+        3.8,
+        11.0
+       ],
+       "target": [
+        -0.4,
+        3.5,
+        4.2
+       ]
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      2,
+      4
+     ],
+     "extent": 15
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "06_sign_falls",
+    "frames": 64,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "crimson",
+     "threadTaut": 0.3,
+     "signFallFrame": 12
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "hero",
+      "pos": [
+       -1.4,
+       5.6
+      ],
+      "yaw": 18,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "scream"
+       },
+       {
+        "f": 34,
+        "v": "hollowShock"
+       }
+      ]
+     },
+     {
+      "character": "roxy",
+      "pos": [
+       0.2,
+       5.0
+      ],
+      "yaw": -8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 42,
+        "v": "bigHappy"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 48,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        7.4,
+        2.8,
+        13.8
+       ],
+       "target": [
+        3.4,
+        7.2,
+        -4.0
+       ]
+      },
+      {
+       "f": 63,
+       "pos": [
+        4.8,
+        2.4,
+        12.2
+       ],
+       "target": [
+        3.2,
+        5.4,
+        -3.6
+       ]
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      3,
+      2,
+      -3
+     ],
+     "extent": 26
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "07_saved_my_life",
+    "frames": 34,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "crimson",
+     "threadTaut": 1.0
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "hero",
+      "pos": [
+       -0.1,
+       3.4
+      ],
+      "yaw": 4,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "reachForward",
+        "at": 6
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 10,
+        "v": "happyArcs"
+       },
+       {
+        "f": 34,
+        "v": "bigHappy"
+       }
+      ]
+     },
+     {
+      "character": "roxy",
+      "pos": [
+       1.75,
+       3.3
+      ],
+      "yaw": -8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "shrugOut",
+        "at": 16
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 28,
+        "v": "happyArcs"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.3,
+        3.9,
+        8.8
+       ],
+       "target": [
+        0.5,
+        3.7,
+        3.4
+       ]
+      },
+      {
+       "f": 55,
+       "pos": [
+        0.3,
+        4.0,
+        7.7
+       ],
+       "target": [
+        0.5,
+        3.8,
+        3.4
+       ]
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0.4,
+      2,
+      3
+     ],
+     "extent": 13
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "08_morning_blanket",
+    "frames": 138,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "festival",
+     "threadTaut": 0.05
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "roxy",
+      "pos": [
+       1.4,
+       3.2
+      ],
+      "yaw": -8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "presentPlate",
+        "at": 28
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 46,
+        "v": "bigHappy"
+       },
+       {
+        "f": 82,
+        "v": "laugh"
+       }
+      ],
+      "prop": "blanket"
+     },
+     {
+      "character": "hero",
+      "pos": [
+       -1.15,
+       3.3
+      ],
+      "yaw": 10,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "armsUp",
+        "at": 30
+       },
+       {
+        "clip": "rest",
+        "at": 0
+       },
+       {
+        "clip": "shrugOut",
+        "at": 72
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       },
+       {
+        "f": 28,
+        "v": "deadpan"
+       },
+       {
+        "f": 74,
+        "v": "nervous"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4.0,
+        10.8
+       ],
+       "target": [
+        0.1,
+        3.5,
+        3.2
+       ]
+      },
+      {
+       "f": 114,
+       "pos": [
+        0.2,
+        4.0,
+        9.2
+       ],
+       "target": [
+        0.2,
+        3.5,
+        3.2
+       ]
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      2,
+      3
+     ],
+     "extent": 14
+    },
+    "motionBlur": "off"
+   }
+  ],
+  "cast": {
+   "hero": {
+    "skin": "#e3b18a",
+    "hair": {
+     "style": "tufts",
+     "color": "#2b201a"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "varsity",
+      "color": "#1f7f86",
+      "strip": "#fff4dd",
+      "trim": "#fff4dd"
+     },
+     "sleeves": {
+      "color": "#1f7f86",
+      "length": 0.92,
+      "cuff": "#fff4dd"
+     },
+     "legs": {
+      "color": "#222836",
+      "length": 1,
+      "shoes": "#f5f3ef"
+     }
+    }
+   },
+   "roxy": {
+    "skin": "#d9a27c",
+    "hair": {
+     "style": "ponytail",
+     "color": "#221519"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "coat",
+      "color": "#b3122a",
+      "trim": "#e8d9c5"
+     },
+     "sleeves": {
+      "color": "#b3122a",
+      "length": 1,
+      "cuff": "#1a1014"
+     },
+     "legs": {
+      "color": "#1e1c22",
+      "length": 1,
+      "shoes": "#151316"
+     }
+    }
+   }
+  }
+ },
+ "captions": [
+  {
+   "w": "My",
+   "f": 2
+  },
+  {
+   "w": "red",
+   "f": 6
+  },
+  {
+   "w": "thread",
+   "f": 14
+  },
+  {
+   "w": "picked",
+   "f": 25
+  },
+  {
+   "w": "Roxy.",
+   "f": 32
+  },
+  {
+   "w": "In",
+   "f": 59
+  },
+  {
+   "w": "this",
+   "f": 61
+  },
+  {
+   "w": "town,",
+   "f": 67
+  },
+  {
+   "w": "it",
+   "f": 80
+  },
+  {
+   "w": "shows",
+   "f": 83
+  },
+  {
+   "w": "who",
+   "f": 94
+  },
+  {
+   "w": "you'll",
+   "f": 98
+  },
+  {
+   "w": "wake",
+   "f": 104
+  },
+  {
+   "w": "up",
+   "f": 111
+  },
+  {
+   "w": "next",
+   "f": 116
+  },
+  {
+   "w": "to.",
+   "f": 125
+  },
+  {
+   "w": "Roxy",
+   "f": 143
+  },
+  {
+   "w": "broke",
+   "f": 156
+  },
+  {
+   "w": "a",
+   "f": 164
+  },
+  {
+   "w": "guy's",
+   "f": 166
+  },
+  {
+   "w": "nose",
+   "f": 178
+  },
+  {
+   "w": "over",
+   "f": 189
+  },
+  {
+   "w": "a",
+   "f": 196
+  },
+  {
+   "w": "toaster.",
+   "f": 198
+  },
+  {
+   "w": "I",
+   "f": 224
+  },
+  {
+   "w": "tried",
+   "f": 226
+  },
+  {
+   "w": "scissors.",
+   "f": 236
+  },
+  {
+   "w": "The",
+   "f": 264
+  },
+  {
+   "w": "thread",
+   "f": 266
+  },
+  {
+   "w": "pulled",
+   "f": 278
+  },
+  {
+   "w": "tighter.",
+   "f": 286
+  },
+  {
+   "w": "Last",
+   "f": 311
+  },
+  {
+   "w": "night,",
+   "f": 319
+  },
+  {
+   "w": "she",
+   "f": 342
+  },
+  {
+   "w": "grabbed",
+   "f": 347
+  },
+  {
+   "w": "my",
+   "f": 356
+  },
+  {
+   "w": "collar",
+   "f": 360
+  },
+  {
+   "w": "and",
+   "f": 374
+  },
+  {
+   "w": "yanked",
+   "f": 377
+  },
+  {
+   "w": "me",
+   "f": 386
+  },
+  {
+   "w": "back.",
+   "f": 390
+  },
+  {
+   "w": "That",
+   "f": 411
+  },
+  {
+   "w": "sign",
+   "f": 416
+  },
+  {
+   "w": "would've",
+   "f": 427
+  },
+  {
+   "w": "killed",
+   "f": 435
+  },
+  {
+   "w": "me.",
+   "f": 445
+  },
+  {
+   "w": "She",
+   "f": 463
+  },
+  {
+   "w": "saved",
+   "f": 467
+  },
+  {
+   "w": "my",
+   "f": 478
+  },
+  {
+   "w": "life.",
+   "f": 483
+  },
+  {
+   "w": "This",
+   "f": 507
+  },
+  {
+   "w": "morning?",
+   "f": 512
+  },
+  {
+   "w": "She",
+   "f": 537
+  },
+  {
+   "w": "stole",
+   "f": 542
+  },
+  {
+   "w": "my",
+   "f": 553
+  },
+  {
+   "w": "blanket.",
+   "f": 558
+  }
+ ],
+ "audio": "audio/red-thread.wav"
+}

@@ -111,6 +111,57 @@ export const makeHeldProp = (kind: string, color?: string): THREE.Group => {
     card.position.z = 0.005;
     return g;
   }
+  if (kind === "scissors") {
+    // big blocky red-handled scissors held upright, blades open a little
+    g.position.set(0, 0.1, 0.42); g.rotation.set(0.2, 0.15, -0.35); g.scale.setScalar(0.95);
+    const blade = std("#cfd6e2", 0.3, 0.85); blade.emissive = new THREE.Color("#1a2130"); blade.emissiveIntensity = 0.15;
+    const handle = std(color ?? "#d81f33", 0.45);
+    for (const s of [-1, 1]) {
+      const b = add(new THREE.Mesh(new THREE.BoxGeometry(0.24, 2.25, 0.07), blade));
+      b.position.set(s * 0.12, 0.95, 0); b.rotation.z = -s * 0.17;
+      const tip = add(new THREE.Mesh(new THREE.ConeGeometry(0.17, 0.5, 4), blade));
+      tip.position.set(s * 0.12 + Math.sin(-s * 0.17) * 1.1, 2.28, 0); tip.rotation.z = -s * 0.17;
+      const loop = add(new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.1, 8, 14), handle));
+      loop.position.set(s * 0.34, -0.52, 0); loop.rotation.y = 0.1;
+      const shank = add(new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.62, 0.09), handle));
+      shank.position.set(s * 0.22, -0.1, 0); shank.rotation.z = -s * 0.3;
+    }
+    add(new THREE.Mesh(new THREE.SphereGeometry(0.1, 10, 8), std("#f2c94c", 0.3, 0.8))).position.set(0, 0.16, 0.05);
+    return g;
+  }
+  if (kind === "toaster") {
+    // chrome retro toaster with two golden toast slices popping up
+    g.position.set(0, 0.15, 0.36); g.rotation.set(-0.15, -0.1, 0); g.scale.setScalar(0.95);
+    const chrome = std(color ?? "#c9d6e0", 0.22, 0.85); chrome.emissive = new THREE.Color("#1a2733"); chrome.emissiveIntensity = 0.12;
+    const body = add(new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.68, 0.62), chrome)); body.position.y = 0.34;
+    add(new THREE.Mesh(new THREE.BoxGeometry(1.04, 0.16, 0.66), std("#1f7f86", 0.5))).position.y = 0.08;
+    for (const s of [-1, 1]) add(new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.05, 0.42), std("#20161c", 0.9))).position.set(s * 0.25, 0.69, 0);
+    for (const s of [-1, 1]) {
+      const toast = add(new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.5, 0.14), std("#f0b35a", 0.8)));
+      toast.position.set(s * 0.25, 0.88, 0); toast.rotation.x = 0.06;
+      add(new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.2, 0.18), std("#c9853a", 0.85))).position.set(s * 0.25, 0.66, 0);
+    }
+    const lever = add(new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.3, 0.16), std("#2b2026", 0.5)));
+    lever.position.set(0.56, 0.42, 0);
+    add(new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.1, 10), std("#e8e3d8", 0.6))).position.set(0.58, 0.22, 0);
+    return g;
+  }
+  if (kind === "blanket") {
+    // folded crimson/cream striped blanket clutched in the hand, one corner hanging down
+    g.position.set(0, -0.05, 0.42); g.rotation.set(0.18, 0.25, -0.12); g.scale.setScalar(0.98);
+    const red = std(color ?? "#b3122a", 0.9), cream = std("#f3e3cc", 0.9);
+    const fold = add(new THREE.Mesh(new THREE.BoxGeometry(1.7, 0.42, 1.15), cream)); fold.position.set(0, 0.3, 0.25);
+    for (let i = 0; i < 4; i++) {
+      const band = add(new THREE.Mesh(new THREE.BoxGeometry(1.72, 0.1, 1.17), red));
+      band.position.set(0, 0.3 + (i - 1.5) * 0.1, 0.255);
+    }
+    const top = add(new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.2, 0.8), red)); top.position.set(-0.25, 0.56, 0.2); top.rotation.z = -0.08;
+    for (let i = 0; i < 3; i++) {
+      const drape = add(new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.72, 0.16), i % 2 ? cream : red));
+      drape.position.set(-0.55 + i * 0.56, -0.38 - i * 0.04, 0.48); drape.rotation.x = 0.1;
+    }
+    return g;
+  }
   // unknown prop: an empty group keeps the scene safe
   return g;
 };

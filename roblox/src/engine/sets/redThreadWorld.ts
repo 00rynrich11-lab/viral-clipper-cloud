@@ -10,11 +10,21 @@
 //   red thread             glowing tube from hero chest (-2.15, 3.05, 3.95) to roxy chest (2.15, 3.05, 3.95)
 import * as THREE from "three";
 import { makeCanvas, toTexture } from "../tex/textures";
-import { groundRelief, rubbleMaterial } from "../tex/relief";
+import type { Vfx } from "../vfx";
 
 export type RedThreadVariant = "crimson" | "festival" | "neon";
-export type RedThreadWorldParams = { variant?: RedThreadVariant };
-export const RED_THREAD_WORLD_DEFAULTS: Required<RedThreadWorldParams> = { variant: "crimson" };
+export type RedThreadWorldParams = {
+  variant?: RedThreadVariant;
+  /** draw the glowing red thread between the pair (default true) */
+  thread?: boolean;
+  /** 0..1: how much the thread pulls straight and brightens during this shot (0 = slack) */
+  threadTaut?: number;
+  /** local frame at which the HOTEL sign breaks loose and crashes down */
+  signFallFrame?: number;
+  /** place a crate + retro toaster near Roxy's spot */
+  toaster?: boolean;
+};
+export const RED_THREAD_WORLD_DEFAULTS: Required<Pick<RedThreadWorldParams, "variant" | "thread">> = { variant: "crimson", thread: true };
 
 type Palette = {
   wall: string; wall2: string; trim: string; roof: string; roof2: string;
@@ -40,9 +50,10 @@ const PALETTES: Record<RedThreadVariant, Palette> = {
   },
 };
 
-export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams): void => {
+export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams): Vfx[] => {
   const variant = p.variant ?? "crimson";
   const C = PALETTES[variant];
+  const outFx: Vfx[] = [];
   const std = (color: string, roughness = 0.85, metalness = 0, extra: Partial<THREE.MeshStandardMaterialParameters> = {}) =>
     new THREE.MeshStandardMaterial({ color, roughness, metalness, ...extra });
   const glowMat = (color: string, gain = 1.7, fog = true) => {
@@ -67,9 +78,7 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
   };
 
   // ---------- ground: cobble / plaza / wet asphalt ----------
-  const groundMat = variant === "neon"
-    ? new THREE.MeshStandardMaterial({ color: "#1a2140", roughness: C.groundRough, metalness: 0.35 })
-    : rubbleMaterial({ seed: variant === "crimson" ? 41 : 53, cells: 14, aspect: 1.25, joint: 0.13, light: C.groundLight, dark: C.groundDark, mortar: C.mortar, roughness: C.groundRough, cavity: 0.5, repeat: [14, 14] });
+  // no relief material here: its getImageData() readback crashes SwiftShader's GPU process on the phone
   let ground: THREE.Mesh;
   if (variant === "neon") {
     const c = document.createElement("canvas"); c.width = c.height = 512;
@@ -88,7 +97,14 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
     const grnd = () => { gs = (gs * 1664525 + 1013904223) >>> 0; return gs / 4294967296; };
     for (let i = 0; i < 300; i++) { g.fillStyle = i % 2 ? C.groundLight : C.groundDark; g.globalAlpha = 0.25; g.beginPath(); g.ellipse(grnd() * 512, grnd() * 512, 8 + grnd() * 18, 5 + grnd() * 10, grnd() * 3, 0, Math.PI * 2); g.fill(); }
     g.globalAlpha = 1;
-    ground = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), groundRelief(c, 23, { repeat: [14, 14], strength: 1.8, roughness: C.groundRough, cells: 48 }));
+    // cobble joints drawn directly on the canvas (no pixel readback)
+    g.strokeStyle = C.mortar; g.globalAlpha = 0.55; g.lineWidth = 5;
+    for (let row = 0; row < 8; row++) {
+      const y = row * 64; g.beginPath(); g.moveTo(0, y); g.lineTo(512, y); g.stroke();
+      for (let col = 0; col < 8; col++) { g.beginPath(); g.moveTo(col * 64 + (row % 2 ? 32 : 0), y); g.lineTo(col * 64 + (row % 2 ? 32 : 0), y + 64); g.stroke(); }
+    }
+    g.globalAlpha = 1;
+    ground = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.MeshStandardMaterial({ map: toTexture(c, [14, 14]), roughness: C.groundRough, metalness: 0.05 }));
   }
   ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
 
@@ -115,7 +131,7 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
     return mesh;
   };
 
-  // vertical HOTEL sign: canvas with stacked letters
+  // vertical HOTEL sign: canvas with stacked letters. Hinged at its top so a shot can drop it.
   const hotelSign = (x: number, z: number, y0: number, y1: number, fg: string, bg: string) => {
     const W = 256, H = 1024, { canvas, ctx } = makeCanvas(W, H);
     ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
@@ -131,13 +147,20 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
     const m = new THREE.MeshBasicMaterial({ map: toTexture(canvas), color: new THREE.Color("#ffffff").multiplyScalar(1.75), side: THREE.DoubleSide });
     m.toneMapped = false;
     const h = y1 - y0, w = h * (W / H);
+    const grp = new THREE.Group();
+    grp.position.set(x, y1, z); scene.add(grp);
+    const cy = -h / 2; // centre relative to the top hinge
     const mesh = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m);
-    mesh.position.set(x, (y0 + y1) / 2, z); scene.add(mesh);
+    mesh.position.set(0, cy, 0); grp.add(mesh);
     // dark frame + support pole
-    box(w + 0.5, 0.35, 0.35, trimMat, x, y1 + 0.2, z - 0.12);
-    box(w + 0.5, 0.35, 0.35, trimMat, x, y0 - 0.2, z - 0.12);
-    box(0.28, 0.28, 0.28, trimMat, x, y0 - 1.6, z - 0.12);
-    return mesh;
+    const add = (bw: number, bh: number, bd: number, yy: number, zz: number) => {
+      const o = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, bd), trimMat);
+      o.position.set(0, yy, zz); o.castShadow = true; grp.add(o);
+    };
+    add(w + 0.5, 0.35, 0.35, 0.2, -0.12);
+    add(w + 0.5, 0.35, 0.35, -h - 0.2, -0.12);
+    add(0.28, 0.28, 0.28, -h - 1.6, -0.12);
+    return { grp, y1, height: h, x, z };
   };
 
   // ---------- buildings ----------
@@ -299,9 +322,10 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
   function wallMat2() { return wallMat; }
 
   // HOTEL sign
-  if (variant === "neon") hotelSign(6.9, -8.5, 11.6, 21.2, "#22e0ff", "#0a0c20");
-  else if (variant === "festival") hotelSign(6.9, -8.5, 11.6, 20.0, "#fff0d0", "#7a3418");
-  else hotelSign(6.9, -8.5, 11.8, 20.6, "#ff3a4a", "#1a0b22");
+  let hotelSignG: ReturnType<typeof hotelSign>;
+  if (variant === "neon") hotelSignG = hotelSign(6.9, -8.5, 11.6, 21.2, "#22e0ff", "#0a0c20");
+  else if (variant === "festival") hotelSignG = hotelSign(6.9, -8.5, 11.6, 20.0, "#fff0d0", "#7a3418");
+  else hotelSignG = hotelSign(6.9, -8.5, 11.8, 20.6, "#ff3a4a", "#1a0b22");
 
   // ---------- variant dressing ----------
   if (variant === "crimson") {
@@ -459,16 +483,104 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
   }
 
   // ---------- glowing red thread between the pair (hero chest -> Roxy chest) ----------
-  const threadPts = [
-    new THREE.Vector3(-2.15, 3.1, 3.95), new THREE.Vector3(-1.45, 2.78, 4.28), new THREE.Vector3(-0.6, 2.55, 4.45),
-    new THREE.Vector3(0, 2.48, 4.5), new THREE.Vector3(0.6, 2.55, 4.45), new THREE.Vector3(1.45, 2.78, 4.28), new THREE.Vector3(2.15, 3.1, 3.95),
-  ];
-  const threadCurve = new THREE.CatmullRomCurve3(threadPts);
-  const core = new THREE.Mesh(new THREE.TubeGeometry(threadCurve, 64, 0.075, 8, false), glowMat("#ff2438", 2.6, false));
-  scene.add(core);
-  const halo = new THREE.Mesh(new THREE.TubeGeometry(threadCurve, 64, 0.19, 8, false), new THREE.MeshBasicMaterial({ color: "#ff2438", transparent: true, opacity: 0.22, blending: THREE.AdditiveBlending, depthWrite: false }));
-  halo.material.fog = false; scene.add(halo);
-  // little glowing knot at each end where the thread meets the chest
-  sphere(0.13, glowMat("#ff3040", 2.6, false), -2.15, 3.1, 3.96);
-  sphere(0.13, glowMat("#ff3040", 2.6, false), 2.15, 3.1, 3.96);
+  if (p.thread !== false) {
+    const threadPts = [
+      new THREE.Vector3(-2.15, 3.1, 3.95), new THREE.Vector3(-1.45, 2.78, 4.28), new THREE.Vector3(-0.6, 2.55, 4.45),
+      new THREE.Vector3(0, 2.48, 4.5), new THREE.Vector3(0.6, 2.55, 4.45), new THREE.Vector3(1.45, 2.78, 4.28), new THREE.Vector3(2.15, 3.1, 3.95),
+    ].map((v) => v.clone().setY(v.y - 3.05));
+    const threadCurve = new THREE.CatmullRomCurve3(threadPts);
+    const threadGrp = new THREE.Group();
+    threadGrp.position.set(0, 3.05, 0);
+    scene.add(threadGrp);
+    const coreMat = glowMat("#ff2438", 2.6, false);
+    const haloMat = new THREE.MeshBasicMaterial({ color: "#ff2a40", transparent: true, opacity: 0.24, blending: THREE.AdditiveBlending, depthWrite: false });
+    haloMat.fog = false;
+    const core = new THREE.Mesh(new THREE.TubeGeometry(threadCurve, 72, 0.085, 8, false), coreMat);
+    const halo = new THREE.Mesh(new THREE.TubeGeometry(threadCurve, 72, 0.21, 8, false), haloMat);
+    const knotMat = glowMat("#ff3040", 2.7, false);
+    const kL = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 10), knotMat); kL.position.set(-2.15, 0, 3.96);
+    const kR = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 10), knotMat); kR.position.set(2.15, 0, 3.96);
+    const spoolGlow = sphere(0.5, glowMat("#ff3040", 1.8, false), 0, 2.5, 4.5);
+    spoolGlow.visible = false;
+    threadGrp.add(core, halo, kL, kR);
+    const taut = Math.max(0, Math.min(1, p.threadTaut ?? 0));
+    outFx.push({
+      object: threadGrp,
+      update: (f: number) => {
+        const pulse = 0.5 + 0.5 * Math.sin(f * 0.42);
+        const k = taut * Math.max(0, Math.min(1, f / 34));   // tightens over the first ~1.1 s of the shot
+        const tremble = k > 0.5 ? Math.sin(f * 2.1) * 0.014 * k : 0;
+        threadGrp.scale.set(1 + 0.03 * k, 1 - 0.62 * k, 1);
+        threadGrp.position.y = 3.05 + tremble;
+        coreMat.color.set("#ff2438").multiplyScalar(2.4 + 1.15 * k + 0.35 * pulse * (0.4 + 0.6 * k));
+        haloMat.opacity = 0.22 + 0.08 * pulse + 0.26 * k;
+      },
+    });
+  }
+
+  // ---------- toaster on a market crate (the "nose over a toaster" beat) ----------
+  if (p.toaster) {
+    const cx = 3.75, cz = 2.05;
+    box(2.1, 1.9, 1.4, std("#7a4a2a", 0.85), cx, 0.95, cz);
+    box(2.22, 0.18, 1.52, std("#e0b070", 0.8), cx, 1.95, cz);
+    const tG = new THREE.Group(); tG.position.set(cx, 2.04, cz); scene.add(tG);
+    const chrome = std("#c9d6e2", 0.22, 0.85); chrome.emissive = new THREE.Color("#1a2733"); chrome.emissiveIntensity = 0.12;
+    const body = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.95, 0.9), chrome); body.position.y = 0.48; body.castShadow = true; tG.add(body);
+    box(1.56, 0.22, 0.96, std("#1f7f86", 0.5), 0, 0.1, 0, tG);
+    for (const s of [-1, 1]) box(0.5, 0.08, 0.6, std("#221820", 0.9), s * 0.36, 0.97, 0, tG);
+    const toastG = new THREE.Group(); toastG.position.set(0, 0.98, 0); tG.add(toastG);
+    for (const s of [-1, 1]) {
+      const t = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.68, 0.16), std("#f0b35a", 0.8)); t.position.set(s * 0.36, 0.3, 0); toastG.add(t);
+      const crust = new THREE.Mesh(new THREE.BoxGeometry(0.48, 0.26, 0.2), std("#c9853a", 0.85)); crust.position.set(s * 0.36, 0.02, 0); toastG.add(crust);
+    }
+    box(0.16, 0.4, 0.22, std("#2b2026", 0.5), cx + 0.85, 1.25, cz);
+    outFx.push({
+      object: toastG,
+      update: (f: number) => {
+        const u = Math.max(0, Math.min(1, f / 14));
+        const spring = u < 1 ? 1 - Math.cos(u * Math.PI * 1.5) * (1 - u) : 1;
+        toastG.position.y = 0.98 + 0.42 * spring;
+        toastG.rotation.z = Math.sin(f * 0.5) * 0.05 * spring;
+      },
+    });
+  }
+
+  // ---------- HOTEL sign fall (the "that sign would've killed me" beat) ----------
+  if (typeof p.signFallFrame === "number") {
+    const f0 = p.signFallFrame;
+    const y1 = hotelSignG.y1;
+    const dustG = new THREE.Group(); dustG.position.set(6.0, 0.9, -2.0); scene.add(dustG);
+    const dust: THREE.Mesh[] = [];
+    for (let i = 0; i < 7; i++) {
+      const dm = new THREE.MeshBasicMaterial({ color: "#e2cdb8", transparent: true, opacity: 0, depthWrite: false });
+      dm.fog = false;
+      const d = new THREE.Mesh(new THREE.SphereGeometry(1.0, 10, 8), dm);
+      const ang = (i / 7) * Math.PI * 2;
+      d.position.set(Math.cos(ang) * 1.7, (i % 3) * 0.55, Math.sin(ang) * 1.4);
+      dust.push(d); dustG.add(d);
+    }
+    outFx.push({
+      object: dustG,
+      update: (f: number) => {
+        const t = f - f0;
+        if (t <= 0) {
+          hotelSignG.grp.position.set(hotelSignG.x, y1, hotelSignG.z);
+          hotelSignG.grp.rotation.set(0, 0, 0);
+          for (const d of dust) (d.material as THREE.MeshBasicMaterial).opacity = 0;
+          return;
+        }
+        const u = Math.min(1, t / 20);
+        hotelSignG.grp.rotation.x = -1.38 * u * u;
+        hotelSignG.grp.rotation.z = 0.12 * u * u;
+        hotelSignG.grp.position.y = y1 - (y1 - 2.4) * Math.pow(u, 2.4);
+        hotelSignG.grp.position.z = hotelSignG.z + 0.4 * u;
+        const v = Math.max(0, (t - 20) / 24);
+        for (const d of dust) {
+          (d.material as THREE.MeshBasicMaterial).opacity = v <= 0 || v >= 1 ? 0 : 0.55 * (1 - v);
+          d.scale.setScalar(0.6 + 2.8 * v);
+        }
+      },
+    });
+  }
+  return outFx;
 };

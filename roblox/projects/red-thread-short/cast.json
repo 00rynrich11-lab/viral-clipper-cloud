@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "skin": "#e3b18a",
+    "hair": {
+      "style": "tufts",
+      "color": "#2b201a"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "varsity",
+        "color": "#1f7f86",
+        "strip": "#fff4dd",
+        "trim": "#fff4dd"
+      },
+      "sleeves": {
+        "color": "#1f7f86",
+        "length": 0.92,
+        "cuff": "#fff4dd"
+      },
+      "legs": {
+        "color": "#222836",
+        "length": 1,
+        "shoes": "#f5f3ef"
+      }
+    }
+  },
+  "roxy": {
+    "skin": "#d9a27c",
+    "hair": {
+      "style": "ponytail",
+      "color": "#221519"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "coat",
+        "color": "#b3122a",
+        "trim": "#e8d9c5"
+      },
+      "sleeves": {
+        "color": "#b3122a",
+        "length": 1,
+        "cuff": "#1a1014"
+      },
+      "legs": {
+        "color": "#1e1c22",
+        "length": 1,
+        "shoes": "#151316"
+      }
+    }
+  }
+}
