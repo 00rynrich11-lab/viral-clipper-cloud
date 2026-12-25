@@ -31,6 +31,8 @@ clips.add("castForward", { tracks: { "R.shoulderPitch": [{ f: 0, v: 0 }, { f: 7,
 clips.add("castUpBoth", { tracks: { ...both("shoulderPitch", [{ f: 0, v: 0 }, { f: 4, v: 150, ease: "snap" }]), ...both("shoulderRoll", [{ f: 0, v: 0 }, { f: 4, v: 25, ease: "snap" }]) } });
 clips.add("reachForward", { tracks: { "R.shoulderPitch": [{ f: 0, v: 0 }, { f: 3, v: 62, ease: "snap" }] } }); // arm held forward and down, as in S24
 clips.add("presentPlate", { tracks: { "R.shoulderPitch": [{ f: 0, v: 0 }, { f: 14, v: 80, ease: "smooth" }] } });
+clips.add("presentPlateL", { tracks: { "L.shoulderPitch": [{ f: 0, v: 0 }, { f: 10, v: 82, ease: "smooth" }] } });
+clips.add("snipL", { tracks: { "L.shoulderPitch": [{ f: 0, v: 82 }, { f: 3, v: 104, ease: "snap" }, { f: 6, v: 82, ease: "snap" }, { f: 9, v: 104, ease: "snap" }, { f: 12, v: 82, ease: "snap" }, { f: 15, v: 104, ease: "snap" }, { f: 18, v: 82, ease: "snap" }] } });
 clips.add("cheerLoop", {
   loop: true, period: 12,
   tracks: {

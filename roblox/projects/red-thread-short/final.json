@@ -10,7 +10,17 @@
     "set": "redThreadWorld",
     "setParams": {
      "variant": "crimson",
-     "threadTaut": 0.0
+     "threadTaut": 0.0,
+     "threadA": [
+      -2.0,
+      3.1,
+      3.8499999999999996
+     ],
+     "threadB": [
+      2.0,
+      3.1,
+      3.8499999999999996
+     ]
     },
     "look": "NIGHT_EMBER",
     "actors": [
@@ -32,6 +42,10 @@
         "f": 0,
         "v": "worried"
        }
+      ],
+      "look": [
+       0.03,
+       0.01
       ]
      },
      {
@@ -52,6 +66,10 @@
         "f": 0,
         "v": "smug"
        }
+      ],
+      "look": [
+       -0.03,
+       0.0
       ]
      }
     ],
@@ -103,7 +121,17 @@
     "set": "redThreadWorld",
     "setParams": {
      "variant": "crimson",
-     "threadTaut": 0.12
+     "threadTaut": 0.12,
+     "threadA": [
+      -2.0,
+      3.1,
+      3.8499999999999996
+     ],
+     "threadB": [
+      2.0,
+      3.1,
+      3.8499999999999996
+     ]
     },
     "look": "NIGHT_EMBER",
     "actors": [
@@ -129,6 +157,10 @@
         "f": 0,
         "v": "nervous"
        }
+      ],
+      "look": [
+       0.03,
+       0.0
       ]
      },
      {
@@ -204,25 +236,35 @@
     "setParams": {
      "variant": "crimson",
      "threadTaut": 0.0,
-     "toaster": true
+     "toaster": true,
+     "threadA": [
+      -2.45,
+      3.1,
+      3.8499999999999996
+     ],
+     "threadB": [
+      2.35,
+      3.1,
+      3.8499999999999996
+     ]
     },
     "look": "NIGHT_EMBER",
     "actors": [
      {
       "character": "roxy",
       "pos": [
-       2.5,
+       2.35,
        3.3
       ],
-      "yaw": -20,
+      "yaw": -14,
       "clips": [
        {
         "clip": "presentPlate",
         "at": 0
        },
        {
-        "clip": "rest",
-        "at": 0
+        "clip": "shrugOut",
+        "at": 52
        }
       ],
       "faces": [
@@ -231,11 +273,11 @@
         "v": "angryFrown"
        },
        {
-        "f": 34,
+        "f": 30,
         "v": "smug"
        },
        {
-        "f": 62,
+        "f": 56,
         "v": "bigHappy"
        }
       ],
@@ -244,8 +286,8 @@
      {
       "character": "hero",
       "pos": [
-       -2.7,
-       3.4
+       -2.45,
+       3.3
       ],
       "yaw": 14,
       "clips": [
@@ -256,6 +298,10 @@
        {
         "clip": "handUpQuick",
         "at": 8
+       },
+       {
+        "clip": "rest",
+        "at": 46
        }
       ],
       "faces": [
@@ -264,50 +310,54 @@
         "v": "hollowShock"
        },
        {
-        "f": 40,
+        "f": 38,
         "v": "nervous"
        }
+      ],
+      "look": [
+       0.03,
+       0.0
       ]
      }
     ],
     "camera": {
-     "fov": 42,
+     "fov": 44,
      "keys": [
       {
        "f": 0,
        "pos": [
-        -1.6,
-        4.7,
-        17.5
+        -0.15,
+        4.8,
+        19.9
        ],
        "target": [
-        0.7,
-        3.4,
+        -0.05,
+        3.5,
         2.8
        ]
       },
       {
        "f": 81,
        "pos": [
-        0.1,
-        4.5,
-        15.8
+        -0.05,
+        4.6,
+        18.2
        ],
        "target": [
-        0.9,
-        3.4,
-        2.9
+        0.0,
+        3.5,
+        2.8
        ]
       }
      ]
     },
     "shadow": {
      "focus": [
-      0.5,
+      0,
       2,
       3
      ],
-     "extent": 14
+     "extent": 15
     },
     "motionBlur": "off"
    },
@@ -317,15 +367,25 @@
     "set": "redThreadWorld",
     "setParams": {
      "variant": "crimson",
-     "threadTaut": 0.95
+     "threadTaut": 0.95,
+     "threadA": [
+      -1.45,
+      3.1,
+      3.8499999999999996
+     ],
+     "threadB": [
+      1.85,
+      3.1,
+      3.8499999999999996
+     ]
     },
     "look": "NIGHT_EMBER",
     "actors": [
      {
       "character": "hero",
       "pos": [
-       -0.6,
-       3.4
+       -1.45,
+       3.3
       ],
       "yaw": 6,
       "clips": [
@@ -334,16 +394,16 @@
         "at": 0
        },
        {
-        "clip": "castForward",
-        "at": 14
+        "clip": "presentPlateL",
+        "at": 8
        },
        {
-        "clip": "rest",
-        "at": 0
+        "clip": "snipL",
+        "at": 30
        },
        {
-        "clip": "castForward",
-        "at": 42
+        "clip": "snipL",
+        "at": 52
        }
       ],
       "faces": [
@@ -356,23 +416,36 @@
         "v": "nervous"
        },
        {
-        "f": 56,
-        "v": "grittedAngry"
+        "f": 54,
+        "v": "grittedTeeth"
+       },
+       {
+        "f": 70,
+        "v": "nervous"
        }
       ],
-      "prop": "scissors"
+      "prop": "scissors",
+      "propHand": "L",
+      "look": [
+       0.02,
+       0.0
+      ]
      },
      {
       "character": "roxy",
       "pos": [
-       2.55,
-       3.5
+       1.85,
+       3.3
       ],
-      "yaw": -12,
+      "yaw": -10,
       "clips": [
        {
         "clip": "rest",
         "at": 0
+       },
+       {
+        "clip": "shrugOut",
+        "at": 26
        }
       ],
       "faces": [
@@ -381,38 +454,42 @@
         "v": "smug"
        },
        {
-        "f": 48,
+        "f": 46,
         "v": "laugh"
        }
+      ],
+      "look": [
+       -0.03,
+       0.0
       ]
      }
     ],
     "camera": {
-     "fov": 40,
+     "fov": 44,
      "keys": [
       {
        "f": 0,
        "pos": [
-        -2.2,
-        4.5,
-        15.8
+        -0.1,
+        4.8,
+        16.5
        ],
        "target": [
-        0.4,
-        3.4,
+        0.1,
+        3.5,
         3.4
        ]
       },
       {
        "f": 81,
        "pos": [
-        -1.4,
-        4.4,
-        14.2
+        0.1,
+        4.5,
+        14.9
        ],
        "target": [
-        0.4,
-        3.4,
+        0.15,
+        3.5,
         3.4
        ]
       }
@@ -434,15 +511,25 @@
     "set": "redThreadWorld",
     "setParams": {
      "variant": "crimson",
-     "threadTaut": 0.6
+     "threadTaut": 0.75,
+     "threadA": [
+      -1.2,
+      3.1,
+      4.75
+     ],
+     "threadB": [
+      0.8,
+      3.1,
+      4.75
+     ]
     },
     "look": "NIGHT_EMBER",
     "actors": [
      {
       "character": "roxy",
       "pos": [
-       0.9,
-       3.5
+       0.8,
+       4.2
       ],
       "yaw": -12,
       "clips": [
@@ -452,15 +539,15 @@
        },
        {
         "clip": "reachForward",
-        "at": 30
+        "at": 28
        },
        {
         "clip": "rest",
-        "at": 0
+        "at": 66
        },
        {
         "clip": "shrugOut",
-        "at": 78
+        "at": 82
        }
       ],
       "faces": [
@@ -469,16 +556,20 @@
         "v": "angryFrown"
        },
        {
-        "f": 62,
+        "f": 58,
         "v": "smug"
        }
+      ],
+      "look": [
+       -0.02,
+       0.0
       ]
      },
      {
       "character": "hero",
       "pos": [
-       -0.4,
-       3.7
+       -0.5,
+       3.9
       ],
       "yaw": 8,
       "clips": [
@@ -493,11 +584,11 @@
         "v": "nervous"
        },
        {
-        "f": 58,
+        "f": 56,
         "v": "hollowShock"
        },
        {
-        "f": 80,
+        "f": 78,
         "v": "scream"
        }
       ],
@@ -505,29 +596,29 @@
        {
         "f": 0,
         "pos": [
-         -0.4,
-         3.7
+         -0.5,
+         3.9
         ]
        },
        {
-        "f": 58,
+        "f": 56,
         "pos": [
-         -0.4,
-         3.7
+         -0.5,
+         3.9
         ]
        },
        {
-        "f": 74,
+        "f": 72,
         "pos": [
-         -1.9,
-         5.0
+         -1.8,
+         4.75
         ]
        },
        {
         "f": 105,
         "pos": [
-         -2.1,
-         5.3
+         -1.95,
+         4.85
         ]
        }
       ]
@@ -539,40 +630,54 @@
       {
        "f": 0,
        "pos": [
-        0,
-        4.8,
-        17.0
+        -0.2,
+        4.9,
+        18.3
        ],
        "target": [
-        0,
-        3.4,
-        4.0
+        -0.15,
+        3.5,
+        4.3
        ]
       },
       {
-       "f": 60,
+       "f": 57,
        "pos": [
-        0.2,
-        4.6,
-        15.8
+        -0.15,
+        4.8,
+        17.5
        ],
        "target": [
-        0,
-        3.4,
-        4.0
+        -0.1,
+        3.5,
+        4.3
        ]
+      },
+      {
+       "f": 71,
+       "pos": [
+        -0.35,
+        4.9,
+        18.1
+       ],
+       "target": [
+        -0.35,
+        3.5,
+        4.4
+       ],
+       "ease": "snap"
       },
       {
        "f": 105,
        "pos": [
-        -0.4,
-        4.5,
-        16.2
+        -0.3,
+        4.7,
+        17.7
        ],
        "target": [
-        -0.4,
-        3.4,
-        4.2
+        -0.3,
+        3.5,
+        4.5
        ]
       }
      ]
@@ -593,46 +698,72 @@
     "set": "redThreadWorld",
     "setParams": {
      "variant": "crimson",
-     "threadTaut": 0.3,
-     "signFallFrame": 12
+     "threadTaut": 0.25,
+     "signFallFrame": 12,
+     "threadA": [
+      5.8,
+      3.1,
+      -0.65
+     ],
+     "threadB": [
+      4.3,
+      3.1,
+      0.05
+     ]
     },
     "look": "NIGHT_EMBER",
     "actors": [
      {
       "character": "hero",
       "pos": [
-       -1.4,
-       5.6
+       5.8,
+       -1.2
       ],
-      "yaw": 18,
+      "yaw": -6,
       "clips": [
        {
         "clip": "rest",
         "at": 0
+       },
+       {
+        "clip": "handUpQuick",
+        "at": 8
        }
       ],
       "faces": [
        {
         "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 10,
         "v": "scream"
        },
        {
         "f": 34,
         "v": "hollowShock"
        }
+      ],
+      "look": [
+       0.02,
+       -0.02
       ]
      },
      {
       "character": "roxy",
       "pos": [
-       0.2,
-       5.0
+       4.3,
+       -0.5
       ],
-      "yaw": -8,
+      "yaw": 10,
       "clips": [
        {
         "clip": "rest",
         "at": 0
+       },
+       {
+        "clip": "pointUp",
+        "at": 8
        }
       ],
       "faces": [
@@ -641,38 +772,38 @@
         "v": "smug"
        },
        {
-        "f": 42,
+        "f": 40,
         "v": "bigHappy"
        }
       ]
      }
     ],
     "camera": {
-     "fov": 46,
+     "fov": 50,
      "keys": [
       {
        "f": 0,
        "pos": [
-        9.0,
-        5.6,
-        19.0
+        6.9,
+        5.2,
+        20.0
        ],
        "target": [
-        3.8,
-        8.4,
+        6.1,
+        9.5,
         -4.0
        ]
       },
       {
        "f": 63,
        "pos": [
-        6.2,
-        4.0,
-        15.5
+        6.3,
+        4.2,
+        16.8
        ],
        "target": [
-        3.2,
-        5.2,
+        6.2,
+        7.2,
         -3.2
        ]
       }
@@ -680,11 +811,11 @@
     },
     "shadow": {
      "focus": [
-      3,
+      5.5,
       2,
-      -3
+      -2.5
      ],
-     "extent": 26
+     "extent": 24
     },
     "motionBlur": "off"
    },
@@ -694,15 +825,25 @@
     "set": "redThreadWorld",
     "setParams": {
      "variant": "crimson",
-     "threadTaut": 1.0
+     "threadTaut": 1.0,
+     "threadA": [
+      -0.15,
+      3.1,
+      3.8499999999999996
+     ],
+     "threadB": [
+      1.1,
+      3.1,
+      3.8499999999999996
+     ]
     },
     "look": "NIGHT_EMBER",
     "actors": [
      {
       "character": "hero",
       "pos": [
-       -0.1,
-       3.4
+       -0.15,
+       3.3
       ],
       "yaw": 4,
       "clips": [
@@ -721,22 +862,26 @@
         "v": "worried"
        },
        {
-        "f": 10,
+        "f": 8,
         "v": "happyArcs"
        },
        {
-        "f": 34,
+        "f": 24,
         "v": "bigHappy"
        }
+      ],
+      "look": [
+       0.02,
+       0.0
       ]
      },
      {
       "character": "roxy",
       "pos": [
-       1.75,
+       1.1,
        3.3
       ],
-      "yaw": -8,
+      "yaw": -6,
       "clips": [
        {
         "clip": "rest",
@@ -744,7 +889,7 @@
        },
        {
         "clip": "shrugOut",
-        "at": 16
+        "at": 12
        }
       ],
       "faces": [
@@ -753,9 +898,13 @@
         "v": "smug"
        },
        {
-        "f": 28,
+        "f": 18,
         "v": "happyArcs"
        }
+      ],
+      "look": [
+       -0.02,
+       0.0
       ]
      }
     ],
@@ -765,26 +914,26 @@
       {
        "f": 0,
        "pos": [
-        0.3,
-        4.6,
-        13.0
+        0.5,
+        4.1,
+        10.4
        ],
        "target": [
-        0.4,
-        3.5,
+        0.45,
+        3.7,
         3.4
        ]
       },
       {
        "f": 33,
        "pos": [
-        0.3,
-        4.7,
-        11.2
+        0.5,
+        4.2,
+        9.5
        ],
        "target": [
-        0.4,
-        3.6,
+        0.45,
+        3.75,
         3.4
        ]
       }
@@ -806,25 +955,39 @@
     "set": "redThreadWorld",
     "setParams": {
      "variant": "festival",
-     "threadTaut": 0.05
+     "threadTaut": 0.05,
+     "threadA": [
+      -1.4,
+      3.1,
+      3.8499999999999996
+     ],
+     "threadB": [
+      1.9,
+      3.1,
+      3.8499999999999996
+     ]
     },
     "look": "PEACH_HIGHKEY",
     "actors": [
      {
       "character": "roxy",
       "pos": [
-       1.4,
-       3.2
+       1.9,
+       3.3
       ],
-      "yaw": -8,
+      "yaw": -10,
       "clips": [
        {
         "clip": "rest",
         "at": 0
        },
        {
-        "clip": "reachForward",
+        "clip": "presentPlate",
         "at": 22
+       },
+       {
+        "clip": "shrugOut",
+        "at": 72
        }
       ],
       "faces": [
@@ -833,20 +996,25 @@
         "v": "smug"
        },
        {
-        "f": 46,
+        "f": 42,
         "v": "bigHappy"
        },
        {
-        "f": 82,
+        "f": 86,
         "v": "laugh"
        }
       ],
-      "prop": "blanket"
+      "prop": "blanket",
+      "propHand": "L",
+      "look": [
+       -0.03,
+       0.0
+      ]
      },
      {
       "character": "hero",
       "pos": [
-       -1.15,
+       -1.4,
        3.3
       ],
       "yaw": 10,
@@ -857,15 +1025,11 @@
        },
        {
         "clip": "armsUp",
-        "at": 30
-       },
-       {
-        "clip": "rest",
-        "at": 0
+        "at": 28
        },
        {
         "clip": "shrugOut",
-        "at": 72
+        "at": 86
        }
       ],
       "faces": [
@@ -874,42 +1038,46 @@
         "v": "blank"
        },
        {
-        "f": 28,
+        "f": 24,
         "v": "deadpan"
        },
        {
-        "f": 74,
+        "f": 78,
         "v": "nervous"
        }
+      ],
+      "look": [
+       0.03,
+       0.0
       ]
      }
     ],
     "camera": {
-     "fov": 42,
+     "fov": 44,
      "keys": [
       {
        "f": 0,
        "pos": [
-        0,
-        4.8,
-        16.8
+        0.15,
+        4.9,
+        19.4
        ],
        "target": [
-        0.1,
-        3.4,
+        0.15,
+        3.5,
         3.2
        ]
       },
       {
        "f": 137,
        "pos": [
-        0.2,
-        4.7,
-        14.6
+        0.15,
+        4.8,
+        17.8
        ],
        "target": [
-        0.2,
-        3.4,
+        0.15,
+        3.5,
         3.2
        ]
       }

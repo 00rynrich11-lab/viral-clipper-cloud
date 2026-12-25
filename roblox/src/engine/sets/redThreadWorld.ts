@@ -23,6 +23,10 @@ export type RedThreadWorldParams = {
   signFallFrame?: number;
   /** place a crate + retro toaster near Roxy's spot */
   toaster?: boolean;
+  /** world-space start of the red thread (hero chest). Default [-2.15, 3.1, 3.95] */
+  threadA?: [number, number, number];
+  /** world-space end of the red thread (Roxy chest). Default [2.15, 3.1, 3.95] */
+  threadB?: [number, number, number];
 };
 export const RED_THREAD_WORLD_DEFAULTS: Required<Pick<RedThreadWorldParams, "variant" | "thread">> = { variant: "crimson", thread: true };
 
@@ -484,24 +488,31 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
 
   // ---------- glowing red thread between the pair (hero chest -> Roxy chest) ----------
   if (p.thread !== false) {
-    const threadPts = [
-      new THREE.Vector3(-2.15, 3.1, 3.95), new THREE.Vector3(-1.45, 2.78, 4.28), new THREE.Vector3(-0.6, 2.55, 4.45),
-      new THREE.Vector3(0, 2.48, 4.5), new THREE.Vector3(0.6, 2.55, 4.45), new THREE.Vector3(1.45, 2.78, 4.28), new THREE.Vector3(2.15, 3.1, 3.95),
-    ].map((v) => v.clone().setY(v.y - 3.05));
+    const A = p.threadA ?? [-2.15, 3.1, 3.95], B = p.threadB ?? [2.15, 3.1, 3.95];
+    const cy = (A[1] + B[1]) / 2;
+    const span = Math.min(1, Math.abs(B[0] - A[0]) / 4.3);
+    const sag = 0.24 * (0.7 + 0.3 * span), bulge = 0.45 * (0.7 + 0.3 * span);
+    const threadPts: THREE.Vector3[] = [];
+    for (let i = 0; i < 9; i++) {
+      const t = i / 8;
+      threadPts.push(new THREE.Vector3(
+        A[0] + (B[0] - A[0]) * t,
+        A[1] + (B[1] - A[1]) * t - sag * 4 * t * (1 - t),
+        A[2] + (B[2] - A[2]) * t + bulge * Math.sin(Math.PI * t),
+      ).setY(A[1] + (B[1] - A[1]) * t - sag * 4 * t * (1 - t) - cy));
+    }
     const threadCurve = new THREE.CatmullRomCurve3(threadPts);
     const threadGrp = new THREE.Group();
-    threadGrp.position.set(0, 3.05, 0);
+    threadGrp.position.set(0, cy, 0);
     scene.add(threadGrp);
-    const coreMat = glowMat("#ff2438", 2.6, false);
-    const haloMat = new THREE.MeshBasicMaterial({ color: "#ff2a40", transparent: true, opacity: 0.24, blending: THREE.AdditiveBlending, depthWrite: false });
+    const coreMat = glowMat("#ff2438", 2.4, false);
+    const haloMat = new THREE.MeshBasicMaterial({ color: "#ff2a40", transparent: true, opacity: 0.22, blending: THREE.AdditiveBlending, depthWrite: false });
     haloMat.fog = false;
-    const core = new THREE.Mesh(new THREE.TubeGeometry(threadCurve, 72, 0.085, 8, false), coreMat);
-    const halo = new THREE.Mesh(new THREE.TubeGeometry(threadCurve, 72, 0.21, 8, false), haloMat);
-    const knotMat = glowMat("#ff3040", 2.7, false);
-    const kL = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 10), knotMat); kL.position.set(-2.15, 0, 3.96);
-    const kR = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 10), knotMat); kR.position.set(2.15, 0, 3.96);
-    const spoolGlow = sphere(0.5, glowMat("#ff3040", 1.8, false), 0, 2.5, 4.5);
-    spoolGlow.visible = false;
+    const core = new THREE.Mesh(new THREE.TubeGeometry(threadCurve, 72, 0.06, 8, false), coreMat);
+    const halo = new THREE.Mesh(new THREE.TubeGeometry(threadCurve, 72, 0.15, 8, false), haloMat);
+    const knotMat = glowMat("#ff3040", 2.5, false);
+    const kL = new THREE.Mesh(new THREE.SphereGeometry(0.12, 12, 10), knotMat); kL.position.set(A[0], A[1] - cy, A[2] + 0.01);
+    const kR = new THREE.Mesh(new THREE.SphereGeometry(0.12, 12, 10), knotMat); kR.position.set(B[0], B[1] - cy, B[2] + 0.01);
     threadGrp.add(core, halo, kL, kR);
     const taut = Math.max(0, Math.min(1, p.threadTaut ?? 0));
     outFx.push({
@@ -510,10 +521,10 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
         const pulse = 0.5 + 0.5 * Math.sin(f * 0.42);
         const k = taut * Math.max(0, Math.min(1, f / 34));   // tightens over the first ~1.1 s of the shot
         const tremble = k > 0.5 ? Math.sin(f * 2.1) * 0.014 * k : 0;
-        threadGrp.scale.set(1 + 0.03 * k, 1 - 0.62 * k, 1);
-        threadGrp.position.y = 3.05 + tremble;
-        coreMat.color.set("#ff2438").multiplyScalar(2.4 + 1.15 * k + 0.35 * pulse * (0.4 + 0.6 * k));
-        haloMat.opacity = 0.22 + 0.08 * pulse + 0.26 * k;
+        threadGrp.scale.set(1 + 0.02 * k, 1 - 0.62 * k, 1);
+        threadGrp.position.y = cy + tremble;
+        coreMat.color.set("#ff2438").multiplyScalar(2.1 + 0.55 * k + 0.3 * pulse * (0.4 + 0.6 * k));
+        haloMat.opacity = 0.20 + 0.06 * pulse + 0.08 * k;
       },
     });
   }
@@ -552,7 +563,7 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
     const dustG = new THREE.Group(); dustG.position.set(6.0, 0.9, -2.0); scene.add(dustG);
     const dust: THREE.Mesh[] = [];
     for (let i = 0; i < 7; i++) {
-      const dm = new THREE.MeshBasicMaterial({ color: "#e2cdb8", transparent: true, opacity: 0, depthWrite: false });
+      const dm = new THREE.MeshBasicMaterial({ color: "#dcc8b4", transparent: true, opacity: 0, depthWrite: false });
       dm.fog = false;
       const d = new THREE.Mesh(new THREE.SphereGeometry(1.0, 10, 8), dm);
       const ang = (i / 7) * Math.PI * 2;
@@ -576,8 +587,8 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
         hotelSignG.grp.position.z = hotelSignG.z + 0.4 * u;
         const v = Math.max(0, (t - 20) / 24);
         for (const d of dust) {
-          (d.material as THREE.MeshBasicMaterial).opacity = v <= 0 || v >= 1 ? 0 : 0.55 * (1 - v);
-          d.scale.setScalar(0.6 + 2.8 * v);
+          (d.material as THREE.MeshBasicMaterial).opacity = v <= 0 || v >= 1 ? 0 : 0.2 * (1 - v);
+          d.scale.setScalar(0.55 + 2.1 * v);
         }
       },
     });

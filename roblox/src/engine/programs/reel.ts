@@ -60,7 +60,7 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
     } else if (a.prop) {
       const g = makeHeldProp(a.prop, a.propColor);
       g.traverse((o) => { o.castShadow = true; });
-      av.handAnchor("R").add(g);
+      av.handAnchor(a.propHand ?? "R").add(g);
     }
     const blob = contactShadow(3.4, a.contactShadow ?? 0.7);
     blob.position.set(a.pos[0], 0.02, a.pos[1]);

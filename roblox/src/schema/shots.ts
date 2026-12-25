@@ -32,6 +32,8 @@ export const actorSpec = z.object({
   /** item carried in the right hand */
   prop: z.enum(["spear", "samosa", "goldguitar", "cash", "groceries", "coins", "card", "scissors", "toaster", "blanket"]).optional(),
   propColor: z.string().optional(),
+  /** which hand holds the prop: "R" (default) or "L" */
+  propHand: z.enum(["R", "L"]).optional(),
 }).strict();
 
 export const shotSpec = z.object({

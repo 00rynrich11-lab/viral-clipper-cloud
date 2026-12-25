@@ -340,7 +340,17 @@
    "end": 63,
    "setParams": {
     "variant": "crimson",
-    "threadTaut": 0.0
+    "threadTaut": 0.0,
+    "threadA": [
+     -2.0,
+     3.1,
+     3.8499999999999996
+    ],
+    "threadB": [
+     2.0,
+     3.1,
+     3.8499999999999996
+    ]
    },
    "actors": [
     "hero",
@@ -354,7 +364,17 @@
    "end": 140,
    "setParams": {
     "variant": "crimson",
-    "threadTaut": 0.12
+    "threadTaut": 0.12,
+    "threadA": [
+     -2.0,
+     3.1,
+     3.8499999999999996
+    ],
+    "threadB": [
+     2.0,
+     3.1,
+     3.8499999999999996
+    ]
    },
    "actors": [
     "hero",
@@ -369,7 +389,17 @@
    "setParams": {
     "variant": "crimson",
     "threadTaut": 0.0,
-    "toaster": true
+    "toaster": true,
+    "threadA": [
+     -2.45,
+     3.1,
+     3.8499999999999996
+    ],
+    "threadB": [
+     2.35,
+     3.1,
+     3.8499999999999996
+    ]
    },
    "actors": [
     "roxy",
@@ -383,7 +413,17 @@
    "end": 304,
    "setParams": {
     "variant": "crimson",
-    "threadTaut": 0.95
+    "threadTaut": 0.95,
+    "threadA": [
+     -1.45,
+     3.1,
+     3.8499999999999996
+    ],
+    "threadB": [
+     1.85,
+     3.1,
+     3.8499999999999996
+    ]
    },
    "actors": [
     "hero",
@@ -397,7 +437,17 @@
    "end": 410,
    "setParams": {
     "variant": "crimson",
-    "threadTaut": 0.6
+    "threadTaut": 0.75,
+    "threadA": [
+     -1.2,
+     3.1,
+     4.75
+    ],
+    "threadB": [
+     0.8,
+     3.1,
+     4.75
+    ]
    },
    "actors": [
     "roxy",
@@ -411,8 +461,18 @@
    "end": 474,
    "setParams": {
     "variant": "crimson",
-    "threadTaut": 0.3,
-    "signFallFrame": 12
+    "threadTaut": 0.25,
+    "signFallFrame": 12,
+    "threadA": [
+     5.8,
+     3.1,
+     -0.65
+    ],
+    "threadB": [
+     4.3,
+     3.1,
+     0.05
+    ]
    },
    "actors": [
     "hero",
@@ -426,7 +486,17 @@
    "end": 508,
    "setParams": {
     "variant": "crimson",
-    "threadTaut": 1.0
+    "threadTaut": 1.0,
+    "threadA": [
+     -0.15,
+     3.1,
+     3.8499999999999996
+    ],
+    "threadB": [
+     1.1,
+     3.1,
+     3.8499999999999996
+    ]
    },
    "actors": [
     "hero",
@@ -440,7 +510,17 @@
    "end": 646,
    "setParams": {
     "variant": "festival",
-    "threadTaut": 0.05
+    "threadTaut": 0.05,
+    "threadA": [
+     -1.4,
+     3.1,
+     3.8499999999999996
+    ],
+    "threadB": [
+     1.9,
+     3.1,
+     3.8499999999999996
+    ]
    },
    "actors": [
     "roxy",
