@@ -129,11 +129,35 @@ export const buildMarketBath = (scene: THREE.Scene, p: MarketBathParams, seed: n
   cyl(0.09, 0.09, 0.14, mat("#1c8a89", 0.4), 6.25, 4.9, 2.2, 10);
   cyl(0.2, 0.22, 0.68, mat("#63bdd7", 0.35), 6.25, 4.05, 2.75, 12);
 
-  // ---- Soft steam puffs (semi-transparent spheres, static) ----
-  const steamMat = new THREE.MeshBasicMaterial({ color: "#f4ffff", transparent: true, opacity: 0.16, depthWrite: false });
-  for (let i = 0; i < 10; i++) {
-    const puff = new THREE.Mesh(new THREE.SphereGeometry(0.6 + r() * 0.65, 10, 8), steamMat);
-    puff.position.set((r() - 0.5) * 2.8, 3.0 + r() * 5.0, -3.8 + (r() - 0.5) * 1.2);
-    puff.scale.set(1.1, 0.8, 1.0); scene.add(puff);
+  // ---- Visible running shower: water streams falling from the head + splash on the floor ----
+  const water = new THREE.MeshStandardMaterial({ color: "#b9ecff", transparent: true, opacity: 0.5, roughness: 0.1, metalness: 0.05, depthWrite: false, emissive: "#3d9bc4", emissiveIntensity: 0.25 });
+  const waterMist = new THREE.MeshBasicMaterial({ color: "#e9fbff", transparent: true, opacity: 0.3, depthWrite: false });
+  for (let i = 0; i < 26; i++) {
+    const a = r() * Math.PI * 2, rad = Math.pow(r(), 0.7) * 1.05;
+    const sx = Math.cos(a) * rad, sz = -4.45 + Math.sin(a) * rad * 0.85 + 0.45;
+    const len = 5.6 + r() * 2.4;
+    const stream = new THREE.Mesh(new THREE.CylinderGeometry(0.032 + r() * 0.02, 0.02, len, 5), water);
+    stream.position.set(sx, 8.72 - len / 2, sz);
+    stream.rotation.z = (r() - 0.5) * 0.06; stream.rotation.x = (r() - 0.5) * 0.06;
+    scene.add(stream);
+    // droplets lower down
+    for (let k = 0; k < 2; k++) sphere(0.07 + r() * 0.05, waterMist, sx + (r() - 0.5) * 0.5, 1.2 + r() * 4.5, sz + (r() - 0.5) * 0.5);
   }
+  // splash ring on the tiles under the spray
+  const splash = new THREE.Mesh(new THREE.TorusGeometry(1.15, 0.09, 6, 22), waterMist);
+  splash.rotation.x = Math.PI / 2; splash.position.set(0, 0.32, -3.55); scene.add(splash);
+  const splash2 = new THREE.Mesh(new THREE.TorusGeometry(0.7, 0.07, 6, 18), waterMist);
+  splash2.rotation.x = Math.PI / 2; splash2.position.set(0, 0.55, -3.55); scene.add(splash2);
+  // ---- Soft steam puffs (semi-transparent spheres, static) ----
+  const steamMat = new THREE.MeshBasicMaterial({ color: "#f4ffff", transparent: true, opacity: 0.3, depthWrite: false });
+  for (let i = 0; i < 12; i++) {
+    const puff = new THREE.Mesh(new THREE.SphereGeometry(0.6 + r() * 0.7, 10, 8), steamMat);
+    puff.position.set((r() - 0.5) * 3.2, 2.4 + r() * 5.6, -3.4 + (r() - 0.5) * 1.6);
+    puff.scale.set(1.15, 0.8, 1.0); scene.add(puff);
+  }
+  // shower caddy shelf with soap bottles so the stall reads as a real shower at a glance
+  box(1.5, 0.12, 0.55, white, -2.6, 5.0, -5.1);
+  cyl(0.16, 0.18, 0.7, mat("#ef7a58", 0.4), -2.95, 5.42, -5.1, 10);
+  cyl(0.12, 0.12, 0.2, white, -2.95, 5.85, -5.1, 8);
+  cyl(0.15, 0.16, 0.55, mat("#5cbf7e", 0.4), -2.35, 5.34, -5.1, 10);
 };

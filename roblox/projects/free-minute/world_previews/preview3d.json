@@ -1,0 +1,269 @@
+{
+ "shots": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "shots": [
+   {
+    "id": "preview_crimson",
+    "frames": 1,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "crimson"
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "hero",
+      "pos": [
+       -2.15,
+       3.3
+      ],
+      "yaw": 8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ]
+     },
+     {
+      "character": "roxy",
+      "pos": [
+       2.15,
+       3.3
+      ],
+      "yaw": -8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 52,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4.8,
+        21
+       ],
+       "target": [
+        0,
+        5.6,
+        -6
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "preview_festival",
+    "frames": 1,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "festival"
+    },
+    "look": "PEACH_HIGHKEY",
+    "actors": [
+     {
+      "character": "hero",
+      "pos": [
+       -2.15,
+       3.3
+      ],
+      "yaw": 8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ]
+     },
+     {
+      "character": "roxy",
+      "pos": [
+       2.15,
+       3.3
+      ],
+      "yaw": -8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 52,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4.8,
+        21
+       ],
+       "target": [
+        0,
+        5.6,
+        -6
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "preview_neon",
+    "frames": 1,
+    "set": "redThreadWorld",
+    "setParams": {
+     "variant": "neon"
+    },
+    "look": "NIGHT_EMBER",
+    "actors": [
+     {
+      "character": "hero",
+      "pos": [
+       -2.15,
+       3.3
+      ],
+      "yaw": 8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       }
+      ]
+     },
+     {
+      "character": "roxy",
+      "pos": [
+       2.15,
+       3.3
+      ],
+      "yaw": -8,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 52,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4.8,
+        21
+       ],
+       "target": [
+        0,
+        5.6,
+        -6
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "cast": {
+   "hero": {
+    "skin": "#dfb08a",
+    "hair": {
+     "style": "tufts",
+     "color": "#2b201a"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "varsity",
+      "color": "#e3a11a",
+      "strip": "#fff4dd",
+      "trim": "#1f7f86"
+     },
+     "sleeves": {
+      "color": "#e3a11a",
+      "length": 0.9,
+      "cuff": "#1f7f86"
+     },
+     "legs": {
+      "color": "#1f7f86",
+      "length": 0.72,
+      "shoes": "#d9482b"
+     }
+    }
+   },
+   "roxy": {
+    "skin": "#e6b08e",
+    "hair": {
+     "style": "ponytail",
+     "color": "#8f1a2e"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "coat",
+      "color": "#b3122a",
+      "trim": "#1a1014"
+     },
+     "sleeves": {
+      "color": "#b3122a",
+      "length": 1,
+      "cuff": "#1a1014"
+     },
+     "legs": {
+      "color": "#1a1418",
+      "length": 1,
+      "shoes": "#0d0b0e"
+     }
+    }
+   }
+  }
+ },
+ "captions": [],
+ "scale": 1
+}

@@ -23,6 +23,7 @@
 //   bunting strings         across square y=10.5..12.5, z=-8..-22
 import * as THREE from "three";
 import { rng } from "../core/rng";
+import type { Vfx } from "../vfx";
 import { makeCanvas, noiseCanvas, toTexture } from "../tex/textures";
 
 export type NoonMarketParams = {
@@ -36,6 +37,7 @@ export type NoonMarketParams = {
   groceriesVisible?: boolean;
   coinsOnCounter?: boolean;
   splash?: boolean;
+  pigeonSamosa?: boolean;
 };
 
 export const NOON_MARKET_DEFAULTS: Required<NoonMarketParams> = {
@@ -49,6 +51,7 @@ export const NOON_MARKET_DEFAULTS: Required<NoonMarketParams> = {
   groceriesVisible: false,
   coinsOnCounter: false,
   splash: false,
+  pigeonSamosa: false,
 };
 
 const C = {
@@ -60,7 +63,7 @@ const C = {
   leaf: "#4e9c48", leafDark: "#327439", lemon: "#ffd92e",
 };
 
-export const buildNoonMarket = (scene: THREE.Scene, p: NoonMarketParams, seed: number): void => {
+export const buildNoonMarket = (scene: THREE.Scene, p: NoonMarketParams, seed: number): Vfx[] | void => {
   const r = rng(seed + 613);
   const mat = (color: string, roughness = 0.82, metalness = 0) =>
     new THREE.MeshStandardMaterial({ color, roughness, metalness });
@@ -69,7 +72,7 @@ export const buildNoonMarket = (scene: THREE.Scene, p: NoonMarketParams, seed: n
   const teal = mat(C.teal, 0.65), tealDark = mat(C.tealDark, 0.7);
   const orange = mat(C.orange, 0.7), wood = mat(C.wood, 0.72), woodDark = mat(C.woodDark, 0.78);
   const goldMat = new THREE.MeshStandardMaterial({ color: C.gold, roughness: 0.2, metalness: 0.85, emissive: "#5c3d00", emissiveIntensity: 0.12 });
-  const glass = new THREE.MeshStandardMaterial({ color: "#d6f3f7", transparent: true, opacity: 0.2, roughness: 0.08, metalness: 0.1, depthWrite: false });
+  const glass = new THREE.MeshStandardMaterial({ color: "#d6f3f7", transparent: true, opacity: 0.08, roughness: 0.08, metalness: 0.1, depthWrite: false });
 
   /** solid box helper: shadows on by default */
   const box = (w: number, h: number, d: number, m: THREE.Material, x: number, y: number, z: number, parent: THREE.Object3D = scene) => {
@@ -274,7 +277,7 @@ export const buildNoonMarket = (scene: THREE.Scene, p: NoonMarketParams, seed: n
   box(0.16, 5.6, 0.2, tealDark, -11.5, 4.65, -17.8);
   // gold guitar on a stand in the window
   if (p.guitarInWindow ?? NOON_MARKET_DEFAULTS.guitarInWindow) {
-    const gtr = new THREE.Group(); gtr.position.set(-11.5, 2.0, -18.55); scene.add(gtr);
+    const gtr = new THREE.Group(); gtr.position.set(-11.5, 2.0, -17.32); scene.add(gtr);
     // stand: two splayed legs + back support + cradle
     for (const s of [-1, 1]) {
       const leg = box(0.14, 1.1, 0.14, mat("#2b2b30", 0.55), s * 0.55, 0.55, 0.05, gtr);
@@ -306,7 +309,11 @@ export const buildNoonMarket = (scene: THREE.Scene, p: NoonMarketParams, seed: n
     box(0.68, 0.95, 0.22, goldMat, 0, 8.0, 0.05, gtr);
     for (const s of [-1, 1]) for (let i = 0; i < 3; i++) cyl(0.07, 0.07, 0.28, mat("#fff0b0", 0.25, 0.8), s * 0.44, 7.7 + i * 0.28, 0.05, 6, gtr);
     for (let i = -2; i <= 2; i++) box(0.025, 5.5, 0.025, mat("#fff4cf", 0.2, 0.9), i * 0.065, 4.95, 0.2, gtr);
-    gtr.scale.setScalar(0.62);
+    gtr.scale.setScalar(0.68);
+    // warm display spotlight so the gold guitar reads as the hero prop through the window
+    const gLamp = new THREE.SpotLight("#ffe6a8", 55, 16, 0.5, 0.6, 1.4);
+    gLamp.position.set(-11.5, 9.2, -15.2); gLamp.target.position.set(-11.5, 4.2, -17.4);
+    scene.add(gLamp); scene.add(gLamp.target);
   }
 
   // ---- Shopkeeper counter + register beside the guitar shop ----
@@ -459,6 +466,49 @@ export const buildNoonMarket = (scene: THREE.Scene, p: NoonMarketParams, seed: n
   bunting(-28, -4, 28, -4, 12.0);
   bunting(-20, -22, 20, -22, 13.2);
 
+  // ---- Pigeon samosa gag: a little side table at (5, 0, -10.5) with a big samosa and a pigeon swooping off with it ----
+  let fxOut: Vfx[] = [];
+  if (p.pigeonSamosa ?? NOON_MARKET_DEFAULTS.pigeonSamosa) {
+    // table + plate
+    box(2.3, 0.22, 1.5, wood, 5, 2.35, -10.5);
+    for (const sx of [-0.9, 0.9]) for (const sz of [-0.55, 0.55]) cyl(0.1, 0.1, 2.3, woodDark, 5 + sx, 1.15, -10.5 + sz, 8);
+    cyl(0.72, 0.6, 0.1, mat("#fffaf0", 0.35), 5, 2.5, -10.5, 20);
+    // big samosa held in the pigeon's beak (golden fried triangle with crimped edge)
+    const samosaM = mat("#e2a13a", 0.55), samosaDark = mat("#c17d22", 0.6);
+    const samosa = new THREE.Group(); samosa.position.set(4.55, 3.35, -10.35); samosa.rotation.set(0.2, 0.5, -0.35); samosa.scale.setScalar(1.15); scene.add(samosa);
+    const py = new THREE.Mesh(new THREE.ConeGeometry(0.72, 1.0, 4), samosaM);
+    py.castShadow = true; samosa.add(py);
+    const crimp = new THREE.Mesh(new THREE.TorusGeometry(0.53, 0.09, 6, 4), samosaDark);
+    crimp.rotation.x = Math.PI / 2; crimp.rotation.z = Math.PI / 4; crimp.position.y = -0.44; samosa.add(crimp);
+    for (const [sx, sz] of [[-0.4, 0.1], [0.3, -0.25], [0.1, 0.35]] as const) sphere(0.06, samosaDark, sx, 0.42, sz, samosa);
+    // pigeon (grey body, darker head, orange beak, flapping wings) at (5.55, 3.55, -10.4)
+    const pig = new THREE.Group(); pig.position.set(5.55, 3.55, -10.45); scene.add(pig);
+    const grey = mat("#8b96a3", 0.75), greyDark = mat("#5e6975", 0.75), beak = mat("#f2993a", 0.5), eye = mat("#15181d", 0.3);
+    const body = sphere(0.62, grey, 0, 0, 0, pig); body.scale.set(1.25, 0.9, 0.95);
+    const chest = sphere(0.46, greyDark, -0.42, -0.08, 0.22, pig); chest.scale.set(0.9, 1.1, 0.9);
+    const head = sphere(0.36, greyDark, -0.85, 0.36, 0.12, pig);
+    const beakM = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.5, 5), beak);
+    beakM.rotation.z = Math.PI / 2; beakM.position.set(-1.35, 0.34, 0.12); pig.add(beakM);
+    sphere(0.07, eye, -0.98, 0.46, 0.4, pig);
+    const tailM = new THREE.Mesh(new THREE.ConeGeometry(0.34, 0.9, 4), greyDark);
+    tailM.rotation.z = -Math.PI / 2 - 0.35; tailM.position.set(0.8, 0.1, 0); pig.add(tailM);
+    for (const s of [-1, 1]) { cyl(0.05, 0.05, 0.5, beak, -0.15, -0.62, s * 0.2, 5, pig); }
+    const wingL = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.14, 1.15), grey); wingL.position.set(0.05, 0.42, 0.72); pig.add(wingL);
+    const wingR = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.14, 1.15), greyDark); wingR.position.set(0.05, 0.42, -0.72); pig.add(wingR);
+    pig.traverse((o) => { o.castShadow = true; });
+    fxOut = [{
+      object: pig,
+      update: (f: number) => {
+        const t = f / 30;
+        pig.position.y = 3.55 + Math.sin(t * 7) * 0.12;
+        wingL.rotation.x = -0.45 + Math.sin(t * 16) * 0.55;
+        wingR.rotation.x = 0.45 - Math.sin(t * 16) * 0.55;
+        samosa.position.y = 3.35 + Math.sin(t * 7 + 0.8) * 0.1;
+        samosa.rotation.z = -0.35 + Math.sin(t * 5) * 0.1;
+      },
+    }];
+  }
+
   // ---- Frozen water splash near (6, 0, -10) ----
   if (p.splash ?? NOON_MARKET_DEFAULTS.splash) {
     const water = new THREE.MeshStandardMaterial({ color: "#7fd4f5", transparent: true, opacity: 0.72, roughness: 0.12, metalness: 0.1 });
@@ -476,4 +526,6 @@ export const buildNoonMarket = (scene: THREE.Scene, p: NoonMarketParams, seed: n
       sphere(0.12 + r() * 0.12, foam, 6 + Math.cos(a) * (rad + 0.45), 1.7 + r() * 1.1, -10 + Math.sin(a) * (rad + 0.45));
     }
   }
+
+  if (fxOut.length) return fxOut;
 };

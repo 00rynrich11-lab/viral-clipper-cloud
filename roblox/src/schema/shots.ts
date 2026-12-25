@@ -30,7 +30,7 @@ export const actorSpec = z.object({
   blink: z.boolean().optional(),
   contactShadow: z.number().min(0).max(1).optional(),
   /** item carried in the right hand */
-  prop: z.enum(["spear"]).optional(),
+  prop: z.enum(["spear", "samosa", "goldguitar", "cash", "groceries", "coins", "card"]).optional(),
   propColor: z.string().optional(),
 }).strict();
 
@@ -63,6 +63,8 @@ export const shotSpec = z.object({
 
 export const shotsFile = z.object({ fps: z.literal(30), width: z.literal(1080), height: z.literal(1920), shots: z.array(shotSpec).min(1),
   /** the characters of this video (same format as cast.json); optional */
-  cast: castFile.optional() }).strict();
+  cast: castFile.optional(),
+  /** optional reduced-GL mode for software-GL previews: "noshadow" | "nopost" | "minimal" */
+  __gl: z.enum(["full", "noshadow", "nopost", "minimal"]).optional() }).strict();
 export type ShotSpec = z.infer<typeof shotSpec>;
 export type ShotsFile = z.infer<typeof shotsFile>;

@@ -6,6 +6,7 @@ import { castFile } from "../../schema/cast";
 import { shotsFile, type ShotSpec } from "../../schema/shots";
 import { evalClip, clips, type Pose } from "../anim/clips";
 import { Avatar } from "../avatar/build";
+import { makeHeldProp } from "../avatar/heldProps";
 import { EXPRESSIONS } from "../avatar/faces";
 import { cameraSpeed, evalCamera } from "../camera/eval";
 import { evalStep } from "../core/ease";
@@ -54,6 +55,10 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
       flag.position.set(-0.38, 5.4, 0); // small narrow flag below the tip, as on f01779
       g.add(pole, tip, flag);
       g.position.set(-0.05, 0, 0.66); // measured on f01779: the pole stands 1.55 studs from the body centre, in front of the arm
+      g.traverse((o) => { o.castShadow = true; });
+      hand.add(g);
+    } else if (a.prop) {
+      const g = makeHeldProp(a.prop, a.propColor);
       g.traverse((o) => { o.castShadow = true; });
       hand.add(g);
     }

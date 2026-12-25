@@ -24,16 +24,21 @@ export class Engine {
   private composers = new Map<Stage, EffectComposer>();
   private update: (frame: number) => void;
   private sampleCount: (frame: number) => number;
+  private __glMode: string = "full";
 
   /** `scale` = supersampling factor: the GL canvas is scale x the output size and the host downsamples it */
   constructor(canvas: HTMLCanvasElement, readonly width: number, readonly height: number, program: string, props: Record<string, unknown> = {}, readonly scale = 1) {
-    this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true, powerPreference: "high-performance" });
+    // Optional reduced GL path ("__gl": "noshadow" | "nopost" | "minimal") for software-GL previews on weak GPUs.
+    const glMode = typeof props.__gl === "string" ? props.__gl : "full";
+    const minimal = glMode === "minimal";
+    this.renderer = new THREE.WebGLRenderer({ canvas, antialias: !minimal, preserveDrawingBuffer: true, powerPreference: "high-performance" });
     this.renderer.setPixelRatio(1);
     this.renderer.setSize(width * scale, height * scale, false);
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    this.renderer.shadowMap.enabled = true;
+    this.renderer.shadowMap.enabled = !(minimal || glMode === "noshadow");
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    this.__glMode = glMode;
     const gl = this.renderer.getContext();
     const ext = gl.getExtension("WEBGL_debug_renderer_info");
     this.info = {
@@ -71,7 +76,7 @@ export class Engine {
   renderFrame(frame: number) {
     this.update(frame);
     const s = this.stage;
-    if (s.post) {
+    if (s.post && this.__glMode !== "nopost" && this.__glMode !== "minimal") {
       let c = this.composers.get(s);
       if (!c) this.composers.set(s, (c = makePipeline(this.renderer, s.scene, s.camera, this.width * this.scale, this.height * this.scale, s.post)));
       applyToneMapping(this.renderer, s.post);
