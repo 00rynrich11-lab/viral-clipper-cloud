@@ -464,14 +464,14 @@
     "threadTaut": 0.25,
     "signFallFrame": 12,
     "threadA": [
-     5.8,
+     5.0,
      3.1,
-     -0.65
+     -0.25
     ],
     "threadB": [
-     4.3,
+     3.5,
      3.1,
-     0.05
+     0.35
     ]
    },
    "actors": [

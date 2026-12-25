@@ -131,14 +131,20 @@ export const makeHeldProp = (kind: string, color?: string): THREE.Group => {
   }
   if (kind === "toaster") {
     // chrome retro toaster with two golden toast slices popping up
-    g.position.set(0, 0.05, 0.42); g.rotation.set(-0.18, -0.25, 0); g.scale.setScalar(0.82);
-    const chrome = std(color ?? "#dfe8f2", 0.38, 0.18); chrome.emissive = new THREE.Color("#7c8fa3"); chrome.emissiveIntensity = 0.38;
+    g.position.set(0, 0.05, 0.42); g.rotation.set(-0.12, 0.12, 0); g.scale.setScalar(0.86);
+    // cool self-lit chrome so the toaster still reads as silver under the warm night lamps
+    const chrome = std(color ?? "#eef4fa", 0.32, 0.12); chrome.emissive = new THREE.Color("#b9c9da"); chrome.emissiveIntensity = 0.62;
     const body = add(new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.68, 0.62), chrome)); body.position.y = 0.34;
+    add(new THREE.Mesh(new THREE.BoxGeometry(0.96, 0.5, 0.05), std("#dfe9f3", 0.3, 0.1))).position.set(0, 0.34, 0.33); // front face panel
     add(new THREE.Mesh(new THREE.BoxGeometry(1.04, 0.16, 0.66), std("#1f7f86", 0.5))).position.y = 0.08;
-    for (const s of [-1, 1]) add(new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.05, 0.42), std("#20161c", 0.9))).position.set(s * 0.25, 0.69, 0);
+    add(new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.34, 0.08), std("#1a222c", 0.6))).position.set(-0.54, 0.42, 0.08); // lever slot
+    add(new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.12, 0.14), std("#ff8a3c", 0.5))).position.set(-0.58, 0.54, 0.1); // orange lever knob
+    add(new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.2, 0.08), std("#1a222c", 0.6))).position.set(0.3, 0.26, 0.34); // dial
+    for (const s of [-1, 1]) add(new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.05, 0.42), std("#141a22", 0.9))).position.set(s * 0.25, 0.69, 0);
     for (const s of [-1, 1]) {
-      const toast = add(new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.56, 0.14), std("#ffe2a8", 0.75)));
-      toast.position.set(s * 0.25, 0.94, 0); toast.rotation.x = 0.06;
+      const toast = add(new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.56, 0.14), std("#ffe6b0", 0.7)));
+      toast.material.emissive = new THREE.Color("#c98a3c"); toast.material.emissiveIntensity = 0.45;
+      toast.position.set(s * 0.25, 0.96, 0); toast.rotation.x = 0.06;
       add(new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.22, 0.18), std("#d08a3e", 0.85))).position.set(s * 0.25, 0.68, 0);
     }
     const lever = add(new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.3, 0.16), std("#2b2026", 0.5)));
