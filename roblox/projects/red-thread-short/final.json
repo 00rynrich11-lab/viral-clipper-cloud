@@ -694,7 +694,7 @@
    },
    {
     "id": "06_sign_falls",
-    "frames": 64,
+    "frames": 52,
     "set": "redThreadWorld",
     "setParams": {
      "variant": "crimson",
@@ -762,8 +762,12 @@
         "at": 0
        },
        {
-        "clip": "pointUp",
+        "clip": "shrugOut",
         "at": 8
+       },
+       {
+        "clip": "shrugOut",
+        "at": 40
        }
       ],
       "faces": [
@@ -772,7 +776,7 @@
         "v": "smug"
        },
        {
-        "f": 42,
+        "f": 20,
         "v": "bigHappy"
        }
       ]
@@ -822,7 +826,7 @@
        "ease": "smooth"
       },
       {
-       "f": 63,
+       "f": 51,
        "pos": [
         4.75,
         4.45,
@@ -848,7 +852,7 @@
    },
    {
     "id": "07_saved_my_life",
-    "frames": 34,
+    "frames": 46,
     "set": "redThreadWorld",
     "setParams": {
      "variant": "crimson",
@@ -961,6 +965,19 @@
        "target": [
         0.45,
         3.75,
+        3.4
+       ]
+      },
+      {
+       "f": 45,
+       "pos": [
+        0.5,
+        4.3,
+        9.1
+       ],
+       "target": [
+        0.45,
+        3.8,
         3.4
        ]
       }

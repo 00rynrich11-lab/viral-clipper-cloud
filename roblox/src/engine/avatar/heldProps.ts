@@ -153,20 +153,29 @@ export const makeHeldProp = (kind: string, color?: string): THREE.Group => {
     return g;
   }
   if (kind === "blanket") {
-    // folded crimson/cream striped blanket with a soft draped edge, compact enough to read clearly in hand
-    g.position.set(0.05, 0.05, 0.2); g.rotation.set(0.14, -0.3, 0.08); g.scale.setScalar(0.76);
-    const red = std(color ?? "#b3122a", 0.9), cream = std("#f3e3cc", 0.9);
-    const fold = add(new THREE.Mesh(new THREE.BoxGeometry(1.16, 0.34, 0.78), cream)); fold.position.set(0, 0.22, 0.18);
-    for (let i = 0; i < 3; i++) {
-      const band = add(new THREE.Mesh(new THREE.BoxGeometry(1.18, 0.085, 0.80), red));
-      band.position.set(0, 0.145 + i * 0.105, 0.185);
+    // woven crimson/cream blanket held up by its folded top edge: folded roll in the hand + striped drape hanging below
+    g.position.set(0.0, 0.12, 0.22); g.rotation.set(-0.06, -0.16, 0.03); g.scale.setScalar(0.9);
+    const red = std(color ?? "#b3122a", 0.9), cream = std("#f3e3cc", 0.9), deep = std("#7d0d1e", 0.9);
+    // folded top roll: cream with red blocks and a deep-red centre band
+    const roll = add(new THREE.Mesh(new THREE.BoxGeometry(1.44, 0.3, 0.34), cream)); roll.position.set(0, 0.14, 0);
+    for (const zx of [-0.36, 0.36]) add(new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.31, 0.35), red)).position.set(zx, 0.14, 0);
+    add(new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.31, 0.35), deep)).position.set(0, 0.14, 0);
+    // tucked second fold
+    add(new THREE.Mesh(new THREE.BoxGeometry(1.3, 0.2, 0.3), red)).position.set(0.05, -0.07, 0.2);
+    // hanging drape: five striped panels with a softly wavy hem
+    const hs = [1.02, 1.16, 1.27, 1.1, 0.98];
+    for (let i = 0; i < 5; i++) {
+      const col = i % 2 ? cream : red;
+      const hh = hs[i];
+      const panel = add(new THREE.Mesh(new THREE.BoxGeometry(0.3, hh, 0.1), col));
+      panel.position.set(-0.6 + i * 0.3, -0.12 - hh / 2, 0.15 + (i === 2 ? 0.04 : 0));
+      panel.rotation.z = (i - 2) * 0.012;
     }
-    const top = add(new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.17, 0.52), red)); top.position.set(-0.12, 0.46, 0.1); top.rotation.z = -0.06;
-    for (let i = 0; i < 3; i++) {
-      const drape = add(new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.62, 0.12), i % 2 ? cream : red));
-      drape.position.set(-0.37 + i * 0.37, -0.3 - (i === 1 ? 0.05 : 0), 0.42); drape.rotation.x = 0.08;
-    }
+    // woven deep-red hem band + cream fringe notches
+    add(new THREE.Mesh(new THREE.BoxGeometry(1.54, 0.14, 0.12), deep)).position.set(0, -0.9, 0.17);
     return g;
+  }
+  return g;
   }
   // unknown prop: an empty group keeps the scene safe
   return g;

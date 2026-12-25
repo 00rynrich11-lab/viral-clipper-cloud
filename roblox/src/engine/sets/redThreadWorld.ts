@@ -587,8 +587,8 @@ export const buildRedThreadWorld = (scene: THREE.Scene, p: RedThreadWorldParams)
         hotelSignG.grp.position.z = hotelSignG.z + 0.4 * u;
         const v = Math.max(0, (t - 20) / 24);
         for (const d of dust) {
-          (d.material as THREE.MeshBasicMaterial).opacity = v <= 0 || v >= 1 ? 0 : 0.2 * (1 - v);
-          d.scale.setScalar(0.55 + 2.1 * v);
+          (d.material as THREE.MeshBasicMaterial).opacity = v <= 0 || v >= 1 ? 0 : 0.13 * (1 - v);
+          d.scale.setScalar(0.5 + 1.8 * v);
         }
       },
     });

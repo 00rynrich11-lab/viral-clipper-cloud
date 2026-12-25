@@ -456,9 +456,9 @@
   },
   {
    "id": "06_sign_falls",
-   "frames": 64,
+   "frames": 52,
    "start": 411,
-   "end": 474,
+   "end": 462,
    "setParams": {
     "variant": "crimson",
     "threadTaut": 0.25,
@@ -481,8 +481,8 @@
   },
   {
    "id": "07_saved_my_life",
-   "frames": 34,
-   "start": 475,
+   "frames": 46,
+   "start": 463,
    "end": 508,
    "setParams": {
     "variant": "crimson",
