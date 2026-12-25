@@ -175,8 +175,6 @@ export const makeHeldProp = (kind: string, color?: string): THREE.Group => {
     add(new THREE.Mesh(new THREE.BoxGeometry(1.54, 0.14, 0.12), deep)).position.set(0, -0.9, 0.17);
     return g;
   }
-  return g;
-  }
   // unknown prop: an empty group keeps the scene safe
   return g;
 };
