@@ -132,12 +132,17 @@ jobs:
           AUDIO: ${{ github.event.inputs.audio }}
           OUT_NAME: ${{ github.event.inputs.out_name }}
         run: |
-          mkdir -p out
+          mkdir -p out shards_fx
           ls -la shards
           : > list.txt
-          for f in $(ls shards/shard_*.mp4 | sort); do echo "file '$PWD/$f'" >> list.txt; done
+          for f in $(ls shards/shard_*.mp4 | sort); do
+            b=$(basename "$f")
+            ffmpeg -hide_banner -loglevel error -i "$f" -map 0:v:0 -c copy -an -fflags +genpts -y "shards_fx/$b"
+            echo "file '$PWD/shards_fx/$b'" >> list.txt
+          done
           cat list.txt
-          ffmpeg -hide_banner -f concat -safe 0 -i list.txt -i "roblox/public/$AUDIO" \
+          ffmpeg -hide_banner -f concat -safe 0 -i list.txt -c copy -fflags +genpts -y out/video_only.mp4
+          ffmpeg -hide_banner -i out/video_only.mp4 -i "roblox/public/$AUDIO" \
             -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 256k -ar 48000 \
             -af "volume=0.6dB" -movflags +faststart -y "out/$OUT_NAME"
       - name: Probe final
@@ -152,6 +157,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: red-thread-final-${{ github.run_id }}
-          path: roblox/out/${{ github.event.inputs.out_name }}
+          path: out/${{ github.event.inputs.out_name }}
           if-no-files-found: error
           retention-days: 7
